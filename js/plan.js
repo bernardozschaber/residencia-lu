@@ -30,9 +30,7 @@ window.Plan = (() => {
     if (chave.startsWith("medcof-")) return `Simulado Acesso Direto ${chave.split("-")[1]}`;
     const ano = chave.slice(-4), id = chave.slice(0, -5);
     const p = PROVAS.find((x) => x.id === id);
-    let nome = p ? p.nome : id;
-    if (id === "enare") nome = Number(ano) >= 2025 ? "ENAMED" : "ENARE";
-    return `${nome} ${ano}`;
+    return `${p ? p.nome : id} ${ano}`;
   }
   const tipoProva = (chave) => (chave.startsWith("medcof-") ? "medcof" : "antiga");
   const provaDaChave = (chave) => (chave.startsWith("medcof-") ? null : chave.slice(0, -5));

@@ -38,7 +38,7 @@ use **Ajustes → Exportar/Importar backup** para levar o progresso de um aparel
   Antes disso, aparecem como previsão.
 - **Simulados:** todo sábado. Em janeiro (adaptação) é um sábado sim, outro não, e o último é uma semana antes da prova.
   Os 9 simulados Acesso Direto da MedCof ficam espalhados no ano. As provas antigas são escolhidas
-  pela ordem de preferência (PSU-MG → ENAMED/ENARE → Santa Casa MG → FELUMA → IPSEMG → SUS-SP)
+  pela ordem de preferência (PSU-MG → ENARE → Santa Casa MG → FELUMA → IPSEMG → SUS-SP)
   e feitas da mais antiga para a mais recente. O último simulado é o PSU-MG 2026.
 - **Metas de questões:** meta por aula conforme a prioridade MedCof (Diamante 40, Verde 25,
   Amarela 15, Vermelha 10, Bônus 5), multiplicada pelo peso da área nas 3 provas principais.

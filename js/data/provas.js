@@ -2,11 +2,11 @@
 // O planejamento de simulados prioriza sempre o rank mais alto.
 window.PROVAS = [
   { id: "psu-mg", nome: "PSU-MG", rank: 1, descricao: "Processo Seletivo Unificado de Minas Gerais" },
-  { id: "enare", nome: "ENAMED / ENARE", rank: 2, descricao: "Exame nacional (ENARE; ENAMED a partir de 2025)" },
+  { id: "enare", nome: "ENARE", rank: 2, descricao: "Exame Nacional de Residência" },
   { id: "scm-mg", nome: "Santa Casa MG", rank: 3, descricao: "Santa Casa de Belo Horizonte" },
   { id: "feluma", nome: "FELUMA", rank: 4, descricao: "Faculdade Ciências Médicas de Minas Gerais" },
-  { id: "ipsemg", nome: "IPSEMG", rank: 5, descricao: "Hospital Governador Israel Pinheiro" },
-  { id: "sus-sp", nome: "SUS-SP", rank: 6, descricao: "Processo seletivo SUS São Paulo" },
+  { id: "ipsemg", nome: "IPSEMG", rank: 5, descricao: "Instituto de Previdência dos Servidores do Estado de MG" },
+  { id: "sus-sp", nome: "SUS-SP", rank: 6, descricao: "SUS-SP · Acesso Direto" },
 ];
 
 // As 5 últimas edições de cada prova (base da análise de incidência).
@@ -15,9 +15,21 @@ window.ANOS_PROVAS = [2022, 2023, 2024, 2025, 2026];
 // Simulados Acesso Direto da plataforma MedCof.
 window.SIMULADOS_MEDCOF = 9;
 
-// Incidência por grande área (% das questões). PROVISÓRIO: distribuição igual (20% cada)
-// até concluirmos a análise das 5 últimas provas. Quando os números reais entrarem aqui,
-// as metas de questões e o guia estatístico se ajustam sozinhos.
+// Peso de cada prova no ranking geral (soma 100). Sugestão inicial, a confirmar.
+window.PESOS_PROVAS = { "psu-mg": 30, enare: 25, "scm-mg": 15, feluma: 12, ipsemg: 10, "sus-sp": 8 };
+
+// ---------------------------------------------------------------------------
+// Dois rankings lado a lado, um para cada tema (as 384 aulas do cronograma):
+//   1. CATEGÓRICO: a classificação MedCof (Diamante, Verde, Amarela, Vermelha,
+//      Bônus), em js/data/aulas.js. Não muda.
+//   2. NUMÉRICO: a incidência real nas provas-alvo, calculada pela nossa análise.
+//
+// Incidência de um tema numa prova = questões válidas do tema ÷ questões válidas
+// da prova × 100, com média das 5 edições. A incidência geral é a média
+// ponderada por PESOS_PROVAS. Questões anuladas ficam de fora.
+// ---------------------------------------------------------------------------
+
+// Por grande área (% das questões). PROVISÓRIO: 20% cada até a análise.
 window.INCIDENCIA = {
   status: "provisorio", // "provisorio" | "analisado"
   // Provas usadas para ajustar a meta de questões (as 3 principais).
@@ -32,7 +44,15 @@ window.INCIDENCIA = {
   },
 };
 
-// Análise na íntegra de cada prova/ano — será preenchida na próxima etapa.
-// Formato esperado por edição:
-// "psu-mg": { 2026: { questoes: 100, areas: { CM: 22, ... }, temas: [{ tema: "Sepse", area: "CM", n: 4 }], obs: "" } }
+// Por tema (aula), gerado pela análise. Formato:
+// "cm-15-3": {
+//   pct: 2.4,                                  // incidência geral ponderada (%)
+//   porProva: { "psu-mg": 3.1, "enare": 2.0 }, // incidência em cada prova (%)
+//   questoes: 14,                              // nº de questões nas 30 provas
+//   anos: 5,                                   // em quantas das 5 edições caiu (recorrência)
+// }
+window.INCIDENCIA_TEMAS = {};
+
+// Análise na íntegra de cada prova/edição, gerada a partir das questões classificadas. Formato:
+// "psu-mg": { 2026: { questoes: 100, anuladas: 2, areas: { CM: 22, ... }, temas: [{ aulaId: "cm-15-3", n: 4 }] } }
 window.ANALISE_PROVAS = {};
