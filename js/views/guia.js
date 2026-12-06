@@ -52,7 +52,7 @@ Views.guia = {
 
     ${ranking.length ? `<div class="card" style="margin-bottom:16px"><div class="card-title"><h3>Temas mais cobrados nas provas-alvo</h3><span class="muted">últimos 5 anos</span></div>
       ${ranking.map((r) => `<div class="hbar" style="grid-template-columns:minmax(0,260px) 1fr 40px"><span>${UI.esc(r.tema)} ${r.area ? UI.area(r.area) : ""}</span>${UI.bar(r.n, ranking[0].n)}<b class="num">${r.n}</b></div>`).join("")}</div>`
-      : `<div class="note" style="margin-bottom:16px"><b>Em breve:</b> o ranking dos temas mais cobrados em PSU-MG, ENARE, Santa Casa MG, FELUMA, IPSEMG e SUS-SP, assim que a análise das provas entrar.</div>`}
+      : `<div class="note" style="margin-bottom:16px"><b>Em breve:</b> o ranking dos temas mais cobrados em PSU-MG, ENARE, ENAMED, Santa Casa MG, FELUMA, IPSEMG e SUS-SP, assim que a análise das provas entrar.</div>`}
 
     <div class="card">
       <div class="row" style="margin-bottom:6px">

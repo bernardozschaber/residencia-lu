@@ -55,7 +55,7 @@ window.Plan = (() => {
     for (let i = 0; i < nMed; i++) slots[Math.round((i * nSlots) / SIMULADOS_MEDCOF)] = `medcof-${i + 1}`;
     const candidatas = [];
     [...PROVAS].sort((a, b) => a.rank - b.rank).forEach((p) =>
-      [...ANOS_PROVAS].sort((a, b) => b - a).forEach((ano) => candidatas.push({ p, ano })));
+      [...anosDaProva(p)].sort((a, b) => b - a).forEach((ano) => candidatas.push({ p, ano })));
     const livres = slots.filter((x) => !x).length;
     const escolhidas = candidatas.slice(0, livres)
       .sort((a, b) => a.ano - b.ano || b.p.rank - a.p.rank)
@@ -68,7 +68,7 @@ window.Plan = (() => {
     const out = [];
     for (let i = 1; i <= SIMULADOS_MEDCOF; i++) out.push(`medcof-${i}`);
     [...PROVAS].sort((a, b) => a.rank - b.rank).forEach((p) =>
-      [...ANOS_PROVAS].sort((a, b) => b - a).forEach((ano) => out.push(chaveProva(p.id, ano))));
+      [...anosDaProva(p)].sort((a, b) => b - a).forEach((ano) => out.push(chaveProva(p.id, ano))));
     return out;
   }
 

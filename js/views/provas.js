@@ -5,7 +5,8 @@ Views.provas = {
     const analisadas = (id) => ANALISE_PROVAS[id] || {};
     const cards = PROVAS.map((pr) => {
       const an = analisadas(pr.id);
-      const anos = ANOS_PROVAS.map((ano) => {
+      const anosP = anosDaProva(pr);
+      const anos = anosP.map((ano) => {
         const ok = !!an[ano];
         const r = s.simResultados[`${pr.id}-${ano}`];
         const pc = r && r.total ? UI.pct(r.acertos, r.total) : null;
@@ -25,18 +26,18 @@ Views.provas = {
         <div class="row" style="align-items:flex-start;gap:12px">
           <span class="rank ${pr.rank === 1 ? "r1" : ""}">${pr.rank}</span>
           <div style="flex:1"><h3 style="font-size:17px">${UI.esc(pr.nome)}</h3><div class="muted" style="font-size:13px">${UI.esc(pr.descricao)}</div></div>
-          <span class="chip ${nAn === ANOS_PROVAS.length ? "ok" : ""}">${nAn}/${ANOS_PROVAS.length} analisadas</span>
+          <span class="chip ${nAn === anosP.length ? "ok" : ""}">${nAn}/${anosP.length} analisadas</span>
         </div>
-        <div class="day-sec" style="margin:14px 0 6px">Últimas 5 edições</div>
+        <div class="day-sec" style="margin:14px 0 6px">${anosP.length === ANOS_PROVAS.length ? "Últimas 5 edições" : `Edições disponíveis (${anosP.length})`}</div>
         <div class="years">${anos}</div>
         ${dist || `<div class="muted" style="font-size:13px;margin-top:12px">A distribuição por área e os temas mais cobrados aparecem aqui depois da análise.</div>`}
       </div>`;
     }).join("");
 
     return `<div class="page-head">
-      <div><h1>Análise de provas</h1><p>As 5 últimas provas de cada concurso, analisadas na íntegra, para saber o que mais cai e o que cai pouco em cada uma. As provas seguem a sua ordem de preferência.</p></div>
+      <div><h1>Análise de provas</h1><p>As últimas provas de cada concurso, analisadas na íntegra, para saber o que mais cai e o que cai pouco em cada uma. As provas seguem a sua ordem de preferência.</p></div>
     </div>
-    <div class="note" style="margin-bottom:16px"><b>Próxima etapa:</b> vamos analisar questão por questão as ${PROVAS.length * ANOS_PROVAS.length} provas (${PROVAS.length} concursos × ${ANOS_PROVAS.length} anos). Os resultados alimentam automaticamente o <a href="#/guia">Guia estatístico</a> e as <a href="#/metas">Metas de questões</a>. A sua nota em cada prova feita como simulado já aparece abaixo.</div>
+    <div class="note" style="margin-bottom:16px"><b>Próxima etapa:</b> vamos analisar questão por questão as ${PROVAS.reduce((t, p) => t + anosDaProva(p).length, 0)} provas dos ${PROVAS.length} concursos (as 5 últimas edições de cada um; o ENAMED só tem edições desde 2025). Os resultados alimentam automaticamente o <a href="#/guia">Guia estatístico</a> e as <a href="#/metas">Metas de questões</a>. A sua nota em cada prova feita como simulado já aparece abaixo.</div>
     <div class="grid g2">${cards}</div>
     <div class="card soft" style="margin-top:16px">
       <div class="card-title"><h3>O que vamos levantar em cada prova</h3></div>

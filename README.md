@@ -38,10 +38,10 @@ use **Ajustes → Exportar/Importar backup** para levar o progresso de um aparel
   Antes disso, aparecem como previsão.
 - **Simulados:** todo sábado. Em janeiro (adaptação) é um sábado sim, outro não, e o último é uma semana antes da prova.
   Os 9 simulados Acesso Direto da MedCof ficam espalhados no ano. As provas antigas são escolhidas
-  pela ordem de preferência (PSU-MG → ENARE → Santa Casa MG → FELUMA → IPSEMG → SUS-SP)
+  pela ordem de preferência (PSU-MG → ENARE = ENAMED → Santa Casa MG → FELUMA → IPSEMG → SUS-SP)
   e feitas da mais antiga para a mais recente. O último simulado é o PSU-MG 2026.
 - **Metas de questões:** meta por aula conforme a prioridade MedCof (Diamante 40, Verde 25,
-  Amarela 15, Vermelha 10, Bônus 5), multiplicada pelo peso da área nas 3 provas principais.
+  Amarela 15, Vermelha 10, Bônus 5), multiplicada pelo peso da área nas provas principais (PSU-MG, ENARE e ENAMED).
   A soma da semana é dividida de segunda a sexta. A reta final tem 80 questões por dia útil.
   Todos os valores podem ser editados em Ajustes.
 
@@ -63,6 +63,6 @@ cronogramas-medcof/  ← PDFs originais
 
 ## Próximos passos
 
-1. Analisar as 5 últimas provas de cada concurso e preencher `INCIDENCIA` e `ANALISE_PROVAS` em `js/data/provas.js`.
+1. Analisar as últimas provas de cada concurso (5 edições; ENAMED desde 2025) e preencher `INCIDENCIA` e `ANALISE_PROVAS` em `js/data/provas.js`.
    O Guia Estatístico, as Metas e a Análise de Provas usam esses dados automaticamente.
 2. Se ela for usar em mais de um aparelho, sincronizar os dados (hoje é feito por backup manual).

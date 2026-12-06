@@ -26,7 +26,7 @@ Views.metas = {
     const card = (rot, q, sub) => `<div class="card stat"><div class="label">${rot}</div><div class="value">${UI.fmt(q.feitas)}<small> / ${UI.fmt(q.meta)}</small></div><div style="margin:10px 0 6px">${UI.bar(q.feitas, q.meta)}</div><div class="sub">${sub}</div></div>`;
 
     return `<div class="page-head">
-      <div><h1>Metas de questões</h1><p>Cada aula tem uma meta conforme a prioridade do tema, ajustada pelo peso da área nas 3 provas principais (${INCIDENCIA.provasMeta.map((id) => PROVAS.find((x) => x.id === id).nome).join(", ")}). A meta da semana é dividida igualmente de segunda a sexta. Depois do cronograma, a reta final tem ${s.metaRetaFinal} questões por dia útil.</p></div>
+      <div><h1>Metas de questões</h1><p>Cada aula tem uma meta conforme a prioridade do tema, ajustada pelo peso da área nas provas principais (${INCIDENCIA.provasMeta.map((id) => PROVAS.find((x) => x.id === id).nome).join(", ")}). A meta da semana é dividida igualmente de segunda a sexta. Depois do cronograma, a reta final tem ${s.metaRetaFinal} questões por dia útil.</p></div>
     </div>
     ${INCIDENCIA.status === "provisorio" ? `<div class="note" style="margin-bottom:16px"><b>Peso das áreas provisório:</b> por enquanto as 5 áreas valem o mesmo (20% cada). Quando terminarmos a análise das 5 últimas provas, os pesos reais entram aqui e as metas se ajustam sozinhas.</div>` : ""}
     <div class="grid g4" style="margin-bottom:16px">
