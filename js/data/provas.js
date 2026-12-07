@@ -15,6 +15,39 @@ window.PROVAS = [
 window.ANOS_PROVAS = [2022, 2023, 2024, 2025, 2026];
 window.anosDaProva = (p) => p.anos || ANOS_PROVAS;
 
+// PDF de cada prova antiga, pela chave do simulado (prova-ano). ENARE: o ano é o do fim da edição (2021-2022 → 2022).
+window.PDF_PROVAS = {
+  "enamed-2025": "provas/enamed/2025/prova.pdf",
+  "enamed-2026-reaplicacao": "provas/enamed/2026-reaplicacao/prova.pdf",
+  "enamed-2026": "provas/enamed/2026/prova.pdf",
+  "enare-2021": "provas/enare/2020-2021/prova.pdf",
+  "enare-2022": "provas/enare/2021-2022/prova.pdf",
+  "enare-2023": "provas/enare/2022-2023/prova.pdf",
+  "enare-2024": "provas/enare/2023-2024/prova.pdf",
+  "enare-2025": "provas/enare/2024-2025/prova.pdf",
+  "enare-2026": "provas/enare/2025-2026/prova.pdf",
+  "feluma-2023": "provas/feluma/2023/prova.pdf",
+  "feluma-2024": "provas/feluma/2024/prova.pdf",
+  "feluma-2025": "provas/feluma/2025/prova.pdf",
+  "feluma-2026": "provas/feluma/2026/prova.pdf",
+  "feluma-2027": "provas/feluma/2027/prova.pdf",
+  "ipsemg-2020": "provas/ipsemg/2020/prova.pdf",
+  "ipsemg-2021": "provas/ipsemg/2021/prova.pdf",
+  "ipsemg-2024": "provas/ipsemg/2024/prova.pdf",
+  "ipsemg-2025": "provas/ipsemg/2025/prova.pdf",
+  "ipsemg-2026": "provas/ipsemg/2026/prova.pdf",
+  "psu-mg-2022": "provas/psu-mg/2022/prova.pdf",
+  "psu-mg-2023": "provas/psu-mg/2023/prova.pdf",
+  "psu-mg-2024": "provas/psu-mg/2024/prova.pdf",
+  "psu-mg-2025": "provas/psu-mg/2025/prova.pdf",
+  "psu-mg-2026": "provas/psu-mg/2026/prova.pdf",
+  "sus-sp-2022": "provas/sus-sp/2022/prova.pdf",
+  "sus-sp-2023": "provas/sus-sp/2023/prova.pdf",
+  "sus-sp-2024": "provas/sus-sp/2024/prova.pdf",
+  "sus-sp-2025": "provas/sus-sp/2025/prova.pdf",
+  "sus-sp-2026": "provas/sus-sp/2026/prova.pdf"
+};
+
 // Simulados Acesso Direto da plataforma MedCof.
 window.SIMULADOS_MEDCOF = 9;
 
