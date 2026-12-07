@@ -1,0 +1,39 @@
+{
+  "_sobre": "Edições de prova disponíveis em provas/<prova>/<edicao>/. 'janela' = entra nas estatísticas (as 5 edições mais recentes de cada prova; o ENAMED entra com todas). 'tipo' = qual versão do caderno foi analisada. 'mesmaProvaQue' = mesmo caderno de outra edição: é classificado uma vez só e conta para as duas provas.",
+  "edicoes": [
+    { "id": "psu-mg-2022", "prova": "psu-mg", "edicao": "2022", "janela": true },
+    { "id": "psu-mg-2023", "prova": "psu-mg", "edicao": "2023", "janela": true },
+    { "id": "psu-mg-2024", "prova": "psu-mg", "edicao": "2024", "janela": true },
+    { "id": "psu-mg-2025", "prova": "psu-mg", "edicao": "2025", "janela": true },
+    { "id": "psu-mg-2026", "prova": "psu-mg", "edicao": "2026", "janela": true },
+
+    { "id": "enare-2020-2021", "prova": "enare", "edicao": "2020-2021", "janela": false, "tipo": "Tipo 01", "obs": "6ª edição mais recente: fora da janela de 5 anos" },
+    { "id": "enare-2021-2022", "prova": "enare", "edicao": "2021-2022", "janela": true, "tipo": "Tipo 01" },
+    { "id": "enare-2022-2023", "prova": "enare", "edicao": "2022-2023", "janela": true, "tipo": "Tipo 01" },
+    { "id": "enare-2023-2024", "prova": "enare", "edicao": "2023-2024", "janela": true, "tipo": "Tipo 01" },
+    { "id": "enare-2024-2025", "prova": "enare", "edicao": "2024-2025", "janela": true, "tipo": "Tipo 1" },
+    { "id": "enare-2025-2026", "prova": "enare", "edicao": "2025-2026", "janela": true, "tipo": "Caderno 01", "mesmaProvaQue": "enamed-2025", "obs": "O ENARE 2025/2026 usou a prova do ENAMED 2025 (mesmo caderno e mesmo gabarito)" },
+
+    { "id": "enamed-2025", "prova": "enamed", "edicao": "2025", "janela": true, "tipo": "Caderno 01" },
+    { "id": "enamed-2026", "prova": "enamed", "edicao": "2026", "janela": true, "tipo": "Caderno 01" },
+    { "id": "enamed-2026-reaplicacao", "prova": "enamed", "edicao": "2026-reaplicacao", "janela": true, "tipo": "Caderno 01" },
+
+    { "id": "feluma-2023", "prova": "feluma", "edicao": "2023", "janela": true },
+    { "id": "feluma-2024", "prova": "feluma", "edicao": "2024", "janela": true },
+    { "id": "feluma-2025", "prova": "feluma", "edicao": "2025", "janela": true },
+    { "id": "feluma-2026", "prova": "feluma", "edicao": "2026", "janela": true },
+    { "id": "feluma-2027", "prova": "feluma", "edicao": "2027", "janela": true },
+
+    { "id": "ipsemg-2020", "prova": "ipsemg", "edicao": "2020", "janela": true },
+    { "id": "ipsemg-2021", "prova": "ipsemg", "edicao": "2021", "janela": true },
+    { "id": "ipsemg-2024", "prova": "ipsemg", "edicao": "2024", "janela": true },
+    { "id": "ipsemg-2025", "prova": "ipsemg", "edicao": "2025", "janela": true },
+    { "id": "ipsemg-2026", "prova": "ipsemg", "edicao": "2026", "janela": true },
+
+    { "id": "sus-sp-2022", "prova": "sus-sp", "edicao": "2022", "janela": true },
+    { "id": "sus-sp-2023", "prova": "sus-sp", "edicao": "2023", "janela": true },
+    { "id": "sus-sp-2024", "prova": "sus-sp", "edicao": "2024", "janela": true },
+    { "id": "sus-sp-2025", "prova": "sus-sp", "edicao": "2025", "janela": true },
+    { "id": "sus-sp-2026", "prova": "sus-sp", "edicao": "2026", "janela": true }
+  ]
+}
