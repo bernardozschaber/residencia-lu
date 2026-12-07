@@ -1,6 +1,6 @@
 """Extrai as questões e o gabarito de cada edição em provas/<prova>/<edicao>/.
 
-Gera provas/<prova>/<edicao>/questoes.json (fora do Git, porque contém o texto das provas):
+Gera provas/<prova>/<edicao>/questoes.json:
   [{ "n": 1, "enunciado": "...", "alternativas": {"A": "...", ...}, "gabarito": "C", "anulada": false }]
 
 Uso: .venv/bin/python analise/scripts/extrair.py [id-da-edicao ...]

@@ -63,14 +63,14 @@ js/plan.js           ← motor: semanas, distribuição diária, revisões, simu
 js/ui.js             ← componentes compartilhados (modal da aula, chips, listas)
 js/views/*.js        ← uma tela por arquivo
 js/app.js            ← roteador e menu
-cronogramas-medcof/  ← PDFs originais da MedCof (fora do Git)
+cronogramas-medcof/  ← PDFs originais da MedCof
 analise/
   edicoes.json         ← edições de cada prova que entram na análise
   classificacao/*.json ← cada questão → aula do cronograma (+ anuladas). Sem texto das provas
   especialidades.json  ← aula → pequena área (especialidade)
   scripts/             ← extrair.py (PDF → questoes.json), compacto.py, estatisticas.js
   CURADORIA.md         ← GERADO: relatório completo do que mais cai
-provas/              ← PDFs e texto das provas (fora do Git)
+provas/              ← PDFs, gabaritos e questoes.json extraído de cada prova
 ```
 
 Para refazer as estatísticas depois de mudar uma classificação: `node analise/scripts/estatisticas.js`.

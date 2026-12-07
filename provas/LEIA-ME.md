@@ -17,5 +17,5 @@ Anos: 2022 a 2026 (ENAMED: 2025 e 2026). Se houver mais edições do ENAMED na p
 - Se o nome ou formato for diferente, pode colocar como vier: eu organizo.
 - O que importa é o **gabarito definitivo**, que mostra as questões anuladas.
 
-Os PDFs desta pasta **não vão para o Git** (direitos autorais e tamanho).
-No repositório entram só as classificações e as estatísticas geradas a partir deles.
+Os PDFs e o texto extraído (`questoes.json`) ficam no repositório, que é privado.
+As classificações e as estatísticas ficam em `analise/`.
