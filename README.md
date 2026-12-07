@@ -30,7 +30,7 @@ use **Ajustes → Exportar/Importar backup** para levar o progresso de um aparel
 ## Regras do plano
 
 - **Cronograma:** os 5 cronogramas MedCof (Extensivo 2027 R1 Acesso Direto) foram unidos.
-  O Bloco N de cada área vira a Semana N: 26 semanas e 384 aulas, de 04/01 a 04/07/2027.
+  O Bloco N de cada área vira a Semana N: 26 semanas e 383 aulas, de 04/01 a 04/07/2027.
   As aulas da semana são intercaladas por área e distribuídas de segunda a sexta.
   Sábado é dia de simulado e domingo fica livre. Sobram 9 semanas de folga até a prova.
 - **Pausas:** marcar uma semana como "não vou conseguir estudar" empurra todo o restante uma semana.

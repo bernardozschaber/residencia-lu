@@ -3,7 +3,7 @@
 > Gerado por `analise/scripts/estatisticas.js` em 2026-12-07. Não edite à mão: mude a classificação e rode o script de novo.
 
 **Base:** 27 cadernos de prova, 2338 questões válidas (112 anuladas ficaram de fora).
-Cada questão foi classificada em uma das 384 aulas do cronograma MedCof, pelo conteúdo cobrado (não pela seção da prova).
+Cada questão foi classificada em uma das 383 aulas do cronograma MedCof, pelo conteúdo cobrado (não pela seção da prova).
 
 **Como ler a incidência:** % das questões de uma prova sobre o tema, na média das edições.
 A coluna **Geral** pondera as provas pela preferência da Lu: PSU-MG 25, ENARE / ENAMED 40, FELUMA 9, IPSEMG 8, SUS-SP 5
@@ -25,13 +25,13 @@ ENARE e ENAMED formam uma categoria só, e as duas provas têm o mesmo peso dent
 
 | Área | Geral | PSU-MG | ENARE / ENAMED | FELUMA | IPSEMG | SUS-SP |
 |---|---|---|---|---|---|---|
-| Clínica Médica | **24,0%** | 26,7% | 23,8% | 20,3% | 21,1% | 23,8% |
+| Clínica Médica | **22,8%** | 25,3% | 22,9% | 18,8% | 19,0% | 23,0% |
 | Cirurgia | **17,4%** | 20,8% | 14,4% | 19,6% | 19,1% | 16,8% |
-| Ginecologia e Obstetrícia | **18,5%** | 18,0% | 18,5% | 17,9% | 18,9% | 21,0% |
+| Ginecologia e Obstetrícia | **19,7%** | 19,4% | 19,5% | 19,3% | 21,0% | 21,8% |
 | Pediatria | **21,6%** | 21,7% | 21,9% | 20,6% | 21,8% | 20,5% |
 | Preventiva | **18,5%** | 12,8% | 21,4% | 21,7% | 19,2% | 17,8% |
 
-As áreas seguem a aula em que a questão foi classificada. Exemplo: câncer de colo do útero está no cronograma de Clínica Médica (aula cm-18-3), então conta como CM mesmo quando aparece no bloco de GO da prova.
+As áreas seguem a aula em que a questão foi classificada. Exemplo: rastreamento de câncer de mama está numa aula de Preventiva, então conta como Preventiva mesmo quando aparece no bloco de GO da prova.
 
 ## 2. Pequenas áreas (especialidades)
 
@@ -46,11 +46,11 @@ As áreas seguem a aula em que a questão foi classificada. Exemplo: câncer de 
 | Nefrologia | **2,1%** | 44 | 3,9 | 1,1 | 2,0 | 1,7 | 1,6 |
 | Endocrinologia | **2,1%** | 44 | 1,4 | 2,6 | 2,0 | 1,4 | 2,1 |
 | Pneumologia | **1,8%** | 45 | 2,2 | 1,7 | 0,9 | 1,4 | 3,1 |
-| Oncologia e Cuidados Paliativos | **1,8%** | 40 | 2,2 | 1,4 | 1,4 | 2,3 | 1,4 |
 | Hematologia | **1,4%** | 35 | 1,7 | 1,0 | 2,4 | 1,3 | 1,5 |
 | Geriatria | **1,1%** | 24 | 1,1 | 1,1 | 0,6 | 1,3 | 1,3 |
 | Emergência e Terapia Intensiva | **1,1%** | 29 | 0,6 | 1,4 | – | 1,7 | 1,9 |
 | Neurologia | **0,9%** | 27 | 0,6 | 0,8 | 1,5 | 1,5 | 1,4 |
+| Oncologia e Cuidados Paliativos | **0,5%** | 11 | 0,8 | 0,5 | – | 0,2 | 0,6 |
 | Dermatologia | **0,3%** | 6 | 0,6 | 0,3 | – | 0,2 | 0,2 |
 | Otorrinolaringologia e Oftalmologia | **0,3%** | 3 | 0,6 | 0,3 | – | – | – |
 | Clínica Médica: outros | **0,0%** | 1 | – | – | – | 0,2 | – |
@@ -82,8 +82,8 @@ As áreas seguem a aula em que a questão foi classificada. Exemplo: câncer de 
 | Ginecologia Geral | **4,5%** | 103 | 4,7 | 4,5 | 2,6 | 5,3 | 4,3 |
 | Endocrinologia Ginecológica e Reprodução | **3,5%** | 77 | 4,7 | 2,9 | 3,2 | 3,4 | 3,1 |
 | Obstetrícia: Parto e Puerpério | **2,3%** | 61 | 2,5 | 2,2 | 1,8 | 1,1 | 5,2 |
+| Oncologia Ginecológica | **2,1%** | 55 | 1,7 | 2,0 | 2,6 | 3,6 | 2,1 |
 | Obstetrícia: Pré-natal e Fisiologia | **1,4%** | 43 | 1,1 | 1,3 | 2,3 | 1,2 | 3,1 |
-| Oncologia Ginecológica | **0,9%** | 26 | 0,3 | 1,1 | 1,2 | 1,5 | 1,3 |
 | Mastologia | **0,5%** | 17 | – | 0,6 | 0,9 | 0,8 | 1,0 |
 
 ### Pediatria
@@ -133,7 +133,7 @@ Tag = classificação de prioridade da MedCof, para comparar com a incidência r
 | 3 | Vacinação `ped-17-1` | PED | Diamante | **1,3%** | 31 | 21/27 | ENARE / ENAMED 1,6%, SUS-SP 1,5% |
 | 4 | Assistência ao Parto `go-04-1` | GO | Diamante | **1,3%** | 38 | 14/27 | SUS-SP 3,7%, ENARE / ENAMED 1,3% |
 | 5 | Anticoncepção `go-14-1` | GO | Diamante | **1,3%** | 27 | 18/27 | FELUMA 1,8%, ENARE / ENAMED 1,3% |
-| 6 | Câncer de Colo de Útero `cm-18-3` | CM | Diamante | **1,2%** | 29 | 20/27 | IPSEMG 2,1%, FELUMA 1,4% |
+| 6 | Câncer de Colo de Útero `go-18-2` | GO | Diamante | **1,2%** | 29 | 20/27 | IPSEMG 2,1%, FELUMA 1,4% |
 | 7 | Infecções e Gravidez `go-07-1` | GO | Diamante | **1,1%** | 23 | 17/27 | FELUMA 1,5%, PSU-MG 1,4% |
 | 8 | Arboviroses e Icterícias Febris `cm-11-1` | CM | Diamante | **1,0%** | 15 | 10/27 | PSU-MG 1,7%, ENARE / ENAMED 1,0% |
 | 9 | Dor Torácica Coronariana `cm-05-1` | CM | Diamante | **1,0%** | 19 | 15/27 | ENARE / ENAMED 1,3%, SUS-SP 1,0% |
@@ -195,7 +195,7 @@ Temas presentes em pelo menos 2/3 das edições: são os "fundamentais".
 
 - **Vacinação** (PED, Diamante): caiu em 21/27 edições, 31 questões
 - **Vigilância em Saúde** (PREV, Diamante): caiu em 20/27 edições, 37 questões
-- **Câncer de Colo de Útero** (CM, Diamante): caiu em 20/27 edições, 29 questões
+- **Câncer de Colo de Útero** (GO, Diamante): caiu em 20/27 edições, 29 questões
 - **Anticoncepção** (GO, Diamante): caiu em 18/27 edições, 27 questões
 
 ## 5. Onde a incidência real discorda da tag MedCof
@@ -269,7 +269,7 @@ são base para outras e quase nunca são o assunto principal de uma questão.
 
 **Clínica Médica** (8): Antibióticos 0 (Diamante); Antibióticos I (Diamante); Antibióticos II (Diamante); Ventilação Mecânica (Vermelha); Tumores Hipofisários (Vermelha); Otologia (Verde); Rinologia (Verde); Bucofaringolaringologia (Amarela)
 
-**Cirurgia** (25): Introdução ao Extensivo e Como Acertar Questões de Prova (Verde); Trauma: Medidas Auxiliares, FAST e Demais Avaliações (Vermelha); Trauma: Encerramento (Diamante); Priapismo (Vermelha); Hérnias de Hiato (Bônus); Síndrome Compartimental Intra-abdominal (Amarela); Fraturas de Face (Bônus); CEC de Canal Anal (Vermelha); Ferimento Descolante (Vermelha); Cirurgia Geral: Respiro e Próximos Passos (Verde); Metástases Hepáticas de Câncer Colorretal (Bônus); Síndrome de Fournier (Diamante); Isquemia de Membros Inferiores (Amarela); Trauma Vascular (Bônus); Estenose Carotídea (Bônus); Cirurgia: Resumão/Encerramento (Diamante); Diagnósticos Diferenciais Das Massas Cervicais (Verde); Síndromes Compressivas na Cirurgia Vascular (Bônus); Síndromes Aórticas Agudas (Bônus); Transplante Hepático (Bônus); Mediastino (Bônus); Glândulas Salivares (Bônus); Neurocirurgia (Bônus); Anomalias Congênitas em Cabeça e Pescoço (Amarela); Cirurgia Cardíaca (Bônus)
+**Cirurgia** (24): Trauma: Medidas Auxiliares, FAST e Demais Avaliações (Vermelha); Trauma: Encerramento (Diamante); Priapismo (Vermelha); Hérnias de Hiato (Bônus); Síndrome Compartimental Intra-abdominal (Amarela); Fraturas de Face (Bônus); CEC de Canal Anal (Vermelha); Ferimento Descolante (Vermelha); Cirurgia Geral: Respiro e Próximos Passos (Verde); Metástases Hepáticas de Câncer Colorretal (Bônus); Síndrome de Fournier (Diamante); Isquemia de Membros Inferiores (Amarela); Trauma Vascular (Bônus); Estenose Carotídea (Bônus); Cirurgia: Resumão/Encerramento (Diamante); Diagnósticos Diferenciais Das Massas Cervicais (Verde); Síndromes Compressivas na Cirurgia Vascular (Bônus); Síndromes Aórticas Agudas (Bônus); Transplante Hepático (Bônus); Mediastino (Bônus); Glândulas Salivares (Bônus); Neurocirurgia (Bônus); Anomalias Congênitas em Cabeça e Pescoço (Amarela); Cirurgia Cardíaca (Bônus)
 
 **Ginecologia e Obstetrícia** (3): Interrupção Legal da Gestação (Amarela); Transtornos Psiquiátricos na Gestação e Pós-parto (Amarela); Cardiopatias na Gravidez (Vermelha)
 
@@ -288,7 +288,7 @@ são base para outras e quase nunca são o assunto principal de uma questão.
 | 3 | Acidente de Trabalho | PREV | 1,9% | 3/5 |
 | 4 | Arboviroses e Icterícias Febris | CM | 1,7% | 3/5 |
 | 5 | Distúrbios Hidroeletrolíticos | CM | 1,4% | 3/5 |
-| 6 | Câncer de Colo de Útero | CM | 1,4% | 3/5 |
+| 6 | Câncer de Colo de Útero | GO | 1,4% | 3/5 |
 | 7 | Infecções e Gravidez | GO | 1,4% | 4/5 |
 | 8 | Gasometria Arterial | CM | 1,4% | 5/5 |
 | 9 | Diarreia Aguda | PED | 1,4% | 3/5 |
@@ -317,7 +317,7 @@ são base para outras e quase nunca são o assunto principal de uma questão.
 | 12 | Infecções e Gravidez | GO | 1,0% | 5/7 |
 | 13 | Transtornos Relacionados a Substâncias e Transtorno do Jogo | PREV | 1,0% | 5/7 |
 | 14 | Intoxicações, Perda Auditiva Induzida por Ruído (PAIRO) e Burnout | PREV | 1,0% | 4/7 |
-| 15 | Câncer de Colo de Útero | CM | 1,0% | 4/7 |
+| 15 | Câncer de Colo de Útero | GO | 1,0% | 4/7 |
 
 ### FELUMA (5 cadernos)
 
@@ -345,7 +345,7 @@ são base para outras e quase nunca são o assunto principal de uma questão.
 |---|---|---|---|---|
 | 1 | Indicadores de Saúde | PREV | 2,1% | 4/5 |
 | 2 | Vigilância em Saúde | PREV | 2,1% | 5/5 |
-| 3 | Câncer de Colo de Útero | CM | 2,1% | 5/5 |
+| 3 | Câncer de Colo de Útero | GO | 2,1% | 5/5 |
 | 4 | Níveis de Prevenção | PREV | 1,9% | 5/5 |
 | 5 | Hipertensão e Gravidez | GO | 1,9% | 4/5 |
 | 6 | Corrimentos Vaginais | GO | 1,5% | 5/5 |
@@ -554,7 +554,7 @@ O que exatamente foi perguntado, questão por questão.
 - SUS-SP 2024, Q99: Contracepção de emergência: DIU de cobre
 - SUS-SP 2026, Q77: Contracepção no puerpério
 
-### Câncer de Colo de Útero `cm-18-3` · 1,2%
+### Câncer de Colo de Útero `go-18-2` · 1,2%
 
 - PSU-MG 2024, Q52: Vacina HPV na mulher com HIV
 - PSU-MG 2024, Q56: Rastreamento do câncer de colo: idade de início

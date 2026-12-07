@@ -209,7 +209,7 @@ md.push(`# Curadoria das provas-alvo
 > Gerado por \`analise/scripts/estatisticas.js\` em ${INCIDENCIA.geradoEm}. Não edite à mão: mude a classificação e rode o script de novo.
 
 **Base:** ${cadernosLista.length} cadernos de prova, ${totalValidas} questões válidas (${totalAnuladas} anuladas ficaram de fora).
-Cada questão foi classificada em uma das 384 aulas do cronograma MedCof, pelo conteúdo cobrado (não pela seção da prova).
+Cada questão foi classificada em uma das ${AULAS.length} aulas do cronograma MedCof, pelo conteúdo cobrado (não pela seção da prova).
 
 **Como ler a incidência:** % das questões de uma prova sobre o tema, na média das edições.
 A coluna **Geral** pondera as provas pela preferência da Lu: ${provasComDados.map((id) => `${nomeProva[id]} ${PESOS_PROVAS[id]}`).join(", ")}
@@ -229,7 +229,7 @@ md.push(`## 1. Grandes áreas
 |---|---|${provasComDados.map(() => "---").join("|")}|
 ${AREAS.map((a) => `| ${NOME_AREA[a]} | **${fmt(areasGeral[a])}%** | ${provasComDados.map((id) => fmt(areasPorProva[id][a]) + "%").join(" | ")} |`).join("\n")}
 
-As áreas seguem a aula em que a questão foi classificada. Exemplo: câncer de colo do útero está no cronograma de Clínica Médica (aula cm-18-3), então conta como CM mesmo quando aparece no bloco de GO da prova.
+As áreas seguem a aula em que a questão foi classificada. Exemplo: rastreamento de câncer de mama está numa aula de Preventiva, então conta como Preventiva mesmo quando aparece no bloco de GO da prova.
 `);
 
 md.push(`## 2. Pequenas áreas (especialidades)\n`);
