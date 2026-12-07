@@ -290,3 +290,5 @@ table.tbl { width: 100%; border-collapse: collapse; font-size: 13.5px; }
   .item .q input { width: 44px; }
 }
 a.chip { text-decoration: none; color: inherit; } a.chip:hover { border-color: var(--or-300, #fdba74); }
+.btn.pdf { background: var(--or-50); border-color: var(--or-300); color: var(--or-700); }
+.btn.pdf:hover { background: var(--or-500); border-color: var(--or-500); color: #fff; }

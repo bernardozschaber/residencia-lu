@@ -17,7 +17,7 @@ Views.simulados = {
         <div>
           <div class="row" style="gap:8px"><span class="sim-name" style="font-weight:700">${UI.esc(x.rotulo)}</span>
             ${x.tipo === "medcof" ? `<span class="chip or">MedCof</span>` : x.tipo === "antiga" ? `<span class="chip">prova antiga</span>` : ""}
-            ${x.chave && PDF_PROVAS[x.chave] ? `<a class="btn sm" href="${PDF_PROVAS[x.chave]}" target="_blank" rel="noopener" title="Abrir a prova em PDF">PDF da prova</a>` : ""}
+            ${x.chave && PDF_PROVAS[x.chave] ? `<a class="btn sm pdf" href="${PDF_PROVAS[x.chave]}" target="_blank" rel="noopener" title="Abrir a prova em PDF">📄 PDF da prova</a>` : ""}
             ${x.adaptacao ? `<span class="chip">adaptação</span>` : ""}
             ${proximo && proximo.i === x.i ? `<span class="chip or">próximo</span>` : ""}
             <button class="btn ghost sm" data-trocar="${x.i}" title="Trocar a prova deste sábado">trocar</button>
