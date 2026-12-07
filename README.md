@@ -23,8 +23,8 @@ use **Ajustes → Exportar/Importar backup** para levar o progresso de um aparel
 | **Revisões** | Agenda e mapa completo das revisões 7-14-28 (flashcards MedCof) |
 | **Simulados** | 32 sábados com nota, evolução, troca de prova e lista reserva |
 | **Metas** | Meta de questões diária, semanal e total, por área e semana a semana |
-| **Análise de Provas** | As 5 últimas edições de cada prova-alvo (estrutura pronta para a análise) |
-| **Guia Estatístico** | O que é fundamental e o que pode ser pulado, por área |
+| **Análise de Provas** | As últimas edições de cada prova-alvo, analisadas questão por questão: áreas e temas que mais caem em cada prova |
+| **Guia Estatístico** | Prioridade MedCof + incidência real (%) de cada tema e especialidade nas provas-alvo |
 | **Caderno de Erros** | F.A. / F.I. / F.C. (com assunto), tema, questão e observação |
 
 ## Regras do plano
@@ -41,9 +41,13 @@ use **Ajustes → Exportar/Importar backup** para levar o progresso de um aparel
   pela ordem de preferência (PSU-MG → ENARE = ENAMED → Santa Casa MG → FELUMA → IPSEMG → SUS-SP)
   e feitas da mais antiga para a mais recente. O último simulado é o PSU-MG 2026.
 - **Metas de questões:** meta por aula conforme a prioridade MedCof (Diamante 40, Verde 25,
-  Amarela 15, Vermelha 10, Bônus 5), multiplicada pelo peso da área nas provas principais (PSU-MG, ENARE e ENAMED).
+  Amarela 15, Vermelha 10, Bônus 5), multiplicada pelo peso da área nas provas principais (PSU-MG e a categoria ENARE / ENAMED).
   A soma da semana é dividida de segunda a sexta. A reta final tem 80 questões por dia útil.
   Todos os valores podem ser editados em Ajustes.
+- **Incidência:** cada questão das provas foi ligada a uma aula do cronograma. Incidência de um tema numa prova =
+  questões do tema ÷ questões válidas da edição, na média das edições. A incidência geral pondera as provas por
+  `PESOS_PROVAS` (PSU-MG 25, ENARE / ENAMED 40, Santa Casa 13, FELUMA 9, IPSEMG 8, SUS-SP 5). ENARE e ENAMED
+  formam uma categoria só, com o mesmo peso para as duas provas dentro dela. Anuladas ficam de fora. O modal de cada aula mostra a % e a lista de questões que já caíram.
 
 ## Estrutura
 
@@ -51,7 +55,8 @@ use **Ajustes → Exportar/Importar backup** para levar o progresso de um aparel
 index.html
 css/style.css
 js/data/aulas.js     ← 384 aulas extraídas dos PDFs (bloco, área, título, professor, prioridade)
-js/data/provas.js    ← provas-alvo, anos, INCIDENCIA e ANALISE_PROVAS (a preencher)
+js/data/provas.js    ← provas-alvo, edições e pesos de cada prova
+js/data/incidencia.js← GERADO: incidência por área, especialidade e tema; análise de cada edição
 js/dates.js          ← utilitários de data
 js/store.js          ← estado salvo no navegador + backup
 js/plan.js           ← motor: semanas, distribuição diária, revisões, simulados, metas
@@ -59,10 +64,18 @@ js/ui.js             ← componentes compartilhados (modal da aula, chips, lista
 js/views/*.js        ← uma tela por arquivo
 js/app.js            ← roteador e menu
 cronogramas-medcof/  ← PDFs originais
+analise/
+  edicoes.json         ← edições de cada prova que entram na análise
+  classificacao/*.json ← cada questão → aula do cronograma (+ anuladas). Sem texto das provas
+  especialidades.json  ← aula → pequena área (especialidade)
+  scripts/             ← extrair.py (PDF → questoes.json), compacto.py, estatisticas.js
+  CURADORIA.md         ← GERADO: relatório completo do que mais cai
+provas/              ← PDFs e texto das provas (fora do Git)
 ```
+
+Para refazer as estatísticas depois de mudar uma classificação: `node analise/scripts/estatisticas.js`.
 
 ## Próximos passos
 
-1. Analisar as últimas provas de cada concurso (5 edições; ENAMED desde 2025) e preencher `INCIDENCIA` e `ANALISE_PROVAS` em `js/data/provas.js`.
-   O Guia Estatístico, as Metas e a Análise de Provas usam esses dados automaticamente.
+1. Se as provas da Santa Casa de BH aparecerem: classificar, rodar `node analise/scripts/estatisticas.js` e rever os pesos.
 2. Se ela for usar em mais de um aparelho, sincronizar os dados (hoje é feito por backup manual).
