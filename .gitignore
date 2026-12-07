@@ -3,3 +3,4 @@ node_modules/
 provas/*
 !provas/LEIA-ME.md
 .venv/
+cronogramas-medcof/*.pdf
