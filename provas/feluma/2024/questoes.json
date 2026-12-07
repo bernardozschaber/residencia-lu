@@ -1,0 +1,902 @@
+[
+ {
+  "n": 1,
+  "enunciado": "Paciente do sexo masculino, 60 anos, foi diagnosticado com um tumor maligno no cólon sigmoide após uma colonoscopia. O exame histopatológico revelou um adenocarcinoma invasivo em submucosa e muscular, bem diferenciado. Qual a opção mais adequada de tratamento para esse paciente?",
+  "alternativas": {
+   "A": "Radioterapia isolada.",
+   "B": "Hemicolectomia direita.",
+   "C": "Ressecção local endoscópica.",
+   "D": "Ressecção segmentar do cólon sigmoide e linfadenectomia."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 2,
+  "enunciado": "Paciente do sexo feminino, 42 anos, adentra o pronto atendimento com lesão em dorso, arredondada, com diâmetro de cerca de 3 cm, que previamente apresentava crescimento lento, era móvel, de consistência firme e flutuante. No momento apresenta dor local, endurecimento, perda de planos e rubor local. As alterações na lesão começaram há cerca de 36 horas. Considerando o quadro clínico apresentado, assinale a alternativa que apresenta o diagnóstico provável e a conduta adequada para o quadro no momento do atendimento.",
+  "alternativas": {
+   "A": "Cisto sebáceo infectado - drenagem simples.",
+   "B": "Cisto sebáceo não complicado - drenagem simples.",
+   "C": "Cisto sebáceo infectado - exérese cirúrgica do cisto.",
+   "D": "Cisto sebáceo não complicado - exérese cirúrgica do cisto."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 3,
+  "enunciado": "Paciente do sexo feminino, 50 anos, foi submetida a uma cirurgia abdominal de emergência devido a uma perfuração intestinal decorrente de um quadro de diverticulite aguda. No pós-operatório, a paciente apresenta uma ferida cirúrgica com bordas edemaciadas, eritematosas e com secreção purulenta. A análise dos exames laboratoriais revela uma contagem elevada de leucócitos e um aumento nos níveis de proteína C reativa. Diante desse quadro, o médico assistente suspeita de uma infecção da ferida cirúrgica. Qual é a conduta apropriada nesse caso?",
+  "alternativas": {
+   "A": "Administrar uma dose única de um antibiótico de amplo espectro.",
+   "B": "Realizar a drenagem da secreção purulenta da ferida e prescrever um esquema antibiótico adequado à infecção.",
+   "C": "Observar o quadro e reavaliar em uma semana, caso haja persistência dos sinais de infecção, iniciar tratamento com antibióticos.",
+   "D": "Realizar uma limpeza da ferida com solução fisiológica e posterior aplicação de uma pomada apropriada para o tratamento de infecções."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 4,
+  "enunciado": "Paciente do sexo masculino, 40 anos, dá entrada no pronto-socorro com queixa de dor torácica súbita, dispneia intensa e tosse produtiva. No exame físico, apresenta taquipneia cianose de extremidades, FR = 38 ipm, SpO₂ = 88% em ar ambiente. Ao exame do tórax, é observado desvio da traqueia para o lado direito e redução do murmúrios vesiculares em todo o hemitórax esquerdo. A radiografia de tórax revela colapso pulmonar total do hemitórax esquerdo. Qual é a intervenção imediata para esta situação clínica?",
+  "alternativas": {
+   "A": "Cricotireoidostomia.",
+   "B": "Drenagem torácica.",
+   "C": "Intubação orotraqueal.",
+   "D": "Toracotomia de emergência."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 5,
+  "enunciado": "Paciente do sexo masculino, 45 anos, com diagnóstico de doença renal crônica, é atendido em unidade de pronto atendimento de um hospital escola com quadro de dor lombar persistente. O médico plantonista está acompanhado de quatro internos. Após prescrição de medicação para controle álgico, o médico indica a realização de um exame de imagem para esclarecimento diagnóstico e avaliação de complicações. Cada interno sugere um exame diferente, porém apenas um acertou a indicação. Em relação ao caso acima, qual das afirmações é a correta?",
+  "alternativas": {
+   "A": "A ultrassonografia é o método mais adequado para avaliar a dor lombar, pois não envolve radiação nem contraste.",
+   "B": "A radiografia de abdome agudo é o exame de escolha, pois tem baixo custo, não envolve contraste e permite a visualização direta dos órgãos retroperitoneais.",
+   "C": "A ressonância magnética com contraste é a primeira escolha para avaliação da dor lombar em pacientes com doença renal crônica, devido à menor exposição à radiação.",
+   "D": "A tomografia computadorizada sem contraste é o exame de escolha para avaliar dor lombar, devido a sua alta sensibilidade para visualizar estruturas retroperitoneais."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 6,
+  "enunciado": "Paciente do sexo masculino, 50 anos, com histórico de tabagismo e consumo excessivo de álcool, procura atendimento médico com queixa de dor abdominal intensa há 3 dias. Ao exame físico, apresenta abdome distendido, sensibilidade à palpação profunda em quadrante superior direito e resistência muscular aumentada nesta região. Qual a hipótese diagnóstica mais provável?",
+  "alternativas": {
+   "A": "Pancreatite aguda.",
+   "B": "Colangite aguda.",
+   "C": "Colecistite aguda.",
+   "D": "Apendicite aguda."
+  },
+  "gabarito": null,
+  "anulada": true
+ },
+ {
+  "n": 7,
+  "enunciado": "Paciente, 45 anos, é trazido à emergência após um acidente de carro grave. Ele apresenta hipotensão, taquicardia, taquipneia e desorientação. Ao exame físico, você identifica crepitação subcutânea no pescoço. Qual a principal suspeita diagnóstica e conduta inicial para este paciente?",
+  "alternativas": {
+   "A": "Tamponamento cardíaco; realizar pericardiocentese emergencial.",
+   "B": "Pneumotórax hipertensivo; realizar drenagem pleural com agulha.",
+   "C": "Lesão da aorta torácica; realizar tomografia computadorizada de tórax.",
+   "D": "Embolia pulmonar; iniciar imediatamente anticoagulação com heparina."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 8,
+  "enunciado": "Paciente, 70 anos, com múltiplas comorbidades, encontra -se internado devido a um quadro de hematêmese de origem gástrica. Após realizar exames complementares, foi estabelecido o diagnóstico de úlcera gástrica sangrante refratária ao tratamento clínico. O paciente encontra-se extremamente debilitado e incapaz de compreender adequadamente os riscos e benefícios do procedimento cirúrgico a ser realizado. Nesse caso, qual a conduta adequada em relação à obtenção do consentimento livre e esclarecido?",
+  "alternativas": {
+   "A": "Realizar o procedimento cirúrgico sem a necessidade de obtenção de consentimento do paciente ou familiar.",
+   "B": "Esperar até que o paciente esteja lúcido e capaz de compreender os riscos e benefícios do procedimento antes de obter o consentimento.",
+   "C": "Solicitar o consentimento de um familiar próximo, explicando de forma clara e simples os riscos e benefícios do procedimento cirúrgico.",
+   "D": "Realizar o procedimento cirúrgico apenas com o consentimento do médico responsável pelo paciente, sem a necessidade de obter o consentimento de familiar ou responsável legal."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 9,
+  "enunciado": "Qual é o melhor exame de imagem para avaliar um paciente de 45 anos com dor abdominal difusa, que se manifesta intermitentemente e com piora progressiva há uma semana, e não melhora com analgésicos comuns?",
+  "alternativas": {
+   "A": "Radiografia simples de abdome.",
+   "B": "Ressonância magnética abdominal.",
+   "C": "Ultrassonografia abdominal com doppler.",
+   "D": "Tomografia computadorizada abdominal com contraste venoso e arterial."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 10,
+  "enunciado": "Os transplantes são atos nos quais partes do corpo humano podem ser retiradas de pessoas vivas ou falecidas (doadores), para serem usadas no tratamento de outras pessoas (receptores), com o objetivo de restaurar as funções de um órgão ou tecido doente. Sobre a lei que regulamenta a remoção de órgãos, tecidos e partes do corpo humano para fins de transplante e tratamentos no Brasil, é correto afirmar:",
+  "alternativas": {
+   "A": "é permitida à pessoa juridicamente capaz dispor gratuitamente de tecidos, órgãos e partes do próprio corpo vivo, para fins terapêuticos ou para transplantes em cônjuges ou parentes consanguíneos até o quarto grau, ou em qualquer outra pessoa, mediante autorização judicial, dispensada esta em relação à medula óssea.",
+   "B": "a remoção post mortem de tecidos, órgãos ou partes do corpo de pessoas não identificadas poderá ser feita desde que precedida de diagnóstico de morte encefálica, constatada e registrada por dois médicos não participantes das equipes de remoção e transplante.",
+   "C": "a retirada post mortem de tecidos, órgãos ou partes do corpo humano destinados a transplante deverá ser precedida de diagnóstico de morte encefálica, constatada e registrada por dois médicos, sendo um deles participante de equipe de remoção e transplante.",
+   "D": "salvo manifestação de vontade em contrário, presume -se autorizada a doação de tecidos, órgãos ou partes do corpo humano, para finalidade de transplantes ou terapêutica post mortem, desde que os testes de triagem para diagnóstico de infecção e infestação exigidos em normas regulamentares sejam realizados."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 11,
+  "enunciado": "Paciente, 45 anos, chega à emergência com queixa de dor abdominal difusa, vômitos e distensão abdominal. Ao exame físico, apresenta sensibilidade à palpação e ruídos hidroaéreos ausentes. A radiografia simples de abdome evidencia dilatação difusa de alças. Diante desses achados, qual o diagnóstico mais provável e conduta inicial apropriada?",
+  "alternativas": {
+   "A": "Apendicite aguda. Laparotomia exploradora.",
+   "B": "Pancreatite aguda. Jejum, soroterapia e prescrição de analgesia com opioide.",
+   "C": "Obstrução intestinal. Passagem de sonda nasogástrica e avaliação tomográfica com contraste.",
+   "D": "Peritonite bacteriana espontânea. Início de antibioticoterapia de amplo espectro e punção guiada por USG para coleta de líquido ascítico para cultura."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 12,
+  "enunciado": "Durante uma cirurgia de emergência, um paciente apresenta uma lesão perfurante no estômago. Após a realização da sutura da lesão, observa -se que o paciente apresenta uma elevação da glicemia e uma diminuição da lipólise em relação ao estado basal pré - operatório. Essa resposta fisiológica pode ser explicada pela liberação do seguinte hormônio:",
+  "alternativas": {
+   "A": "Insulina.",
+   "B": "Glucagon.",
+   "C": "Epinefrina.",
+   "D": "Cortisol."
+  },
+  "gabarito": null,
+  "anulada": true
+ },
+ {
+  "n": 13,
+  "enunciado": "Paciente, 45 anos, procura atendimento médico com queixa de dor abdominal com início súbito há cerca de 6 horas. Ele relata que a dor é em cólica, de forte intensidade, localizada na região epigástrica, e que irradia para o dorso. O paciente afirma que a dor é contínua, não melhora com medidas simples como repouso ou antiácidos, e está associada a náuseas e vômitos. Ao realizar o exame físico, o médico nota que o paciente apresenta dor à palpação profunda no quadrante superior direito do abdome e um sinal de Murphy positivo. Com base nesses achados clínicos, qual é o diagnóstico mais provável?",
+  "alternativas": {
+   "A": "Pancreatite aguda.",
+   "B": "Apendicite aguda.",
+   "C": "Colecistite aguda.",
+   "D": "Úlcera péptica perfurada."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 14,
+  "enunciado": "Paciente, 62 anos, é admitido no pronto-socorro com febre, icterícia, dor abdominal e náuseas. Ao exame físico, observa -se hepatomegalia e colúria. Análises laboratoriais revelam aumento de bilirrubina direta e indireta, além de elevação das transaminases. O exame de imagem mais adequado para o diagnóstico inicial dessa condição é:",
+  "alternativas": {
+   "A": "endoscopia digestiva alta.",
+   "B": "ultrassonografia abdominal.",
+   "C": "ressonância magnética do abdome.",
+   "D": "tomografia computadorizada abdominopélvica."
+  },
+  "gabarito": null,
+  "anulada": true
+ },
+ {
+  "n": 15,
+  "enunciado": "Um paciente de 45 anos chega ao pronto-socorro após sofrer um acidente automobilístico. Ele apresenta ferimentos na face, sangramento nasal ativo e dificuldade respiratória. Ao exame físico, você observa equimose periorbital bilateral, deformidade nasal, crepitação ao toque da face e pouca mobilidade mandibular. Qual é a intervenção mais apropriada para esse paciente?",
+  "alternativas": {
+   "A": "Administrar oxigênio suplementar e manter a via aérea pérvia.",
+   "B": "Realizar traqueostomia de emergência para assegurar a via aérea.",
+   "C": "Estabilizar a coluna cervical e intubar o paciente para proteger a via aérea.",
+   "D": "Realizar uma tomografia computadorizada de face e mandíbula para avaliar melhor a extensão dos ferimentos."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 16,
+  "enunciado": "Paciente, 40 anos, apresenta sintomas de tristeza profunda, perda de interesse nas atividades diárias, alteração no apetite e no sono, falta de energia e desejo de morrer. Esses sintomas estão presentes há pelo menos duas semanas e causam significativo prejuízo em sua vida pessoal e profissional. Foram descartadas condições clínicas de diagnósticos diferenciais (tóxicas, infecciosas, metabólicas, estruturais), segundo anamnese pormenorizada, exame clínico completo e propedêutica laboratorial direcionada. Com base nesse caso clínico, qual o diagnóstico mais provável?",
+  "alternativas": {
+   "A": "Esquizofrenia.",
+   "B": "Transtorno de pânico.",
+   "C": "Transtorno depressivo maior.",
+   "D": "Transtorno de ansiedade generalizada."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 17,
+  "enunciado": "Paciente, 65 anos, apresenta -se ao pronto atendimento com queixa de início súbito de fraqueza no braço e na perna direita. Ao exame físico, o paciente demonstra incapacidade de levantar o braço direito e arrasta o pé direito ao caminhar, há dificuldade para falar, com disartria evidente. Foi mantido sob monitorização, completa da anamnese e exame físico direcionados, glicemia capilar realizada sem alterações significativas. Qual é a intervenção inicial mais apropriada para esse paciente?",
+  "alternativas": {
+   "A": "Realização de angiografia cerebral.",
+   "B": "Administração de ácido acetilsalicílico.",
+   "C": "Administração de trombolítico intravenoso.",
+   "D": "Realização de tomografia computadorizada de crânio sem contraste."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 18,
+  "enunciado": "Paciente do sexo feminino, 30 anos, consulta seu médico com um histórico de epistaxes frequentes desde a infância, bem como menstruações prolongadas e com alto fluxo. Sangramentos excessivos após exodontias. Ela relata que outros membros de sua família também têm o mesmo histórico de sangramentos excessivos. Os exames de laboratório revelam um tempo de protrombina (TAP) e um Tempo de Tromboplastina Parcial Ativada (TTPA), dentro da faixa da normalidade, porém uma plaquetopenia leve é vista em exame, com plaquetometria em torno de 100.000. Qual é o diagnóstico mais provável para esta paciente?",
+  "alternativas": {
+   "A": "Hemofilia A.",
+   "B": "Trombocitose essencial.",
+   "C": "Doença de von Willebrand.",
+   "D": "Púrpura trombocitopênica idiopática (PTI)."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 19,
+  "enunciado": "Paciente, 55 anos, apresenta -se com queixas de dor abdominal, perda de peso inexplicada, sudorese noturna importante. Após uma série de exames, e biópsia por endoscopia, é diagnosticado com um linfoma não Hodgkin gástrico. Qual é o tratamento mais apropriado para essa condição?",
+  "alternativas": {
+   "A": "Quimioterapia.",
+   "B": "Radioterapia de alta dose.",
+   "C": "Remoção cirúrgica do tumor.",
+   "D": "Endoscopia para biópsia adicional."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 20,
+  "enunciado": "Paciente, 50 anos, se apresenta com dor no peito e dispneia durante a atividade física e é submetido a um teste ergométrico (ergometria). Durante o teste, ele alcança uma frequência cardíaca máxima adequada para sua idade. O eletrocardiograma (ECG) obtido durante o teste é o da figura abaixo. Qual é a interpretação mais provável desse resultado?",
+  "alternativas": {
+   "A": "Este é um achado normal que não demanda investigação adicional.",
+   "B": "A dor no peito e a dispneia são provavelmente de origem não cardíaca, e a investigação cardíaca não é necessária.",
+   "C": "O paciente apresenta uma condição cardíaca significativa, exigindo hospitalização e tratamento para síndrome coronariana aguda.",
+   "D": "A depressão do segmento ST durante o teste sugere isquemia, indicando a necessidade de avaliação para doença arterial coronariana."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 21,
+  "enunciado": "Paciente do sexo feminino, 22 anos, admitida num hospital público devido a dor abdominal, náuseas, dispneia e febre. Trata -se de uma paciente portadora de Lúpus Eritematoso Sistêmico (LES) e Síndrome do Anticorpo Antifosfolípide (SAAF), em anticoagulação. Não apresentava tosse. Ao exame físico, encontrava-se hipocorada e hipoxêmica, porém estável hemodinamicamente. Exames admissionais revelaram hemoglobina de 7.4g/dL, além de proteína C reativa e velocidade de hemossedimentação elevados. Realizada tomografia tóraco -abdominal que não revelou alterações e o exame de urina apresentou resultado inocente. No segundo dia de admissão, paciente intercorre com sonolência, piora da dispneia e hipoxemia, além de hipotensão. Exames da urgência revelaram hemoglobina de 2.6g/dL, além de lactato desidrogenase elevado, hiperbilirrubinemia e RNI de 5. Valores de C3 e C4 encontram - se consumidos. Com relação ao atendimento ofertado a esta paciente, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "A pesquisa de Coombs direto será negativa.",
+   "B": "A pulsoterapia com metilpredinisolona está indicada.",
+   "C": "A transfusão de concentrado de hemácias está proscrita pela hemólise.",
+   "D": "A anticoagulação plena deve ser mantida neste contexto devido a presença de SAAF."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 22,
+  "enunciado": "Uma mulher de 25 anos dá entrada em uma Unidade de Pronto Atendimento com quadro de palpitações. Na admissão foi realizado o seguinte eletrocardiograma. Sobre este caso, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "Se a paciente estiver instável hemodinamicamente pode ser tratada com cardioversão elétrica não sincronizada.",
+   "B": "O tratamento requer o uso de amiodarona em bomba de infusão, que deverá converter o ritmo para sinusal.",
+   "C": "Massagem do seio carotídeo não deve ser realizada, pelo risco de provocar fibrilação ventricular.",
+   "D": "O ritmo observado no ECG pode ser curado por ablação por radiofrequência."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 23,
+  "enunciado": "Paciente, 35 anos, previamente hígido, apresenta -se à sala de emergência com quadro de dor torácica aguda. Ele descreve a dor como em pontada e agravada pela respiração profunda ou pela mudança de posição. O paciente também relata febre baixa e mal-estar geral. O eletrocardiograma revelou elevação do segmento ST e infradesnivelamento do segmento PR difusos, exceto em aVR. Exames laboratoriais realizados mostraram leucocitose, além de proteína C-reativa e troponina elevadas. Qual a conduta mais adequada, levando-se em consideração o diagnóstico desse paciente?",
+  "alternativas": {
+   "A": "Iniciar anticoagulação com enoxaparina.",
+   "B": "Administrar inibidores da bomba de prótons.",
+   "C": "Iniciar tratamento com anti-inflamatórios não esteroidais.",
+   "D": "Encaminhar o paciente para angioplastia coronariana invasiva imediatamente."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 24,
+  "enunciado": "Paciente do sexo masculino, 34 anos, internado em contexto de primodiagnóstico de HIV devido à febre, cefaleia e sonolência. Evoluiu com rebaixamento do sensório, sendo intubado e encaminhado a tomografia seguido de punção liquórica que apresentou pressão de abertura de 27 e análise bioquímica do líquor revelou glicose de 40 mg/dL, celularidade de 35 cels/microL, proteinorraquia de 200 mg/dL, além de cultura positiva para Criptococcus neoformans. A respeito do manejo desse paciente, assinale a alternativa que apresenta as condutas corretas.",
+  "alternativas": {
+   "A": "Iniciar tratamento combinado de anfotericina B e fluconazol, além de punção liquórica frequente.",
+   "B": "Iniciar tratamento combinado de anfotericina B e fluconazol, além de início de terapia antirretroviral.",
+   "C": "Iniciar tratamento combinado de itraconazol e fluconazol, além de aciclovir e nova tomografia de crânio.",
+   "D": "Iniciar tratamento combinado de anfotericina B e voriconazol, além de terapia antirretroviral e punção liquórica frequente."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 25,
+  "enunciado": "Paciente, 60 anos, com história de hipertensão arterial sistêmica e diabetes tipo 2, busca atendimento médico apresentando queixas de desconforto torácico recorrente. Ao exame físico, o paciente encontra-se estável hemodinamicamente e não apresenta alterações relevantes. O médico suspeita de angina estável. Qual é a intervenção inicial apropriada nessa situação?",
+  "alternativas": {
+   "A": "Solicitar teste ergométrico.",
+   "B": "Realizar ecocardiograma transtorácico.",
+   "C": "Encaminhar o paciente para realização de angiografia coronariana.",
+   "D": "Iniciar terapia medicamentosa com aspirina e nitroglicerina sublingual."
+  },
+  "gabarito": null,
+  "anulada": true
+ },
+ {
+  "n": 26,
+  "enunciado": "Paciente do sexo masculino, 62 anos, com história de hipertensão arterial e diabetes mellitus tipo 2, procura atendimento médico com queixa de cansaço, fraqueza muscular e palidez. Ao exame físico, apresenta icterícia conjuntival e esplenomegalia palpável a 4 cm abaixo do rebordo costal esquerdo. Os exames laboratoriais revelam os seguintes resultados: hemoglobina = 7,8 g/dL (VR: 13,5-17,5 g/dL), hematócrito = 24% (VR: 38- 54%), índice de reticulócitos = 8% (VR: 0,5-2,5%), VCM = 88 fL (VR: 80-100 fL), HCM = 27 pg (VR: 27-33 pg), plaquetas = 120.000/mm³ (VR: 150.000-450.000/mm³), leucócitos = 8.500/mm³ (VR: 4.500-11.000/mm³). Considerando esses achados, qual é o diagnóstico mais provável?",
+  "alternativas": {
+   "A": "Anemia falciforme.",
+   "B": "Anemia hemolítica autoimune.",
+   "C": "Doença de Hodgkin.",
+   "D": "Anemia sideroblástica."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 27,
+  "enunciado": "Paciente do sexo masculino, 45 anos, procurou atendimento médico com queixas de fadiga intensa, dispneia aos pequenos esforços, palidez cutânea e fraqueza generalizada. Durante a anamnese, o paciente relatou que há alguns meses tem percebido diminuição da quantidade de urina, além de inchaço nas pernas e cansaço fácil. No exame físico foi observada pressão arterial de 150/90 mmHg, pulso fraco e rápido, edema periférico, sopro sistólico em borda esternal esquerda e fígado palpável a 4 cm. Os exames laboratoriais revelaram os seguintes resultados: hemoglobina = 7,8 g/dL, VCM = 70 fL, PCR = 150 mg/L, ureia = 80 mg/dL, creatinina = 1,5 mg/dL, sódio = 136 mEq/L, potássio = 4,5 mEq/L, cálcio = 8,5 mg/dL, fosfato = 2,1 mg/dL, ferro sérico = 30 mcg/dL, ferritina = 200 ng/mL, transferrina = 250 mg/dL. Qual a conduta imediata a ser tomada?",
+  "alternativas": {
+   "A": "Administrar suplementação oral de ferro.",
+   "B": "Iniciar tratamento com diuréticos de alça.",
+   "C": "Realizar biópsia renal para avaliação da função glomerular.",
+   "D": "Solicitar ultrassonografia de abdome para investigar insuficiência cardíaca congestiva."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 28,
+  "enunciado": "Paciente do sexo masculino, 55 anos, com diagnóstico de úlcera duodenal, apresenta-se em serviço de endoscopia para realização de exame de controle após três meses de tratamento com inibidores da bomba de prótons e erradicação de Helicobacter pylori. Durante o exame, é observada uma úlcera gástrica de aspecto séssil, com bordas irregulares e elevada suspeita de malignidade. A biópsia é realizada e evidencia a presença de adenocarcinoma gástrico. Diante deste caso clínico, qual a conduta mais apropriada em relação à prescrição de antibióticos, antivirais e antifúngicos?",
+  "alternativas": {
+   "A": "Prescrever uma combinação de antibióticos dirigida contra a infecção por Helicobacter pylori.",
+   "B": "Prescrever um esquema de quimioterapia com antivirais para o tratamento do adenocarcinoma gástrico.",
+   "C": "Prescrever uma associação de antifúngicos para o tratamento do adenocarcinoma gástrico.",
+   "D": "Não prescrever antibióticos, antivirais ou antifúngicos, pois o tratamento indicado nesse caso é cirúrgico."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 29,
+  "enunciado": "Paciente do sexo feminino, 75 anos, previamente diabético internado na Unidade de Terapia Intensiva devido à diarreia infecciosa em uso de antiobioticoterapia intercorrendo com disfunção renal AKI (Acute kidney injury) 2. Realizado cateterismo vesical de demora para monitorização do débito urinário há 5 dias. No momento encontra -se em resolução do quadro com proposta de alta. Intercorre com pico febril isolado sendo coletado culturas. Evidenciado crescimento de candida albicans em urocultura. No momento, estável clinicamente sem disfunções orgânicas. Sobre o quadro acima é correto afirmar que:",
+  "alternativas": {
+   "A": "na vigência de infecção urinária o cateter vesical de demora deve ser mantido até o término do antibiótico.",
+   "B": "este paciente deve receber micafungina para o tratamento de cadidíuria devido ao perfil de resistência deste patógeno.",
+   "C": "o tempo de duração de cateterização vesical é o maior fator de risco para infecções urinárias relacionadas à sondagem.",
+   "D": "a infecção de urina relacionada à sondagem vesical pode ocorrer até 72 horas após a retirada do dispositivo invasivo."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 30,
+  "enunciado": "Idosa, 65 anos, portadora de obesidade, hipertensão e diabetes de tratamento irregular, além de insuficiência venosa. Admitida em contexto de dor em membros inferiores e redução do débito urinário. Ao exame físico, paciente encontrava-se sonolenta e hipotensa, sendo notado presença de úlcera em maléolo medial, com presença de secreção purulenta. Negou internações recentes ou uso de antibióticos nos últimos três meses. Sobre o contexto clínico apresentado, assinale a alternativa que contempla o conjunto de condutas a serem tomadas na primeira hora do atendimento.",
+  "alternativas": {
+   "A": "Solicitar coleta de hemoculturas, hemograma, função renal, gasometria e bilirrubinas, além de iniciar ceftriaxona e clindamicina e hidratação volêmica com cristaloides.",
+   "B": "Solicitar coleta de hemoculturas, urina rotina, hemograma, função renal e gasometria, além de iniciar piperacilina -tazobactam e hidratação volêmica com cristaloides.",
+   "C": "Solicitar coleta de hemoculturas, hemograma, função renal, gasometria e bilirrubinas, além de iniciar cefepime e clindamicina e hidratação volêmica com cristaloides.",
+   "D": "Solicitar coleta de hemoculturas e da secreção da ferida, função renal e gasometria, além de iniciar amoxicilina-clavulanato e hidratação volêmica com cristaloides."
+  },
+  "gabarito": null,
+  "anulada": true
+ },
+ {
+  "n": 31,
+  "enunciado": "Uma paciente de 45 anos consultou com queixas de incontinência urinária de esforço, sensação de esvaziamento incompleto da bexiga e urgência urinária. Apresentava ao exame físico cistocele estadio I sem perdas urinárias à manobra de Valsalva. Diante desse quadro, o médico solicitou exames de investigação das desordens do assoalho pélvico. Os resultados do estudo urodinâmico revelaram um aumento significativo do volume residual pós -miccional, detecção de perda urinária durante a tosse e urgência miccional. A uretrocistoscopia evidenciou hiperatividade vesical. Com base nessas informações, qual é a conduta indicada para essa paciente?",
+  "alternativas": {
+   "A": "Referenciar a paciente para realização de cirurgia de sling uretral.",
+   "B": "Indicar a realização de procedimento cirúrgico para correção da cistocele.",
+   "C": "Prescrição de fármacos anticolinérgicos para reduzir a função vesical hiperativa.",
+   "D": "Recomendar fisioterapia do assoalho pélvico para fortalecimento do assoalho pélvico."
+  },
+  "gabarito": null,
+  "anulada": true
+ },
+ {
+  "n": 32,
+  "enunciado": "Paciente, 50 anos, sexo feminino, com queixa de incontinência urinária de esforço e sensação de peso vaginal, procura atendimento ginecológico. Após a anamnese e o exame físico, você decide realizar exames de investigação das desordens do assoalho pélvico. Com base nos resultados obtidos, você indica que a paciente realize um estudo urodinâmico. Qual a principal função desse exame?",
+  "alternativas": {
+   "A": "Detectar a presença de infecções do trato urinário.",
+   "B": "Avaliar possíveis alterações anatômicas no assoalho pélvico.",
+   "C": "Medir a pressão intra-abdominal durante atividades específicas.",
+   "D": "Avaliar a função da musculatura do assoalho pélvico durante aumento de pressão intra-abdominal."
+  },
+  "gabarito": null,
+  "anulada": true
+ },
+ {
+  "n": 33,
+  "enunciado": "Paciente de 33 anos, G1 P1 A0, diagnóstico de diabetes mellitus tipo 2 há 2 anos, controle satisfatório com uso de hipoglicemiante oral, desejando iniciar contracepção hormonal combinada para controle do ciclo menstrual e melhora da acne. De acordo com os critérios de elegibilidade de contraceptivos da OMS, qual é a categoria de risco para o uso de contraceptivo hormonal combinado (COC) para esta paciente?",
+  "alternativas": {
+   "A": "Categoria 1.",
+   "B": "Categoria 2.",
+   "C": "Categoria 3.",
+   "D": "Categoria 4."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 34,
+  "enunciado": "Uma paciente grávida de 37 semanas de gestação apresenta dor abdominal aguda, hipotensão, taquicardia e sangramento vaginal profuso. Ao exame físico, há rigidez abdominal difusa e dor à palpação. Qual é a intervenção imediata apropriada para essa paciente?",
+  "alternativas": {
+   "A": "Realizar cesariana de emergência.",
+   "B": "Administrar analgésicos por via oral.",
+   "C": "Realizar episiotomia para aliviar a dor.",
+   "D": "Administrar imediatamente ocitocina por via intravenosa."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 35,
+  "enunciado": "Uma paciente primigesta de 32 anos, previamente hígida, pré-natal sem intercorrências até o momento, com 28 semanas de gestação, procura atendimento em uma unidade de pronto atendimento referindo cefaleia intensa, dor abdominal difusa e edema em membros inferiores. Ao realizar a medida da pressão arterial, constata -se um valor de 160/100 mmHg. Com base nos dados apresentados podemos afirmar que:",
+  "alternativas": {
+   "A": "a paciente apresenta um quadro de síndrome HELLP.",
+   "B": "a paciente apresenta um quadro de pré-eclâmpsia.",
+   "C": "a paciente apresenta um quadro de hipertensão gestacional.",
+   "D": "a paciente apresenta um quadro de hipertensão arterial crônica."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 36,
+  "enunciado": "Uma gestante de 32 semanas de idade gestacional apresenta exantema cutâneo, febre e linfadenopatia generalizada. A paciente refere ter entrado em contato com uma criança com rubéola recentemente. Qual é a principal conduta médica diante dessa situação?",
+  "alternativas": {
+   "A": "Indicar o uso de corticosteroides para controlar os sintomas e evitar complicações.",
+   "B": "Recomendar o uso de antivirais para reduzir a carga viral e prevenir a transmissão vertical.",
+   "C": "Realizar a sorologia para avaliar a imunidade da gestante e confirmar o diagnóstico de rubéola.",
+   "D": "Orientar a gestante a manter o isolamento social por pelo menos 21 dias após o início do exantema."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 37,
+  "enunciado": "Uma paciente de 35 anos procura atendimento num pronto atendimento obstétrico com 8 semanas de gestação pela cronologia, apresentando sangramento vaginal discreto e cólicas abdominais intensas. Ao realizar o exame físico, o médico constata uma altura uterina compatível com a idade gestacional e o colo uterino está entreaberto. Realizado um ultrassom na urgência que evidenciou gestação eutópica simples de 8 semanas, batimento cardíaco embrionário de 60 bpm, hematoma subcoriônico extenso e saco gestacional próximo ao orifício interno do colo. Considerando esses achados, qual o diagnóstico da paciente?",
+  "alternativas": {
+   "A": "Abortamento completo.",
+   "B": "Abortamento retido.",
+   "C": "Abortamento em evolução.",
+   "D": "Abortamento inevitável."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 38,
+  "enunciado": "Paciente G3 P2 A1, 2 partos normais anteriores, é admitida em período expulsivo do trabalho de parto. Durante a avaliação o feto estava em posição cefálica fletida, variedade de posição occipito -púbico, bolsa rota, altura da apresentação em +3 e BCF = 60 bpm após 2 minutos de ausculta contínua. Com base nos dados fornecidos analise as alternativas abaixo e assinale a conduta indicada neste momento.",
+  "alternativas": {
+   "A": "Indicado fórcipe de Kielland para rotação fetal.",
+   "B": "Indicado fórcipe de Piper para extração fetal.",
+   "C": "Indicado fórcipe de Simpson para extração fetal.",
+   "D": "Indicado vácuo extrator para extração fetal."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 39,
+  "enunciado": "Uma mulher de 50 anos chega à consulta com queixa de aumento do volume abdominal e sensação de peso pélvico nos últimos 2 meses. Ela está na menopausa faz cinco anos, não faz o uso de terapia de reposição hormonal e não possui histórico pessoal ou familiar de câncer ginecológico. O exame físico revela abdômen distendido, não doloroso, com massa palpável na região hipogástrica e flancos. A ultrassonografia transvaginal evidencia grande massa anexial complexa, com áreas císticas e sólidas, de aproximadamente 15 cm. O CA-125 está elevado. Com base nas informações fornecidas, qual o possível diagnóstico da paciente?",
+  "alternativas": {
+   "A": "Teratoma maduro.",
+   "B": "Cisto funcional ovariano.",
+   "C": "Cistoadenoma seroso ovariano.",
+   "D": "Cistadenocarcinoma seroso."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 40,
+  "enunciado": "Paciente, 32 anos, G3P2, subiu á maternidade após parto vaginal, sem intercorrências, de uma gestação de termo. Ela expressa desejo de começar um método contraceptivo eficaz imediatamente, mas relata história de cefaleia com aura. Qual é a melhor opção de contracepção para o puerpério imediato neste caso?",
+  "alternativas": {
+   "A": "DIU de cobre.",
+   "B": "Anel vaginal.",
+   "C": "Adesivo transdérmico.",
+   "D": "Contraceptivo oral combinado."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 41,
+  "enunciado": "Uma paciente de 35 anos comparece à consulta queixando -se de ciclos menstruais irregulares. Ela relata que tem tido ciclos que variam de 21 a 45 dias nos últimos seis meses. Seus períodos menstruais duram cerca de 7 dias, com um volume de sangue significativo que requer troca de absorvente a cada 2 horas. Ela também se queixa de dores abdominais intensas durante a menstruação. Seus exames laboratoriais revelam níveis baixos de hemoglobina e ferritina sérica. A paciente tem um índice de massa corporal de 30 kg/m². Com base nesses dados, qual é o próximo passo a ser seguido?",
+  "alternativas": {
+   "A": "Realizar um teste de gravidez.",
+   "B": "Recomendar uma dieta hipocalórica e exercícios para perda de peso.",
+   "C": "Encaminhar a paciente para uma ultrassonografia pélvica e avaliação hormonal.",
+   "D": "Informar a paciente que esses são sinais normais do ciclo menstrual e não requerem mais investigações."
+  },
+  "gabarito": null,
+  "anulada": true
+ },
+ {
+  "n": 42,
+  "enunciado": "Uma paciente de 28 anos procura atendimento no ambulatório de ginecologia com queixa de corrimento vaginal abundante, de dor fétido e com prurido vulvar. Ao exame físico, observa -se ardor e eritema na vulva e vagina, além de um resíduo vaginal de coloração amarela-esverdeada, bolhoso. O colo está hiperemiado com aspecto em framboesa. Qual a intervenção mais apropriada para essa paciente?",
+  "alternativas": {
+   "A": "Prescrever tratamento tópico com metronidazol e tratar o parceiro.",
+   "B": "Prescrever tratamento oral com metronidazol e tratar o parceiro.",
+   "C": "Prescrever tratamento tópico com miconazol e tratar o parceiro.",
+   "D": "Prescrever tratamento oral com fluconazol, sem necessidade de tratamento do parceiro."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 43,
+  "enunciado": "Uma gestante de 32 semanas com história de hipertensão crônica pré gestacional. Está em uso de metildopa 1.000 mg/dia desde o início da gestação, com bom controle pressórico. Realizou uma ultrassonografia há 2 dias evidenciando peso fetal estimado no percentil 10, líquido amniótico de volume normal e boa movimentação fetal. Considerando o quadro descrito e a possibilidade de repercussão hemodinâmica crônica no feto, analise as opções abaixo e assinale a propedêutica complementar indicada neste momento.",
+  "alternativas": {
+   "A": "Doppler fetal.",
+   "B": "Cardiotocografia.",
+   "C": "Ecocardiograma fetal.",
+   "D": "Perfil biofísico fetal."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 44,
+  "enunciado": "Uma gestante de 36 semanas com quadro de pré-eclâmpsia sem critério de gravidade chega ao hospital com dor abdominal, dinâmica uterina com 3 contrações de 35 segundos e colo dilatado 3 cm. Na avaliação inicial é solicitada uma cardiotocografico. O traçado cardiotocográfico mostra uma variabilidade de linha de base reduzida, desacelerações tardias 50% das contrações e ausência de acelerações transitórias. Com base nesses achados, qual é o diagnóstico mais provável?",
+  "alternativas": {
+   "A": "Sofrimento fetal agudo.",
+   "B": "Início do trabalho de parto.",
+   "C": "Movimentos fetais excessivos.",
+   "D": "Deslocamento prematuro da placenta."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 45,
+  "enunciado": "Uma paciente de 60 anos apresenta -se ao consultório com queixa de sensação de peso e protrusão vaginal. Ao exame físico, é constatado um prolapso uterino de grau II, de acordo com a classificação de Baden -Walker. Diante dessa situação, qual a conduta mais adequada?",
+  "alternativas": {
+   "A": "Indicar tratamento cirúrgico imediato com colpocleise.",
+   "B": "Prescrever estrógenos tópicos para melhorar a sustentação dos tecidos pélvicos.",
+   "C": "Realizar somente medidas conservadoras, como fisioterapia pélvica e uso de pessários.",
+   "D": "Oferecer a opção de realizar uma histerectomia com correção do prolapso, considerando a idade da paciente e seu desejo reprodutivo."
+  },
+  "gabarito": null,
+  "anulada": true
+ },
+ {
+  "n": 46,
+  "enunciado": "Você é médico de uma Unidade Básica de Saúde e está em seu território uma unidade socioeducacional, para institucionalização de adolescentes em conflito com a lei, de uma regional com cinco bairros. Nessa unidade foi detectado que muitos adolescentes apresentavam exantema difuso maculopapular, febre, diarreia, cefaleia, faringite, inapetência e astenia. Há relato de que na semana anterior, houve ação de conscientização do destino do lixo nos bairros ligados à unidade socioeducacional. Dentro do Programa Nacional de Atenção Integral à Saúde de Adolescentes em Conflito com a Lei (PNAISARI), estão previstas ações específicas para essa população em privação de liberdade. Assinale a alternativa que contém uma ação correta a ser executada com essa unidade socioeducacional.",
+  "alternativas": {
+   "A": "Fazer uma estimativa rápida dos cinco bairros, utilizando dos centros de saúde dessa regional, para conhecer a realidade e as possíveis causas do adoecimento coletivo desses adolescentes em conflito com a lei.",
+   "B": "Fazer levantamento da situação vacinal desses adolescentes no que tange às doenças infecciosas e parasitárias, inclusive indicando vermifugação em massa nessa unidade e uso de inseticidas naturais para controle de mosquitos.",
+   "C": "Fazer uma ação de educação em saúde na unidade, visando sensibilização de funcionários e institucionalizados sobre a higienização das mãos, já que arboviroses podem ter relação direta com higiene e controle de insetos.",
+   "D": "Separar os doentes dos não doentes, avaliando individualmente as necessidades, e em caso de agravamento com hipotensão severa e sinais de choque circulatório, levar rapidamente esse adolescente para o hospital de referência."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 47,
+  "enunciado": "\"As políticas de saúde reconhecem o espaço escolar como espaço privilegiado para práticas promotoras da saúde, preventivas e de educação para saúde...\" FONTE: Brasil. Cadernos de Atenção Básica. Saúde na Escola, 2009, p.12. Diante dos pressupostos da Programa de Saúde na Escola, analise as alternativas a seguir e assinale a correta.",
+  "alternativas": {
+   "A": "São previstas consultas a cada seis meses de crianças e adolescentes na escola, com avaliação de saúde e psicossocial.",
+   "B": "São previstas ações de conscientização entre crianças e adolescentes sobre uso de drogas, acidentes de trânsito e saúde sexual.",
+   "C": "Uma das ações da eSF é solicitar exames complementares a adolescentes e crianças assintomáticos para prática esportiva.",
+   "D": "As equipes de Saúde da Família (eSF) devem atuar em escolas na educação permanente de estudantes, famílias e professores."
+  },
+  "gabarito": null,
+  "anulada": true
+ },
+ {
+  "n": 48,
+  "enunciado": "Dentro dos vários cenários de atuação médica, conhecer os protocolos adotados pelo Ministério da Saúde organiza o serviço e garante ao usuário o direito constitucional à saúde. Analise as afirmativas a seguir e assinale a única alternativa que está correta.",
+  "alternativas": {
+   "A": "Na Política Nacional de Atenção Integral à Saúde da Mulher, é previsto a implantação e implementação da assistência em planejamento familiar, para homens e mulheres, adultos e adolescentes, no âmbito da atenção integral à saúde, visando ampliar e qualificar a atenção ao planejamento familiar, incluindo a assistência à infertilidade.",
+   "B": "Na Política Nacional de Atenção Integral à Pessoa Idosa, o atendimento da pessoa idosa acontece de acordo com sua capacidade cognitiva e de saúde, considerando a senescência e/ou senilidade, bem como a estratificação da fragilidade de saúde, que pode ser muito dependente ou não de assistência.",
+   "C": "Um adolescente em uso cocaína pode apresentar AVE e infarto do miocárdio, convulsões relacionadas ao limiar do sistema nervoso central, sendo dose dependente. O tratamento deve acontecer mediante presença dos pais, para autorização de internação ou outros procedimentos previstos como tratamento.",
+   "D": "O Protocolo Clínico e Diretrizes Terapêuticas para Profilaxia pré -exposição (PrEP) de risco à infecção pelo HIV prevê uso da profilaxia por subgrupos populacionais expostos à infecção pelo HIV, que são os gays e profissionais do sexo. Mulheres trans têm indicação dessa profilaxia se encaixar nos mesmos critérios de risco do MS."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 49,
+  "enunciado": "As Redes de Atenção à Saúde (RAS) são definidas como... \"arranjos organizativos de ações e serviços de saúde, de diferentes densidades tecnológicas que, integradas por meio de sistemas de apoio técnico, logístico e de gestão, buscam garantir a integralidade do cuidado.\" (Brasil. Ministério da Saúde. Secretaria de Atenção Especializada à Saúde. Departamento de Regulação Assistencial e Controle. Curso I: Regulação de Sistemas de Saúde do SUS: módulo 4: Redes de Atenção à Saúde, 2022, p. 14). Dentro dessa complexa organização de serviços de saúde, existem as redes temáticas com objetivos bem delimitados. Assinale a alternativa com informação correta a respeito das RAS.",
+  "alternativas": {
+   "A": "A Rede Cegonha é uma rede temática que prevê que gestantes de alto risco devem ser atendidas nas unidades básicas de saúde, e no momento do parto, caso necessário, o bebê pode ser encaminhado para unidade de alta complexidade.",
+   "B": "Adulto hipertenso deve ser acompanhado em unidade básica de saúde, e em situação de dor torácica e infarto, usará a Rede de Atenção às Urgências e Emergências para transporte urgente para um centro especializado em cirurgia cardíaca, usando assim a rede de atenção secundária.",
+   "C": "Um idoso, após acidente vascular cerebral em casa, utilizou a Rede de Atenção às Urgências e Emergências ao pedir o SAMU para transporte para Unidade de Pronto Atendimento e a Rede de Atenção às Pessoas com Deficiência, ao usar hospital de reabilitação.",
+   "D": "Uma criança que nasceu prematura utilizou a Rede Cegonha ao ser transportada para hospital com UTI, teve uma paralisia cerebral por hipóxia e poderá utilizar o Programa Caminhos da Escola por ser esse um programa de alfabetização e inserção na fase pré - escolar."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 50,
+  "enunciado": "As ações de Vigilância em Saúde são coordenadas com as demais ações e serviços desenvolvidos e ofertados no SUS para garantir a integralidade da atenção à saúde da população, envolvendo práticas e processos de trabalho. Sobre as ações de vigilância em saúde, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "As ações de vigilância em saúde podem ser desenvolvidas em serviços de saúde públicas e privadas apenas nos níveis de atenção primária.",
+   "B": "A vigilância da situação de saúde da população propicia a produção de análises que subsidiam o planejamento das ações de saúde pública.",
+   "C": "A vigilância das doenças crônicas não transmissíveis são responsáveis pelo controle e cura dos agravos em saúde pública.",
+   "D": "A vigilância de populações expostas a riscos ambientais em saúde visam proteção de riscos decorrentes da produção e do uso de produtos e tecnologias de interesse à saúde."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 51,
+  "enunciado": "Você foi designado para liderar uma equipe de saúde em um projeto de Saúde Coletiva em uma comunidade urbana de baixa renda. Sua primeira tarefa é realizar um diagnóstico de saúde completo para identificar e priorizar os principais problemas de saúde da população. Qual é a primeira etapa do processo de Saúde Coletiva que envolve a análise de dados e informações para identificar e priorizar os principais problemas de saúde em um grupo populacional específico?",
+  "alternativas": {
+   "A": "Coleta de dados iniciais.",
+   "B": "Avaliação de determinantes sociais.",
+   "C": "Monitoramento e avaliação de resultados.",
+   "D": "Implementação de estratégias de intervenção."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 52,
+  "enunciado": "A Vigilância das Coberturas Vacinais (VCV) é uma proposta de monitoramento e avaliação que se inicia no estabelecimento de saúde, onde são gerados os dados das doses de vacinas aplicadas, indo até a produção de indicadores que direcionam as ações de vacinação nos demais âmbitos do Sistema Único de Saúde (SUS). Dentro desse contexto, analise as alternativas a seguir e assinale a alternativa correta.",
+  "alternativas": {
+   "A": "Através da VCV é possível conhecer o índice de pessoas acometidas por uma determinada doença na população.",
+   "B": "Analisar dados processados para indicar medidas de vacinação em um determinado tempo e população é objetivo na CVC.",
+   "C": "Ao analisar a vacinação contra rubéola, é possível indicar vacinação em massa para evitar casos fatais em adultos.",
+   "D": "Um dos objetivos da vacinação pela VCV através de campanhas intensivas é vacinar 100% da população em curto espaço de tempo."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 53,
+  "enunciado": "Em um sistema de saúde bem estruturado, os diferentes níveis de complexidade da rede de atenção à saúde são projetados para atender às variadas necessidades de cuidados de saúde da população. Qual das seguintes afirmações descreve a função principal das unidades ambulatoriais de média complexidade nesse sistema?",
+  "alternativas": {
+   "A": "Realizar cirurgias e procedimentos invasivos de alta complexidade.",
+   "B": "Oferecer cuidados especializados e tratamento de doenças crônicas complexas.",
+   "C": "Atender casos de emergência e trauma, bem como oferecer cuidados de reabilitação.",
+   "D": "Fornecer cuidados de saúde preventivos, promoção da saúde e tratamento de doenças agudas."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 54,
+  "enunciado": "Um médico residente recebe um paciente sofrendo de fibrilação atrial, uma condição clínica que pode aumentar o risco de outras complicações cardiovasculares. Este médico precisa decidir qual tratamento ou estratégia de intervenção é mais apropriado para o paciente. Considerando os princípios básicos da Medicina Baseada em Evidências (MBE), julgue como verdadeiro (V) ou falso (F) os quesitos que devem ser considerados na decisão clínica mencionada acima. ( ) O médico deve tomar sua decisão baseado em evidências de pesquisa empírica, ou seja, em pesquisas sobre a precisão de testes diagnósticos, o poder preditivo de marcadores prognósticos e a eficácia e segurança de estratégias terapêuticas para quadros de fibrilação atrial. ( ) O médico deve tomar sua decisão baseado em sua experiência clínica pregressa, ou seja, suas habilidades como médico e sua experiência anterior para identificar quadros de fibrilação atrial, bem como sua capacidade de relacionar evidências de pesquisa com o quadro daquele paciente específico. ( ) O médico deve tomar sua decisão baseado nos valores do paciente em questão, ou seja, em suas preocupações, preferências e expectativas. Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
+  "alternativas": {
+   "A": "V,V,F.",
+   "B": "V,F,F.",
+   "C": "V,V,V.",
+   "D": "V,F,V."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 55,
+  "enunciado": "O Ministério da Saúde define a Atenção Primária à Saúde (APS) como o primeiro nível de atenção em saúde e se caracteriza por um conjunto de ações de tratamento, reabilitação e promoção da saúde. Nesse sentido, a inclusão de ações de saúde mental na APS é essencial para atender as demandas da população brasileira. Sobre a APS no âmbito da saúde mental no Brasil, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "A APS no Brasil inclui serviços de alta complexidade para tratamento de casos graves como a internação de pacientes em crise.",
+   "B": "A APS no Brasil inclui serviços de identificação precoce e tratamento de transtornos mentais e encaminhamento adequado para casos mais complexos.",
+   "C": "A APS no Brasil inclui serviços de atenção a pacientes com sintomas de depressão e direcionar dependentes químicos para outros serviços.",
+   "D": "A APS no Brasil inclui serviços separados para pacientes psiquiátricos, dada as especificidades dos quadros clínicos em saúde mental."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 56,
+  "enunciado": "Instituído pela Constituição Federal de 1988 é fruto do movimento da Reforma Sanitária, o Sistema Único de Saúde (SUS) foi regulamentado em 1990 e define a saúde como direito de todo cidadão e dever do Estado. A fim de operacionalizar a política pública, foram definidas atribuições dos trabalhadores, gestores, prestadores de serviços e membros dos conselhos deliberativos, visando sua efetivação. Para tanto, no SUS há três níveis de gestão: federal, estadual e municipal, sendo eles regidos por legislações e portarias específicas que determinam as tomadas de decisão de cada ente federativo e a implementação de ações em cada território. O quadro sanitário e a diversidade dos contextos dos municípios, regiões e estados brasileiros conferem à gestão do SUS uma notável complexidade, bastante desafiadora para aqueles que dela se ocupam, imbuídos da tarefa de construir uma sociedade mais justa e igualitária; Considerando o texto acima e baseado em seus conhecimentos acerca da gestão do SUS, avalie as asserções a seguir: I. O gestor municipal de saúde, é o indivíduo com atribuições conferidas por lei, para implementar as ações do SUS no território sob sua gestão, aplicar os recursos financeiros de acordo com as características sociais, de desenvolvimento e de perfil de morbimortalidade da região. II. Compete à direção municipal do SUS definir e coordenar os sistemas de redes integradas de assistência de alta complexidade, de rede de laboratórios de saúde pública, de Vigilância Epidemiológica e Vigilância Sanitária. III. Os gestores do SUS são os representantes de cada esfera de governo designados para o desenvolvimento das funções do Executivo na saúde, a saber: no âmbito nacional, o Ministro da Saúde; no âmbito estadual, o Secretário de Estado da Saúde; e no municipal, o Secretário Municipal de Saúde. IV. À direção estadual do Sistema Único de Saúde compete promover a descentralização para os municípios dos serviços e das ações de saúde. É correto apenas o que se afirma em",
+  "alternativas": {
+   "A": "I e II, apenas.",
+   "B": "I, III e IV, apenas.",
+   "C": "II, III e IV, apenas.",
+   "D": "I, II, III e IV."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 57,
+  "enunciado": "Um médico trabalha em um município e é responsável por organizar a atenção básica em saúde. Ele deseja implantar um programa de prevenção de doenças crônicas não transmissíveis, como diabetes e hipertensão, visando melhorar a saúde da população local. Para isso, ele identifica a necessidade de implementar intervenções de promoção da saúde. Qual das opções abaixo representa uma intervenção de promoção da saúde apropriada para esse programa?",
+  "alternativas": {
+   "A": "Realizar palestras educativas sobre os riscos do tabagismo e incentivar a cessação do hábito.",
+   "B": "Realizar campanhas de conscientização sobre a importância da vacinação infantil.",
+   "C": "Realizar exames preventivos de câncer de mama e colo do útero nas mulheres da comunidade.",
+   "D": "Distribuir preservativos e oferecer orientações sobre prevenção de doenças sexualmente transmissíveis."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 58,
+  "enunciado": "As contínuas transformações do Estado brasileiro, atendendo aos preceitos constitucionais, demandam constante reformulação das estratégias dos processos de diálogo e de pactuação entre os entes federados, que refletem significativamente na gestão das políticas e dos serviços públicos de saúde no Brasil. Mecanismos de coordenação e cooperação intergovernamental tornam -se indispensáveis para a efetiva implementação das políticas públicas. Sobre os instrumentos de Planejamento do SUS é correto afirmar:",
+  "alternativas": {
+   "A": "O Plano Nacional de Saúde é o instrumento balizador para o planejamento, monitoramento e avaliação das políticas e programas do Ministério da Saúde. Ele deve orientar a atuação da esfera federal em sua coordenação do Sistema Único de Saúde, estabelecendo as diretrizes, prioridades, metas e indicadores para o ano vigente.",
+   "B": "O Plano Nacional de Saúde, a Programação Anual de Saúde, o Relatório Anual de Gestão e o Relatório Quadrimestral de Prestação de Contas configuram-se como Instrumentos de Gestão vinculados ao Ministério da Saúde, sob a responsabilidade direta do Conselho Nacional de Saúde.",
+   "C": "O Relatório Anual de Gestão evidencia os resultados alcançados na atenção primária à saúde, verificando -se a efetividade e eficiência na sua execução. Além de subsidiar as atividades de controle e auditoria, também se constitui como uma importante referência para o exercício do controle e participação social na gestão do SUS.",
+   "D": "A Programação Anual de Saúde (PAS) é o instrumento de gestão que anualiza as intenções expressas nas metas do Plano Nacional de Saúde e no Plano Municipal de Saúde. Em seus demonstrativos fica evidenciada a forma de alocação dos recursos orçamentários que deverão custear as políticas sob gestão do Ministério da Saúde e Secretaria Municipal de Saúde."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 59,
+  "enunciado": "Vacinas são fundamentais para garantir a saúde individual e coletiva, além de prevenir doenças infecciosas. No entanto, para uma cobertura vacinal relevante é necessário planejamento. Sobre os fatores desafiadores em ambientes urbanos, assinale a alternativa que apresenta o principal desafio a ser enfrentado pelos gestores.",
+  "alternativas": {
+   "A": "Disponibilidade de recursos.",
+   "B": "Desinformação sobre as vacinas.",
+   "C": "Acesso limitado a profissionais de saúde.",
+   "D": "Infraestrutura de transporte eficiente."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 60,
+  "enunciado": "Em um programa de Medicina Baseada em Evidências, ao realizar uma revisão sistemática, foram identificados estudos que avaliaram a eficácia de um novo tratamento para prevenir infecções do trato urinário em idosos acamados em instituições de longa permanência. Todos os estudos foram conduzidos em ambientes controlados e randomizados, com um grupo experimental recebendo o tratamento proposto e um grupo controle recebendo placebo. Os resultados mostraram uma redução significativa nas taxas de infecção do trato urinário no grupo experimental. Diante desse contexto, qual seria a intervenção apropriada a partir dessa evidência?",
+  "alternativas": {
+   "A": "Considerar os resultados desse estudo mais ainda não aplicá-lo até ter validação externa.",
+   "B": "Considerar os resultados desse estudo como inconclusivos, devido às limitações metodológicas.",
+   "C": "Recomendar a implementação desse tratamento em todas as instituições de longa permanência para idosos acamados da sua área de abrangência.",
+   "D": "Realizar um estudo de coorte para investigar a generalizabilidade desses resultados para a população idosa em geral."
+  },
+  "gabarito": null,
+  "anulada": true
+ },
+ {
+  "n": 61,
+  "enunciado": "Um lactante de 10 meses é trazido ao pronto-socorro com queixa de choro persistente e irritabilidade, especialmente nas trocas de fralda. A mãe relata que o bebê tem apresentado fezes pastosas e com sangue vivo. Ao exame físico, observa -se uma criança com estado geral preservado, hidratada, e uma grande área perianal vermelha e úmida, com múltiplas erosões superficiais. Com base nesse quadro clínico, qual é o diagnóstico mais provável?",
+  "alternativas": {
+   "A": "Alergia alimentar.",
+   "B": "Infecção por rotavírus.",
+   "C": "Doença de Hirschsprung.",
+   "D": "Infecção por Salmonella."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 62,
+  "enunciado": "Uma criança de 5 anos é levada ao pronto-socorro apresentando fraqueza progressiva e ascendente nas pernas há 3 dias. Durante o exame físico, é observado um déficit motor simétrico nas pernas, com permanência e recuperação rápida dos movimentos quando é aplicado um estimulo doloroso. A criança também apresenta reflexos tendinosos profundos diminuídos. O paciente possui histórico de infecção respiratória alta recente. Diante desses achados clínicos, qual é o diagnóstico mais provável?",
+  "alternativas": {
+   "A": "Poliomielite.",
+   "B": "Mielite transversa.",
+   "C": "Encefalite viral.",
+   "D": "Síndrome de Guillain-Barré."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 63,
+  "enunciado": "Uma mãe traz seu filho de 3 anos ao pronto atendimento com queixa de diarreia aguda há 2 dias. A mãe relata que as fezes estão líquidas e ocorrem cerca de 5 vezes ao dia. O filho também apresentou vômitos nas últimas horas. Ao exame físico, a criança está desidratada e com estado geral comprometido. Diante desse quadro clínico, qual é a conduta mais adequada?",
+  "alternativas": {
+   "A": "Administrar soro oral e orientar a mãe sobre o manejo da diarreia em casa.",
+   "B": "Administrar antibiótico para tratar uma possível infecção bacteriana.",
+   "C": "Internar a criança para hidratação venosa e manejo clínico.",
+   "D": "Realizar exames laboratoriais para investigar a causa da diarreia."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 64,
+  "enunciado": "Menina, dois anos e meio, foi encaminhada para o ambulatório especializado devido histórico de baixo ganho pondero -estatural iniciado no último ano. Ao exame físico você verifica que a criança encontra -se com: Peso para idade ≥ escore z -3 e < escore z - 2; Estatura para idade < escore z< -3; IMC para idade ≥ escore z -3 e < escore z -2. Desta forma é possível afirmar que sua correta classificação nutricional está descrita na seguinte alternativa:",
+  "alternativas": {
+   "A": "Muito baixo peso para idade, estatura adequada para idade, magreza.",
+   "B": "Baixo peso para idade, muito baixa estatura para idade, magreza.",
+   "C": "Muito baixo peso para idade, muito baixa estatura para idade, magreza acentuada.",
+   "D": "Baixo peso para idade, baixa estatura para idade, magreza acentuada."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 65,
+  "enunciado": "Você participa de um grupo de estudos e pesquisa no hospital ao qual está vinculado na especialização em pediatria. Sobre o Código de Ética Médica, é correto afirmar que:",
+  "alternativas": {
+   "A": "o médico pode manter vínculo com pesquisas médicas em seres humanos que usem placebo de maneira isolada em experimentos, quando houver método profilático ou terapêutico eficaz.",
+   "B": "o termo de consentimento livre e esclarecido para a realização de pesquisa envolvendo seres humanos pode ser assinado pelos responsáveis dos adolescentes e estes, mesmo que tenham discernimento, não precisam dar assentimento livre e esclarecido.",
+   "C": "o médico poderá revelar sigilo profissional relacionado a paciente criança ou adolescente, mesmo que estes tenham capacidade de discernimento, inclusive a seus pais ou representantes legais, quando a não revelação possa acarretar dano ao paciente.",
+   "D": "o médico poderá praticar a medicina, no exercício da docência, sem o consentimento do paciente ou de seu representante legal, desde que seja dentro de hospital universitário destinado à formação de recursos humanos em saúde."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 66,
+  "enunciado": "Menino de 4 anos é levado ao médico por recomendação da escola para avaliação de alterações comportamentais. Segundo laudo escolar, a criança é sociável, aprende com muita facilidade, mas não consegue permanecer sentado em sala de aula e apresenta dificuldade em obedecer regras combinadas. À história pregressa foi relatado atraso no desenvolvimento da linguagem. A respeito do quadro do paciente em questão, é correto afirmar:",
+  "alternativas": {
+   "A": "Independentemente do diagnóstico, a terapia cognitivo comportamental está indicada nessa situação.",
+   "B": "Trata-se de um Transtorno Opositor Desafiador, necessitando de psicoterapia e medicação antipsicótica.",
+   "C": "o Transtorno do Espectro Autista é um diagnóstico provável, devendo-se iniciar ansiolíticos.",
+   "D": "deve-se iniciar modulador de humor, com o objetivo de melhorar o comportamento."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 67,
+  "enunciado": "Criança de 7 anos, previamente hígida, retorna de viagem durante o feriado para o sítio da família com petéquias em tronco e equimoses em membros inferiores iniciadas há 4 dias acompanhada de epistaxe nasal. Não há relato de trauma, apresenta bom estado geral, sem febre ou outros sintomas associados. Realizado hemograma no PS: Hb: 13,0 g/dl, Ht: 37,5%, leucócitos globais: 12500/mm³, segmentados: 42%, linfócitos: 48%, monócitos 10%, plaquetas 15,000/mm³. Sobre o tratamento do caso em questão, pode - se afirmar que:",
+  "alternativas": {
+   "A": "os pais devem ser orientados sobre a melhora espontânea do quadro, não sendo necessária permanência no hospital.",
+   "B": "é recomendada internação em enfermaria hospitalar e parecer da cirurgia para realização de esplenectomia.",
+   "C": "é recomendada internação em UTI para realização de transfusão de plaquetas pelo risco de sangramento.",
+   "D": "é recomendada internação em enfermaria hospitalar e avaliação do hematologista para início de corticoterapia."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 68,
+  "enunciado": "Manoela, 14 anos, procurou serviço de pronto atendimento referindo ter iniciado há 7 dias quadro de odinofagia associado a febre (38,5°C), cefaleia e adinamia. Relata ter iniciado uso de amoxicilina há quatro dias, sem melhora do quadro. Ao exame físico, você observa exantema maculopapular em tronco, orofaringe hiperemiada com placas acinzentadas, linfonodomegalia cervical com linfonodos com cerca de 1 cm de diâmetro, móveis, fibroelásticos e levemente dolorosos, sem alterações cardiorrespiratórias, fígado palpável a 4 cm do RCD e doloroso, baço há 6 cm do RCE. Foram realizados os seguintes exames complementares: Hemograma: Hb: 12,5; Ht: 38,7%; Leucócitos: 14.300 céls/mm³ com linfócitos atípicos: 67,5%, segmentados: 27,4%, eosinófilos 0,5%. Plaquetas: 120.000 /mm³, PCR: 35 mg/L, Transaminases: TGO 110 U/L; TGP 171 U/L. Considerando a principal hipótese diagnóstica, é correto afirmar:",
+  "alternativas": {
+   "A": "deve-se indicar o uso de ácido acetilsalicílico como antitérmico para prevenção da síndrome de Reye, uma complicação possível de ocorrer nesses casos.",
+   "B": "a alteração hematológica característica é a linfocitose absoluta ou relativa com presença de linfócitos atípicos no esfregaço periférico de sangue.",
+   "C": "corticoterapia é contraindicada em pacientes com risco de obstrução de vias aéreas, anemia hemolítica e trombocitopenia grave.",
+   "D": "o exantema apresentado e ausência de melhora clínica sugerem a necessidade de modificação do esquema antibiótico em uso."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 69,
+  "enunciado": "Uma criança de 4 anos é levada ao pronto -socorro com história de febre há 2 dias. A mãe relata que a criança tem estado irritada e com falta de apetite. Durante o exame físico, é observado um exantema maculopapular róseo na face e tronco e extremidades, além de linfadenomegalia retroauricular. Qual é o diagnóstico mais provável?",
+  "alternativas": {
+   "A": "Varicela.",
+   "B": "Sarampo.",
+   "C": "Exantema súbito.",
+   "D": "Rubéola."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 70,
+  "enunciado": "Durante uma consulta de rotina, um pediatra percebe que um bebê de 6 meses apresenta manchas brancas na língua. A mãe relata que o bebê está saudável, mas observou essas manchas há cerca de uma semana. Ao examinar a cavidade oral, o pediatra nota a presença das manchas brancas, que não se destacam do fundo e que não podem ser removidas com uma gaze. Diante dessa situação, qual é o diagnóstico mais provável?",
+  "alternativas": {
+   "A": "Leucoplasia.",
+   "B": "Aftas.",
+   "C": "Candidíase oral.",
+   "D": "Líquen plano oral."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 71,
+  "enunciado": "Um recém-nascido a termo apresentou quadro de desconforto respiratório rapidamente progressivo nas primeiras 48 horas de vida, que culminou com ICC grave e choque. Realizado ecocardiograma, firmou-se o diagnóstico de coarctação crítica de aorta. Qual é a conduta inicial recomendada nessa situação?",
+  "alternativas": {
+   "A": "Administração de prostaglandina E1.",
+   "B": "Realização de uma angioplastia com balão.",
+   "C": "Colocação de um cateter de Foley para dilatação de estenose.",
+   "D": "Prescrição de um betabloqueador para controle da hipertensão."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 72,
+  "enunciado": "A equipe médica observou que um recém -nascido do sexo masculino, nascido de uma gestação a termo sem complicações aparentes, nas primeiras 24 horas de vida estava com dificuldade para mamar e apresentava febre. Ao examinar o paciente, a equipe médica notou que ele estava respirando rapidamente e apresentava aumento da frequência cardíaca. Foi notado ainda abaulamento da fontanela anterior. Sobre a sepse precoce em recém nascidos, é correto afirmar que:",
+  "alternativas": {
+   "A": "os patógenos mais comumente associados à sepse precoce são esptretococos grupo B, bacilos Gram-negativos e Listeria monocytogenes.",
+   "B": "a dificuldade respiratória é a manifestação menos comum, presente em 10% dos casos. Varia desde taquipneia até insuficiência respiratória aguda grave.",
+   "C": "quando indicado, as amostras de hemocultura não poderão ser coletadas no momento da inserção do cateter umbilical pelo risco de contaminação ascendente.",
+   "D": "abaulamento de fontanela observado é sugestivo de malformação congênita, não sendo indicada a realização de punção lombar."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 73,
+  "enunciado": "Uma criança de 5 anos foi levada a um serviço de urgência por febre e dor abdominal difusa progressiva, que piorava ao tossir e andar, com três dias de evolução. Ao exame físico foi notada sensibilidade máxima da dor no quadrante inferior direito. Na oportunidade foram solicitados hemograma, que revelou leucocitose com desvio à esquerda e exame de urina, que não mostrou alterações significativas. Diante do quadro, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "O toque retal é importante para o diagnóstico de apendicite, devendo ser realizado de rotina.",
+   "B": "O uso de analgésicos não está recomendado pela possibilidade de mascarar o quadro clínico e dificultar o diagnóstico de apendicite.",
+   "C": "Sensibilidade local com alguma rigidez da parede abdominal no ponto de McBurney ou próximo a ele é o sinal clínico mais confiável de apendicite aguda.",
+   "D": "A procalcitonina contribui de forma significativa para o diagnóstico de apendicite e deve ser realizada de rotina em crianças."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 74,
+  "enunciado": "Qual é a causa mais comum de acidentes na infância?",
+  "alternativas": {
+   "A": "Atropelamentos.",
+   "B": "Quedas.",
+   "C": "Envenenamentos.",
+   "D": "Afogamentos."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 75,
+  "enunciado": "Um adolescente de 15 anos foi levado ao pronto -socorro pela sua mãe devido a febre persistente, dor torácica no lado direito e dificuldade respiratória há cerca de uma semana. Ele também relatou tosse produtiva com expectoração de pus. História anterior: O jovem havia tido uma infecção respiratória alta cerca de três semanas atrás, acompanhada de tosse e febre moderada, que parecia ter melhorado com um curso de antibióticos prescrito por seu médico de família. No entanto, sua condição piorou nas últimas semanas. Ao examinar o paciente, o médico observou que ele estava febril, com uma temperatura de 38,9°C. A ausculta pulmonar revelou diminuição dos sons respiratórios e crepitações no lado direito do tórax. O exame físico também mostrou que ele estava respirando com dificuldade. Exames de Diagnóstico: Radiografia de tórax: A radiografia de tórax revelou a presença de um grande derrame pleural no lado direito. Punção pleural: foi realizada uma punção pleural para drenar o líquido infectado. Sobre o empiema em crianças e adolescentes, qual dos resultados abaixo, da análise do líquido pleural, não sugere este diagnóstico?",
+  "alternativas": {
+   "A": "LDH <100.",
+   "B": "pH < 7,2.",
+   "C": "Glicose < 40 mg/dL.",
+   "D": "Ultrassonografia torácica com finos septos de permeio."
+  },
+  "gabarito": "B",
+  "anulada": false
+ }
+]

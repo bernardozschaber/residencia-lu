@@ -1,0 +1,902 @@
+[
+ {
+  "n": 1,
+  "enunciado": "Paciente do sexo masculino, 63 anos de idade, foi submetido a hernioplastia inguinal aberta. No primeiro dia do pós-operatório, houve grande protrusão dolorosa na região operada e o médico sugeriu a colocação de bolsa de gelo no local. Após uma semana, a dor manteve -se elevada e o paciente passou a ter febre apenas vespertina de 37,8 °C, porém o local operado não aumentou de tamanho, ape sar de manter -se com a pele avermelhada, entremeada por algumas manchas esbranquiçadas e saída de pouco líquido amarronzado fétido. Ele procurou o seu médico no consultório para tratamento. Com relação ao quadro clínico descrito acima, assinale a alternati va com a conduta CORRETA.",
+  "alternativas": {
+   "A": "Manter a ferida fechada e iniciar antibioticoterapia, com reavaliação após três dias.",
+   "B": "Abrir toda a ferida, limpá-la, manter parcialmente aberta e iniciar antibioticoterapia.",
+   "C": "Abrir a ferida, lavar, em seguida, suturá-la completamente e iniciar antibioticoterapia.",
+   "D": "Retirar dois pontos no meio da ferida, introduzir um dreno e iniciar antibioticoterapia."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 2,
+  "enunciado": "Paciente do sexo masculino, 60 anos de idade, era portador de câncer de lingua à esquerda e foi submetido à glossectomia parcial associada a esvaziamento cervical esquerdo, em monobloco por via cervical, e abertura do assoalho da boca. A operação transcorreu sem intercorrências e no final do procedimento não havia sinais de vazamento ou sangramento e a ferida apresentava -se limpa. Com relação ao quadro clínico descrito acima, com relação à colocação de dreno na região operada, assinale a alternativa CORRETA.",
+  "alternativas": {
+   "A": "Não há indicação para colocar dreno algum na ferida.",
+   "B": "Colocar dois drenos de penrose lateralmente na ferida.",
+   "C": "Colocar um dreno tubular aberto e recoberto por curativo.",
+   "D": "Colocar um dreno de aspiração contínua em sucção fechada."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 3,
+  "enunciado": "Paciente do sexo masculino, 49 anos de idade, procurou o serviço médico de urgência com dor abdominal generalizada intensa de início súbito quatro horas antes e com maior intensidade no flanco direito. À anamnese, o paciente negou passado mórbido e uso de medicamentos. O exame por imagem revelou pneumoperitônio. Com relação ao quadro clínico descrito acima, com base no diagnóstico mais provável, pela incidência das manifestações clínicas e exame de imagem, a sua conduta foi:",
+  "alternativas": {
+   "A": "Operação por via laparoscópica para limpeza abdominal e sutura do duodeno.",
+   "B": "Laparoscopia para confirmar o diagnóstico, limpeza abdominal e apendicectomia.",
+   "C": "Laparotomia, limpeza cavitária, colectomia direita ampliada e ileotransversostomia.",
+   "D": "Laparotomia, limpeza da cavidade abdominal e sigmoidostomia no local do divertículo."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 4,
+  "enunciado": "Paciente do sexo feminino, 56 anos de idade, obesa e sedentária, sem passado mórbido significativo e em bom estado geral, foi submetida à anamnese cuidadosa, que não evidenciou doença alguma. Ao exame clínico completo, além da obesidade, o único achado foi dor à palpação profunda do hipocôndrio direito. Solicitado exame ultrassonográfico, descobriu -se colecistolitíase. Foi indicada colecistectomia. Com relação ao quadro clínico descrito acima, o exame de sangue mais importante a ser realizado antes da operação é:",
+  "alternativas": {
+   "A": "Ureia e creatinina séricas.",
+   "B": "Hemograma e coagulograma.",
+   "C": "Glicemia e hemoglobina glicada.",
+   "D": "Aminotransferases e proteína C."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 5,
+  "enunciado": "Paciente do sexo feminino, 94 anos de idade, apresenta quadro de astenia e sangramento nas fezes. A colonoscopia mostrou lesão em cólon direito, friável, cujo exame anatomopatológico mostrou tratar-se de adenocarcinoma. Exames de estadiamento foram realizados e não indicaram doença a distância nem invasão de estruturas adjacentes. A paciente nunca foi su bmetida à operação, é hipertensa controlada e não possui alergias medicamentosas. É ativa e independente para atividades do dia a dia e plena em suas funções cognitivas. Com relação ao quadro clínico descrito acima, a conduta CORRETA a ser tomada em relação à condução da paciente é:",
+  "alternativas": {
+   "A": "Após orientação e esclarecimento da paciente, instituir cuidados paliativos dada a idade avançada da paciente.",
+   "B": "Após orientação, esclarecimento e concordância da paciente, indicar ileostomia em alça para desviar o trânsito intestinal.",
+   "C": "Após orientação e esclarecimento junto a família da paciente, optar por conduta expectante e estabelecer cuidados paliativos.",
+   "D": "Após orientação, esclarecimento e concordância da paciente, indicar colectomia direita com linfadenectomia locorregional com proposta curativa."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 6,
+  "enunciado": "Paciente do sexo masculino, 37 anos de idade, é atendido em pronto -socorro com queixa de febre, dificuldade de urinar e dor em região perineal. Após propedêutica apropriada foi diagnosticado com prostatite aguda bacteriana. O tratamento inicial é a terapia antimicrobiana e para a indicação da medicação adequada é necessário saber a etiologia mais provável. Com relação ao quadro clínico descrito acima, qual o microrganismo que mais comumente causa a prostatite aguda bacteriana?",
+  "alternativas": {
+   "A": "Escherichia coli.",
+   "B": "Proteus mirabilis.",
+   "C": "Neisseria gonorrhoeae.",
+   "D": "Pseudomonas aeruginosa."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 7,
+  "enunciado": "Em um acidente de trânsito, um homem de 23 anos de idade fraturou três costelas do lado esquerdo e duas costelas do lado direito. Ele deu entrada no hospital com dor torácica intensa que piorava ao tossir. A tomografia torácica mostrou fratura única em cad a arco costal sem desalinhamento. Com relação ao quadro clínico descrito acima, assinale a alternativa que apresenta a conduta CORRETA para tratar essas fraturas.",
+  "alternativas": {
+   "A": "Fixação cirúrgica dos arcos costais, para prevenir perfuração pleural.",
+   "B": "Analgesia e eventual bloqueio anestésico em local de dor mais intensa.",
+   "C": "Colete de gesso ou de material sintético, para prevenir desalinhamento.",
+   "D": "Internação do paciente para observação até melhorar a sua dor na tosse."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 8,
+  "enunciado": "Durante uma operação de linfadenectomia ampliada cervical para tratamento de câncer, houve lesão da carótida. Com relação ao quadro clínico descrito acima, o fio mais adequado para reparar essa lesão é:",
+  "alternativas": {
+   "A": "Polipropileno.",
+   "B": "Poliglactina 910.",
+   "C": "Categute cromado.",
+   "D": "Seda monofilamentada."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 9,
+  "enunciado": "A colelitíase sintomática e a colecistite aguda são acometimentos frequentes e que demandam a realização da colecistectomia. A via de acesso preferencial é a laparoscópica, e uma medida cada vez mais utilizada na dissecção das estruturas próximas à vesícul a biliar é a visão crítica de segurança. Sobre a visão crítica de segurança, assinale a alternativa CORRETA.",
+  "alternativas": {
+   "A": "Caso não se obtenha a visão crítica de segurança, não se deve tentar a realização de colecistectomia subtotal.",
+   "B": "A não obtenção da visão crítica de segurança deve indicar a conversão da cirurgia laparoscópica para cirurgia aberta.",
+   "C": "A obtenção da visão crítica de segurança reduz a incidência de lesões iatrogênicas das vias biliares durante a realização de colecistectomias.",
+   "D": "Após a dissecção e obtenção da visão crítica de segurança, duas estruturas deverão estar isoladas para a ligadura: ducto cístico e artéria hepática."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 10,
+  "enunciado": "Paciente do sexo masculino, 58 anos de idade, apresenta disfagia progressiva para sólidos e líquidos, regurgitação noturna e perda de peso significativa. Radiografia de tórax e esofagograma baritado revelam dilatação esofágica severa, com esôfago dobrando -se sobre a cúpula diafragmática, com ausência de peristalse e estreitamento na junção esofagogástrica. Relata também episódios recorrentes de pneumonia aspirativa. A classificação adequada do megaesôfago é fundamental para a instituição do tratamento adequado. Com relação ao quadro clínico descrito acima, qual a classificação do megaesôfago do paciente descrito?",
+  "alternativas": {
+   "A": "Grupo I.",
+   "B": "Grupo II.",
+   "C": "Grupo III.",
+   "D": "Grupo IV."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 11,
+  "enunciado": "Paciente do sexo masculino, 71 anos de idade, em bom estado geral, sem passado mórbido, procurou o consultório médico para um controle clínico geral. À anamnese especial, ele revelou fraqueza no último mês e alteração do hábito intestinal, com múltiplas evacuações de fezes líquidas pastosas nos últimos três meses. Ao exame físico, foram observados palidez e mucosas hipocoradas. Apesar de haver sangue oculto no exame de fezes, o paciente relata nunca ter visto sangue em suas fezes nem fezes escuras. Com relação ao quadro clínico descrito acima, com base na maior incidência das manifestações clínicas , assinale a alternativa CORRETA com o primeiro diagnóstico que deve ser pensado.",
+  "alternativas": {
+   "A": "Câncer de cólon direito.",
+   "B": "Úlcera péptica duodenal.",
+   "C": "Diverticulite de sigmoide.",
+   "D": "Leucemia linfocítica aguda."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 12,
+  "enunciado": "A evolução das plataformas de cirurgia robótica permite a abordagem de várias regiões do corpo. Uma opção de utilização das plataformas de cirurgia robótica é a denominada TORS (Transoral Robotic Surgery), no português: Cirurgia Robótica Transoral. É uma c ontraindicação para a realização de procedimentos através de TORS:",
+  "alternativas": {
+   "A": "Cirurgia em tumores estadiados como T1 e T2.",
+   "B": "Abordagem de lesões localizadas na fossa tonsilar.",
+   "C": "Paciente com a distância interincisivos menor que 3,5 cm.",
+   "D": "Tratamento de neoplasias localizadas na porção lateral da base da língua."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 13,
+  "enunciado": "Uma cozinheira deu entrada no hospital de emergência após um acidente no fogão com queimadura em toda a parte anterior do tronco, parte anterior do pescoço e parte anterior do membro superior direito. Com relação ao quadro clínico descrito acima, a superfície corpórea que foi queimada é de aproximadamente:",
+  "alternativas": {
+   "A": "13 %.",
+   "B": "23 %.",
+   "C": "33 %.",
+   "D": "43 %."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 14,
+  "enunciado": "Após um episódio de tosse muito intensa, uma senhora de 49 anos de idade passou a ter dor na região inguinofemoral esquerda muito intensa com irradiação aos lábios maiores e parte medial da coxa esquerda. A intensidade da dor aumentou e ela procurou o serv iço médico de urgência. Ao exame físico, percebeu-se uma protrusão grande e dolorosa à palpação na região da dor com alteração da cor da pele. Com relação ao quadro clínico descrito acima, assinale a alternativa CORRETA com o diagnóstico mais comum, com base na maior incidência nesse tipo de paciente.",
+  "alternativas": {
+   "A": "Hérnia femoral.",
+   "B": "Hérnia inguinal direta.",
+   "C": "Hérnia inguinal indireta.",
+   "D": "Linfonodo inguinal inflamado."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 15,
+  "enunciado": "Pacientes submetidos a operações grandes e demoradas, aqueles acamados por longos períodos, os idosos e os portadores de infecções graves têm maior risco de embolia pulmonar por trombos. Para prevenir essa complicação, são indicados anticoagulantes. A heparina foi a mais amplamente utilizada. Considerando o mecanismo de ação da heparina, é CORRETO afirmar que ele:",
+  "alternativas": {
+   "A": "Acelera o mecanismo de ação da antitrombina.",
+   "B": "Antagoniza o mecanismo de ação da vitamina K.",
+   "C": "Regula positivamente a geração de óxido nítrico.",
+   "D": "Bloqueia especificamente o local ativo da trombina."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 16,
+  "enunciado": "O vírus da hepatite D pode ser transmitido pelo sangue, via sexual ou fômites contaminados. É considerado defectivo por necessitar da infecção simultânea pelo vírus da hepatite B. A coinfecção é a infecção simultânea pelos vírus B e D e a superinfecção é a infecção pelo vírus D em paciente portador de hepatite B crônica. Assinale a alternativa que indica o exame que consegue diferenciar a coinfecção da superinfecção.",
+  "alternativas": {
+   "A": "Detecção de anti-HDV total.",
+   "B": "Presença de HbsAg positivo.",
+   "C": "Presença de anti-HBc IgM positivo.",
+   "D": "Detecção do HDV-RNA por RT-PCR."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 17,
+  "enunciado": "O número de pacientes hipertensos vem aumentando progressivamente no Brasil. A hipertensão arterial sistêmica (HAS) é considerada o principal fator de risco para as doenças cardiovasculares, sendo, portanto, um grave problema de saúde pública. Trata-se, porém, de uma condição prevenível e altamente tratável. Conforme os consensos mais recentes, assinale a alternativa CORRETA sobre o tratamento e propedêutica da HAS, considerando que é recomendado que, caso a Pressão Arterial (PA) continue descontrolada com o uso adequado de três drogas de primeira linha, deve-se:",
+  "alternativas": {
+   "A": "Adicionar como quarta droga a espironolactona.",
+   "B": "Deflagar a propedêutica de hipertensão secundária.",
+   "C": "Iniciar a combinação de hidralazina associada a nitratos.",
+   "D": "Adicionar como quarta droga a um vasodilatador arterial direto, como a hidralazina."
+  },
+  "gabarito": null,
+  "anulada": true
+ },
+ {
+  "n": 18,
+  "enunciado": "Paciente de 18 anos de idade, com diagnóstico recente de diabetes mellitus tipo 1, deu entrada na sala de emergência com relato de sintomas de via aérea superior há 4 dias, associada a febre baixa e leve piora do estado geral. No período, devido à inapetên cia, cessou o uso de insulina. Cerca de 24 horas depois, iniciou com quadro de dor abdominal, náusea e vômitos. A ectoscopia, chamava a atenção taquipneia sem esforço importante. A glicemia capilar feita à beira do leito era de 478 mg/dL. A gasometria mostrava acidose metabólica, de ânion gap elevado. A cetonemia veio positiva. O potássio sérico era de 2,9 mmol/L. Legenda: BIC = bomba de infusão contínua. Com relação ao quadro clínico descrito acima, nesse momento, assinale a alternativa CORRETA em relação à conduta adequada.",
+  "alternativas": {
+   "A": "Iniciar reposição volêmica com solução cristaloide, o início da insulina endovenosa em BIC deve ser imediato e associado à reposição de 10 a 20 mmol/L/h de potássio.",
+   "B": "Iniciar reposição volêmica com solução cristaloide, o início da insulina endovenosa em BIC deve ser postergado e deve-se repor de 10 a 20 mmol/L/h de potássio.",
+   "C": "Iniciar reposição volêmica com solução de bicarbonato, o início da insulina endovenosa em BIC deve ser postergado e deve-se repor de 10 a 20 mmol/L/h de potássio.",
+   "D": "Iniciar reposição volêmica com solução glicosada, o início da insulina endovenosa em BIC deve ser imediato e associado à reposição de 10 a 20 mmol/L/h de potássio."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 19,
+  "enunciado": "Paciente do sexo masculino, 65 anos de idade, tabagista e obeso, comparece ao ambulatório com queixa de pirose e regurgitação. Foi solicitada endoscopia digestiva alta. Com relação ao quadro clínico descrito acima, assinale a alternativa que indica a alteração endoscópica que é sugestiva de esófago de Barrett.",
+  "alternativas": {
+   "A": "Presença de mucosa cor salmão na porção distal do esôfago medindo 5 mm.",
+   "B": "Presença de mucosa cor salmão na porção medial do esôfago medindo 5 mm.",
+   "C": "Presença de mucosa cor salmão na porção distal do esôfago medindo 15 mm.",
+   "D": "Presença de mucosa cor salmão na porção proximal do esôfago medindo 30 mm."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 20,
+  "enunciado": "Paciente do sexo masculino, 88 anos de idade, hipertenso sem outras comorbidades relevantes, foi internado com quadro de pneumonia comunitária. Três dias após internação apresentou episódio de desorientação no tempo e espaço, alteração do ciclo sono-vigília, agitação psicomotora e alucinações, com alto risco de quedas e agressão à equipe. Paciente permaneceu com o quadro após intervenções não farmacológicas. Com relação ao quadro clínico descrito acima, assinale a alternativa que apresenta qual a medicação adequada para esse paciente.",
+  "alternativas": {
+   "A": "Antipsicóticos.",
+   "B": "Benzodiazepínicos.",
+   "C": "Antiparkinsonianos.",
+   "D": "Inibidores da recaptação de serotonina."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 21,
+  "enunciado": "Paciente do sexo masculino, 55 anos de idade, iniciou quadro de dispepsia há 2 meses. Realizou endoscopia digestiva alta (EDA) que evidenciou uma úlcera medindo 10 mm em antro gástrico em atividade. A biópsia veio sugestiva de etiologia péptica, mas na biópsia de antro, além da presença de Helicobacter pylori, havia presença de atrofia e metaplasia intestinal moderadas. Com relação ao quadro clínico descrito acima, assinale a alternativa que apresenta a conduta CORRETA para o paciente.",
+  "alternativas": {
+   "A": "Iniciar inibidor de bomba de prótons e aguardar 3 meses para tratamento para erradicação de H. pylori.",
+   "B": "Iniciar inibidor de bomba de prótons, tratamento para erradicação de H. pylori, sem necessidade de nova EDA.",
+   "C": "Iniciar vonoprazan, tratamento para erradicação de H. pylori, e controle de cura com biópsia e urease em 2 meses.",
+   "D": "Iniciar vonoprazan, tratamento para erradicação de H. pylori, e controle de cura com teste de urease e 12 semanas."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 22,
+  "enunciado": "A doença de Crohn é caracterizada por inflamação de caráter transmural, com padrão salteado do intestino, que pode acometer qualquer parte, da boca ao ânus. Assinale abaixo a alternativa que apresenta um fator considerado como pior prognóstico nessa doença:",
+  "alternativas": {
+   "A": "Acometimento de cólon sigmoide.",
+   "B": "Acometimento > 10 cm do intestino.",
+   "C": "Presença de úlceras serpiginosas.",
+   "D": "Idade menor que 30 anos ao diagnóstico."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 23,
+  "enunciado": "Paciente de 19 anos de idade, dá entrada no pronto -socorro queixando-se de gengivorragia leve, epistaxe leve e manchas arroxeadas em membros inferiores. Nega febre, piora do estado geral, perda ponderal, calafrios, náusea, vômitos, dor abdominal, dor articular. Nunca teve quadro semelhante. Há 2 semanas teve quadro de infecção de via aérea superior sem gravidade. A história familiar é irrelevante. Nega uso de medicações. Tem dados vitais normais, incluindo pressão arterial deitada e em pé. Ao exame da pele, notam-se púrpuras não palpáveis em MMII. O hemograma é normal, exceto por plaquetas de 11.000/mm3. O coagulograma é normal, bem como o restante da revisão laboratorial, que inclui sorologias virais. Com relação ao quadro clínico descrito acima, assinale a alternativa CORRETA com o diagnóstico e conduta terapêutica.",
+  "alternativas": {
+   "A": "Púrpura de Henoch-Schönlein, conduta expectante.",
+   "B": "Crioglobulinemia mista, solicitar PCR para vírus da hepatite C.",
+   "C": "Púrpura trombocitopênica imune, considerar início de corticoide.",
+   "D": "Púrpura trombocitopênica trombótica, indicar plasmaférese precoce."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 24,
+  "enunciado": "Paciente de 60 anos de idade, em terapia de substituição renal crônica devido à nefropatia hipertensiva, comparece ao ambulatório de nefrologia queixando -se de prurido e dor óssea em região lombar, quadril e joelho. Nega perda ponderal ou sintomas sistêmic os. Traz radiografias solicitadas pelo médico da unidade básica de saúde que demonstram: depósitos teciduais de cálcio, reabsorção subperiosteal de falanges da mão e coluna em camisa de Rugger Jersey, além de crânio em sal e pimenta. Com relação ao quadro clínico descrito acima, assinale a alternativa CORRETA com o diagnóstico e os achados laboratoriais compatíveis.",
+  "alternativas": {
+   "A": "Osteíte fibrosa. Hiperfosfatemia, cálcio sérico normal ou baixo, calcitriol baixo, paratormônio elevado.",
+   "B": "Doença óssea adinâmica. Hipofosfatemia, cálcio sérico normal ou alto, calcitriol alto, paratormônio baixo.",
+   "C": "Doença de Paget. Fosfatase alcalina elevada, hipercalcemia, velocidade de hemossedimentação elevada.",
+   "D": "Mieloma múltiplo, Anemia normocítica normocrômica, hipercalcemia, hipergamaglobulinemia monoclonal."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 25,
+  "enunciado": "Paciente do sexo masculino, 62 anos de idade, encaminhado ao ambulatório de clínica médica pela medicina do trabalho devido a alterações nos exames de rotina da empresa. Nega queixas. Tem hipertensão arterial sistêmica com bom controle, em uso de lisinopril e clortalidona. Ao exame clínico, sem alterações. Traz hemograma que demonstra: hemoglobina: 13,2g/dL; leucócitos: 39.000/mm3 (neutrófilos 20%; linfócitos 71%; eosinófilo 1%; monócitos 4%); plaquetas: 250.000/mm3. Com relação ao quadro clínico descrito acima, assinale a alternativa que apresenta o diagnóstico CORRETO.",
+  "alternativas": {
+   "A": "Leucemia mieloide aguda.",
+   "B": "Leucemia mieloide crônica.",
+   "C": "Leucemia linfocítica crônica.",
+   "D": "Leucemia linfoblástica aguda."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 26,
+  "enunciado": "Paciente do sexo masculino, 36 anos de idade, com diagnóstico de esquizofrenia resistente ao tratamento (já realizou três esquemas com adesão adequada e em tempo e dose corretas), necessidade de internação prévia. Com relação ao quadro clínico descrito aci ma, assinale a alternativa CORRETA que apresenta qual o antipsicótico está indicado para o paciente.",
+  "alternativas": {
+   "A": "Clozapina.",
+   "B": "Quetiapina.",
+   "C": "Risperidona.",
+   "D": "Clorpromazina."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 27,
+  "enunciado": "Paciente do sexo masculino, 66 anos de idade, portador de hepatopatia crônica pelo vírus da hepatite C, tratado há 2 anos, com resposta virológica sustentada, comparece ao pronto atendimento com quadro de sonolência, aumento do volume abdominal e de membro s inferiores. Exames laboratoriais mostraram hiponatremia com Na sérico de 123 mEq/L. Com relação ao quadro clínico descrito acima, assinale a alternativa que apresenta a recomendação CORRETA para esse paciente.",
+  "alternativas": {
+   "A": "Iniciar furosemida venosa.",
+   "B": "Restrição hídrica (< 1000 mL/dia).",
+   "C": "Restrição proteica (< 1,2 g/kg de peso/dia).",
+   "D": "Iniciar inibidor da enzima conversora de angiotensina."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 28,
+  "enunciado": "Paciente de 52 anos de idade foi encaminhado ao ambulatório de cardiologia para avaliação de suposta doença mitral reumática. Tem histórico pregresso compatível com múltiplas amigdalites não tratadas quando adolescente. Queixa-se de dispneia NYHA II e palp itações de início recente, a despeito de tratamento clínico adequado. Ao exame clínico, apresenta ictus de ventrículo esquerdo tópico, primeira bulha hipofonética, sopro em ruflar diastólico de baixa frequência, mais bem auscultado no ápice cardíaco. Ausên cia de reforço pré -sistólico. Trouxe exames recentes: eletrocardiograma com ritmo irregular e ausência de ondas P, com frequência cardíaca em torno de 88 bpm. Parâmetros mais relevantes ao ecocardiograma: área valvar de 1,3 cm2, PSAP de 61 mmHg, FEVE prese rvada, sem trombos intracavitários. Com relação ao quadro clínico descrito acima, assinale a alternativa CORRETA em relação ao diagnóstico e a conduta para esse paciente.",
+  "alternativas": {
+   "A": "Estenose mitral grave, considerar indicação de valvoplastia mitral por cateter balão se a anatomia for favorável.",
+   "B": "Estenose mitral grave, considerar indicação de troca valvar ou comissurotomia aberta se a anatomia for favorável.",
+   "C": "Regurgitação mitral grave, considerar indicação de valvoplastia mitral por cateter balão se a anatomia for favorável.",
+   "D": "Regurgitação mitral grave, considerar indicação de troca valvar ou comissurotomia aberta se a anatomia for favorável."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 29,
+  "enunciado": "A hipermagnesemia é uma condição rara causada pela infusão excessiva de magnésio em associação com algum grau de disfunção renal. Pode ocorrer no manejo da eclâmpsia e em crises graves de asma devido à administração de magnésio exógeno. Em relação às manifestações clínicas e laboratoriais dessa condição, assinale a alternativa CORRETA.",
+  "alternativas": {
+   "A": "Hipercalcemia é comumente encontrada, embora na maioria das vezes assintomática, é induzida pela produção reduzida de paratormônio induzida pelos níveis de magnésio.",
+   "B": "Hipocalcemia é comumente encontrada, embora na maioria das vezes assintomática, é induzida pela produção excessiva de paratormônio induzida pelos níveis de magnésio.",
+   "C": "Toxicidade neuromuscular é a manifestação mais consistente, produzindo efeito semelhante ao bloqueio neuromuscular, a manifestação clínica inicial é a perda de reflexos profundos.",
+   "D": "Toxicidade neuromuscular é a manifestação mais consistente, produzindo efeito semelhante à intoxicação serotoninérgica, a manifestação clínica inicial é caracterizada por abalos musculares."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 30,
+  "enunciado": "O hipotireoidismo subclínico (HSC) é definido por concentrações elevadas de TSH (hormônio tireoestimulante) em face de níveis normais de hormônios tireoidianos. Essa condição tem elevada prevalência no Brasil, especialmente em mulheres e idosos. Sobre o manejo do hipotireoidismo subclínico e suas consequências, assinale a alternativa CORRETA.",
+  "alternativas": {
+   "A": "O HSC persistente ou progressivo deve ser diferenciado de causas temporárias de aumento do TSH, especialmente em pacientes com TSH < 10mU/L, quando se indica repetição do exame em 3 meses.",
+   "B": "O HSC persistente ou progressivo deve ser diferenciado de causas temporárias de aumento do TSH, especialmente em pacientes com TSH > = 10mU/L, quando se indica repetição do exame em 3 meses.",
+   "C": "Não há evidência consistente da associação entre HSC e ri sco de doença arterial coronariana, mesmo em pacientes com TSH > = 10mU/L, essa associação só é observado em pacientes com mais de 65 anos de idade.",
+   "D": "Há evidência consistente da associação entre HSC e risco de doença arterial coronariana, especialmente em pacientes com TSH > = 10mU/L, isso também é observado em pacientes com mais de 65 anos de idade."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 31,
+  "enunciado": "Os implantes hormonais, muitas vezes promovidos como \"chips de beleza\", têm sido amplamente divulgados na mídia como uma solução segura e eficaz para a reposição hormonal em mulheres na peri e pós -menopausa, além de outras condições, como a falta de libido . Com base nas evidências científicas e nas diretrizes das principais sociedades médicas nacionais e internacionais, assinale a alternativa CORRETA sobre o uso de implantes hormonais.",
+  "alternativas": {
+   "A": "Os implantes hormonais contendo testosterona, gestrinona e estradiol são amplamente recomendados por especialistas como uma solução segura e eficaz para a reposição hormonal na menopausa, com baixo risco de efeitos colaterais.",
+   "B": "É indicado o uso de implantes hormonais, como os que contêm gestrinona e testosterona, para mulheres que buscam melhorar a libido e reduzir os sintomas da menopausa devido à sua eficácia comprovada em estudos clínicos de longo prazo.",
+   "C": "Os implantes promovem um ideal corporal e uma abordagem supostamente saudável, mas contrariam os princípios reais da saúde, pois seus efeitos colaterais são imprevisíveis e podem incluir infarto, tromboembolismo, AVC, e complicações hepáticas, renais, musculares, além de infecções.",
+   "D": "Apesar de os implantes hormonais manipulados não apresentarem efeitos colaterais graves, como infarto agudo do miocárdio e acidente vascular cerebral, eles ainda não são liberados pela ANVISA, mas apresentam indicação off label para mulheres que desejam reposição hormonal."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 32,
+  "enunciado": "Paciente do sexo feminino, está em sua primeira consulta de pré -natal e pergunta sobre o desenvolvimento inicial do embrião. Ela está curiosa sobre os eventos críticos que ocorrem nas primeiras semanas de gestação e como eles contribuem para a formação dos principais órgãos e sistemas. Com relação ao quadro clínico descrito acima, assinale a alternativa CORRETA sobre a embriogênese.",
+  "alternativas": {
+   "A": "A diferenciação dos órgãos principais, como os pulmões e fígado, inicia -se a partir da 12ª semana de gestação.",
+   "B": "O processo de gastrulação, que estabelece as três camadas germinativas do embrião, ocorre após a 6ª semana de gestação.",
+   "C": "O sistema cardiovascular começa a se formar após a 8ª semana de gestação e é o primeiro sistema funcional do ser humano.",
+   "D": "A formação do tubo neural ocorre durante as primeiras 4 semanas de gestação e é essencial para o desenvolvimento do sistema nervoso central."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 33,
+  "enunciado": "Paciente do sexo feminino, 63 anos de idade, apresenta-se à consulta ginecológica com histórico de sangramento vaginal anormal e dor pélvica. Após realização de exames, incluindo ultrassonografia transvaginal e biópsia endometrial, o diagnóstico confirmado é de câncer de endométrio. O estadiamento da doença foi determinado através da classi ficação FIGO 2023 para câncer endometrial. Os seguintes resultados de exames abaixo foram utilizados para a classificação e estadiamento do tumor: · Tipo Histológico: o tumor foi identificado como um adenocarcinoma endometrioide grau 3. · Ultrassonografia Transvaginal: o útero apresenta -se aumentado com espessamento endometrial e possível invasão para o miométrio. · Tomografia Computadorizada (TC): indica a presença de linfonodos pélvicos aumentados. · Ressonância Magnética (RM): revela invasão local para a região cervical. Com relação ao quadro clínico descrito acima, assinale a alternativa que indica o estadiamento CORRETO do câncer de endométrio dessa paciente segundo a nova classificação FIGO 2023.",
+  "alternativas": {
+   "A": "Estádio IB: o tumor está restrito ao corpo do útero, com invasão do miométrio e sem comprometimento da cérvix ou dos linfonodos pélvicos.",
+   "B": "Estádio IIA: o tumor está limitado ao corpo do útero, com invasão da cérvix e sem envolvimento dos linfonodos pélvicos.",
+   "C": "Estádio IIC: o tumor está confinado ao útero, com invasão da cérvix e comprometimento dos linfonodos pélvicos.",
+   "D": "Estádio IIIA: o tumor invadiu a serosa do útero e/ou os tecidos adjacentes, com possível envolvimento dos linfonodos pélvicos, mas sem metástases à distância."
+  },
+  "gabarito": null,
+  "anulada": true
+ },
+ {
+  "n": 34,
+  "enunciado": "O câncer de colo de útero, uma doença que pode ser prevenida e tratada, ainda constitui uma importante causa de morte feminina por câncer no Brasil e no mundo. Por isso, a Organização Mundial de Saúde (OMS), em 2020, criou uma Estratégia Global para Eliminação do Câncer de Colo de Útero, endossada no mesmo ano pela Assembleia Mundia l da Saúde. O Brasil foi um dos 194 países que se comprometeram a eliminar o câncer de colo do útero após a adoção das metas, que devem ser cumpridas até o ano de 2030. Com relação às metas propostas pela OMS nas Estratégias Globais para Eliminação do Câncer de Colo de Útero, assinale a alternativa CORRETA.",
+  "alternativas": {
+   "A": "50% das mulheres diagnosticadas com câncer de colo do útero devem estar em tratamento.",
+   "B": "70% das mulheres devem ser examinadas antes dos 35 anos por meio de citologia oncótica.",
+   "C": "80% dos meninos devem estar vacinados contra o HPV até os 19 anos de idade.",
+   "D": "90% das meninas devem estar com vacinação completa contra o HPV até os 15 anos de idade."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 35,
+  "enunciado": "Paciente do sexo feminino, 24 anos de idade, nuligesta, com fluxo menstrual regular de 5 dias a cada 28 dias, acompanhada de cólicas intensas aliviadas com analgésico e anti -inflamatório, apresenta queixa de cefaleia pulsátil unilateral, associada a náusea s e episódios de escotomas visuais que precedem a cefaleia. Essas crises ocorrem principalmente no período pré -menstrual, com frequência de duas vezes nos últimos 6 meses. A paciente está em um relacionamento estável e deseja iniciar um método contraceptivo eficaz. Com relação ao quadro clínico descrito e levando em conta os critérios de elegibilidade para escolha de métodos contraceptivos, assinale a alternativa CORRETA que apresenta o método contraceptivo indicado para a paciente.",
+  "alternativas": {
+   "A": "Sistema intrauterino liberador de levonorgestrel (SIU-LNG).",
+   "B": "Anticoncepcional hormonal combinado transdérmico.",
+   "C": "Anticoncepcional hormonal combinado oral.",
+   "D": "DIU (Dispositivo Intrauterino) de cobre."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 36,
+  "enunciado": "Uma gestante de 28 semanas foi diagnosticada com NIC II após colposcopia com biópsia de colo uterino. Ela se apresenta à consulta para discutir o manejo e o tratamento adequado Seu exame físico é normal, sem sinais de dor ou sangramento e os movimentos fetais estão presentes e normais. A paciente deseja manter a gestação e está preocupada com a saúde dela e do bebê. Com relação ao quadro clínico descrito acima, com base nas evidências e diretrizes atuais, assinale a alternativa CORRETA que apresenta a conduta recomendada para essa gestante.",
+  "alternativas": {
+   "A": "Realizar conização imediatamente para remover a lesão precursora e reduzir o risco de progressão durante a gestação.",
+   "B": "Adotar conduta expectante e tratar a lesão NIC III após o parto, devido ao baixo risco de progressão na gestação.",
+   "C": "Indicar traquelectomia com 34 semanas de gestação para remover a lesão precursora e reduzir o risco de progressão durante a gestação.",
+   "D": "Iniciar betametasona 12 mg intramuscular a cada 24 horas por duas doses e, em seguida, interromper a gestação para o tratamento da lesão NIC III."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 37,
+  "enunciado": "A preservação da fertilidade é uma consideração importante para pacientes que estão prestes a iniciar tratamentos gonadotóxicos, como quimioterapia, radiação ou ressecção cirúrgica para doenças ou cirurgias de afirmação de gênero. Esses tratamentos podem p rejudicar permanentemente a função reprodutiva. Com base nas evidências e diretrizes atuais, assinale a alternativa CORRETA, sobre os métodos de preservação da fertilidade.",
+  "alternativas": {
+   "A": "A criopreservação de oócitos é a opção de preservação da fertilidade indicada principalmente para pacientes com diagnóstico de câncer ginecológico, como câncer de ovário, endométrio e colo do útero.",
+   "B": "A criopreservação de embriões é o método mais bem estabelecido para preservação do potencial reprodutivo em pacientes com risco de falha gonadal, sendo a criopreservação de tecido ovariano considerada experimental.",
+   "C": "A criopreservação de tecido ovariano é amplamente reconhecida como um método estabelecido de preservação da fertilidade, com taxas de sucesso crescentes, especialmente para pacientes que não podem realizar a criopreservação de embriões.",
+   "D": "A supressão ovariana com agonistas de GnRH é amplamente recomendada para a preservação da fertilidade e proteção ovariana em pacientes que serão submetidos aos tratamentos gonadotóxicos, especialmente em pacientes com câncer de mama."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 38,
+  "enunciado": "Durante uma consulta pré -natal, uma paciente grávida pergunta sobre o desenvolvimento dos órgãos genitais do feto e como a diferenciação sexual ocorre durante a gestação. Ela está particularmente interessada em saber quando e como os principais componentes dos sistemas reprodutivos masculino e feminino se desenvolvem. Com relação ao quadro clínico descrito acima, assinale a alternativa CORRETA sobre a embriologia e diferenciação sexual durante o desenvolvimento fetal.",
+  "alternativas": {
+   "A": "A diferenciação sexual dos órgãos genitais externos começa a ocorrer a partir da 6ª semana de gestação e é concluída antes da 12ª semana.",
+   "B": "O desenvolvimento dos ductos de Müller e de Wolff são cruciais para a formação dos órgãos genitais internos e ocorre a partir da 8a semana de gestação.",
+   "C": "A diferenciação sexual do embrião ocorre exclusivamente por influência dos hormônios maternos, sem participação de fatores genéticos do próprio feto.",
+   "D": "A Presença do cromossomo Y no feto leva à formação dos testículos e subsequente produção de testosterona, iniciando a diferenciação sexual a partir da 7ª semana de gestação."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 39,
+  "enunciado": "Paciente do sexo feminino, com 14 semanas de gestação, comparece em um serviço de pronto- atendimento obstétrico devido a sintomas de náuseas e vômitos intensos, que não melhoram com mudanças na dieta e cuidados ambulatoriais. Está em uso de medicação antiemética de administração oral há 2 dias, sem diminuição dos vômitos. Com relação ao quadro clínico descrito acima, assinale a alternativa CORRETA sobre o manejo da hiperemese gravídica.",
+  "alternativas": {
+   "A": "A terapia com corticosteroides é recomendada como tratamento inicial para hiperemese gravídica, devido à sua eficácia comprovada na resolução rápida dos sintomas.",
+   "B": "O manejo deve ser precoce e as mudanças dietéticas, como o aumento da ingestão de alimentos ricos em fibras e a redução de gorduras, são suficientes para remissão dos sintomas.",
+   "C": "O tratamento de primeira escolha para a hiperemese gravídica inclui a administração de fluidos intravenosos e medicação antiemética, como os antagonistas de receptores histamínicos H1.",
+   "D": "A hiperemese gravídica é uma condição que se resolve naturalmente após o segundo trimestre de gestação, e não há necessidade de acompanhamento adicional ou tratamento específico."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 40,
+  "enunciado": "Uma gestante de 32 semanas, G2PN1, foi levada ao pronto -socorro após sofrer uma queda em um ônibus que freou abruptamente. Ela foi admitida com pressão arterial de 140/100 mmHg; frequência cardíaca 118 bmp; abdômen gravídico com tônus uterino aumentado; batimentos cardíacos fetais (BCF) de 100 bpm; colo uterino fechado e sangramento vaginal moderado. Com relação ao quadro clínico descrito acima, assinale a alternativa CORRETA em relação ao manejo dessa condição para essa gestante.",
+  "alternativas": {
+   "A": "Monitorar o estado hemodinâmico materno e a vitalidade fetal, realizar exames laboratoriais, incluindo tipagem sanguínea, hemograma completo e coagulograma, instituir dois acessos venosos calibrosos com infusão rápida de cristaloide e proceder com cesárea de emergência.",
+   "B": "Encaminhar a paciente para o pré -parto, monitorar o estado hemodinâmico materno e a vitalidade fetal, inibir o trabalho de parto até a realização de corticoterapia, após adotar conduta expectante, se a vitalidade fetal estiver preservada.",
+   "C": "Instituir dois acessos venosos calibrosos com infusão rápida de cristaloide; realizar ultrassonografia imediatamente para confirmar o diagnóstico de vasa prévia e, em seguida, iniciar corticoterapia e proceder com parto cesariano.",
+   "D": "Realizar amniotomia de emergência seguida de cesárea eletiva após estabilização hemodinâmica e confirmação diagnóstica por ultrassonografia de descolamento prematuro de placenta."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 41,
+  "enunciado": "Durante uma consulta de pré-natal, uma gestante pergunta sobre a função e a estrutura da placenta, bem como do cordão umbilical. Ela deseja entender como esses componentes estão envolvidos na gestação e no desenvolvimento fetal. Com relação ao quadro clínico descrito acima, assinale a alternativa CORRETA sobre a estrutura e a função da placenta e do cordão umbilical.",
+  "alternativas": {
+   "A": "A placenta é formada a partir do endométrio e é responsável pela troca de gases, nutrientes e resíduos entre a mãe e o feto.",
+   "B": "As vilosidades coriônicas, estruturas essenciais da placenta, começam a se formar a partir do citotrofoblasto e do sinciciotrofoblasto.",
+   "C": "A placenta membranosa é uma variação comum na qual as vilosidades coriônicas estão confinadas ao local de inserção da placenta.",
+   "D": "O cordão umbilical contém três vasos sanguíneos: duas artérias e uma veia, e é crucial para o transporte de nutrientes e oxigênio para o feto."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 42,
+  "enunciado": "Paciente do sexo feminino, 22 anos de idade, primigesta, gestação de 31 semanata, comparece em serviço de pronto-atendimento obstétrico por encaminhamento do pré-natalista da Unidas Básica de Saúde devido à alteração em exame de ultrassom obstétrico realizado há 3 dias. Ultrassom obstétrico mostrando gestação eutópica com feto único, cefálico, com peso fetal estimado < percentil 3 para a idade gestacional Doppler com IP das artérias umbilicais >> percentil 95 e IP da artéria cerebral média < percentil 5. Co m relação ao quadro clínico descrito acima, assinale a alternativa CORRETA sobre diagnóstico e o acompanhamento dessa gestação:",
+  "alternativas": {
+   "A": "Trata-se de um feto pequeno para idade gestacional (PIG) e a avaliação da vitalidade e do crescimento fetal pode ser realizada a cada 15 dias até o parto.",
+   "B": "Trata-se de um feto com crescimento intrauterino restrito (CIUR) estádio I e a avaliação da vitalidade e do crescimento fetal pode ser realizada a cada 7-15 dias até o termo.",
+   "C": "Trata-se de um feto com crescimento intrauterino restrito (CIUR) estádio II e a avaliação da vitalidade e do crescimento fetal pode ser realizada a cada 3-7 dias até 34 semanas.",
+   "D": "Trata-se de um feto com crescimento intrauterino restrito (CIUR) estádio III e a avaliação da vitalidade e do crescimento fetal pode ser realizada a cada 2 dias até 26 semanas."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 43,
+  "enunciado": "Uma paciente de 34 anos de idade, sem histórico de doenças crônicas, apresenta três episódios consecutivos de perda gestacional antes das 10 semanas de gestação, sem nascidos vivos. Com relação ao quadro clínico descrito acima e com base nas evidências e diretrizes atuais para a investigação e manejo da perda gestacional recorrente, assinale a alternativa CORRETA.",
+  "alternativas": {
+   "A": "O uso de progesterona e gonadotrofina coriônica humana são recomendados rotineiramente como tratamento empírico em casos de perda gestacional recorrente, devido à alta evidência de eficácia.",
+   "B": "A investigação de trombofilias hereditárias é recomendada rotineiramente em casos de perda gestacional recorrente, mesmo na ausência de história pessoal ou familiar de trombose, e deve ser instituído o uso profilático de progesterona e AAS.",
+   "C": "A pesquisa de anticorpos antifosfolípides deve ser realizada em casos de perda gestacional recorrente, independentemente da presença de outros fatores de risco, e seu tratamento deve ser iniciado com AAS e heparina ao confirmar a gestação.",
+   "D": "A avaliação anatômica uterina deve ser realizada rotineiramente em casos de perda gestacional recorrente, preferencialmente utilizando ultrassonografia 3D, que é considerada uma técnica sensível e específica para identificar anomalias uterinas."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 44,
+  "enunciado": "Paciente do sexo feminino, 32 anos de idade, primigesta, com idade gestacional de 39 semanas, portadora de anemia falciforme, é admitida no hospital com queixa de dor pélvica intermitente e diminuição dos movimentos fetais. Ao exame: pressão arterial (PA) de 130/70 mmHg; frequência cardíaca (FC) de 84 bpm; e temperatura axilar (Tax) de 36,3 °C. Exame obstétrico: altura uterina (AU) de 35 cm; batimentos cardíacos fetais (BCF) de 120 bpm; dinâmica uterina (DU) com 4 contrações de 25 segundos em 10 minutos. No toque vaginal, o colo uterino está posterior, de consistência média, 5 dedos apagado, com 4 cm de dilatação, e o feto apresenta- se em cefálica no plano -2 DeLee. A paciente é internada e a cardiotocografia (CTG) revela um traçado de acordo com a imagem abaixo. Imagem adaptada: Intrapartum category I, II, and III fetal heart rate tracings: Management (UpToDate 2024). Com relação ao quadro clínico descrito, com base nas diretrizes atuais, assinale a alternativa que apresenta a conduta CORRETA para essa gestante.",
+  "alternativas": {
+   "A": "Continuar a monitorização fetal intermitente e reavaliar o traçado a cada 15 minutos, aguardando o progresso espontâneo do parto.",
+   "B": "Realizar estimulação do couro cabeludo fetal para verificar se há aceleração do BCF, caso contrário, preparar para cesárea de emergência se o traçado não melhorar.",
+   "C": "Iniciar medidas de ressuscitação intrauterina e considerar a indução do parto com ocitocina, mantendo vigilância contínua para decidir o momento oportuno do parto vaginal.",
+   "D": "Considerar o parto vaginal imediato, utilizando fórceps, para minimizar o tempo de parto e o risco de acidemia fetal, evitando procedimentos cirúrgicos desnecessários."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 45,
+  "enunciado": "Paciente do sexo feminino, 22 anos de idade comparece no pronto atendimento relatando episódio de violência sexual com penetração vaginal. Ela apresenta sinais de trauma físico e emocional e está preocupada com possíveis consequências médicas e legais. O médico de plantão precisa fornecer o atendimento adequado e orientações para a paciente, considerando os aspectos clínicos e legais. Com relação ao quadro clínico descrito acima, assinale a alternativa CORRETA sobre o atendimento médico ao paciente em situação de violência sexual:",
+  "alternativas": {
+   "A": "A notificação do caso de violência sexual deve ser compulsória e imediata (em até 24 horas), mesmo na ausência de inquérito policial.",
+   "B": "A anticoncepção de emergência deve ser prescrita em qualquer fase do ciclo menstrual e administrada até 7 dias após o evento de violência.",
+   "C": "A coleta de evidências forenses deve ser realizada após a confirmação de um relatório policial para garantir a validade legal dos materiais coletados.",
+   "D": "O uso de profilaxia para infecções sexualmente transmissíveis (ISTs) deve ser iniciado em até 24 horas após o evento, com o objetivo de prevenir infecções."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 46,
+  "enunciado": "Paciente do sexo feminino, 19 anos de idade, estudante, compareceu à Unidade Básica de Saúde, cinco dias após o primeiro parto, com queixa de dificuldade para amamentar, ingurgitamento mamário e mamilos doloridos. Disse que estava muito cansada, pois a criança fica muito nervosa para mamar, chora e não faz um intervalo regular entre as ma madas. Pré-natal e parto hospitalar via vaginal sem intercorrências. Criança de sexo masculino nasceu a termo, com peso adequado à idade gestacional, Apgar 10 minuto= 8 e 5° minuto= 9. Relato de contato pele a pele entre mãe e bebê ainda na sala de parto, quando houve a primeira sucção ao seio materno. Alta hospitalar 24 horas após o parto, com mãe e filho em boas condições. O recém-nascido está em aleitamento materno exclusivo, ativo, sem alterações ao exame físico. Peso de nascimento 3,2 kg; peso atual 2,98 kg. Avaliação materna: ingurgitamento mamário sem sinais flogísticos, distensão importante das aréolas, ausência de fissura mamilar. Com relação ao quadro clínico descrito acima, assinale a alternativa que apresenta a abordagem inicial CORRETA para essa situação:",
+  "alternativas": {
+   "A": "Aleitamento materno associado a fórmula láctea e avaliação de freio lingual do bebê.",
+   "B": "Aleitamento materno, orientação para pega correta e ordenha antes das mamadas.",
+   "C": "Aleitamento materno a cada 2 horas e pomada de lanolina para prevenir fissura mamilar.",
+   "D": "Aleitamento materno, compressa morna para alívio da dor e utilização de mamilos intermediários."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 47,
+  "enunciado": "Paciente do sexo masculino, 9 anos e 2 meses de idade, está em acompanhamento no ambulatório de pediatria por queixa de baixa estatura. Apresenta compleição física bem proporcionada, 125 cm de altura (escore Z entre -1 e -2 ); peso de 23,5 kg (escore Z: entre -1 e - 2); idade óssea de 7 anos; estágio puberal de Tanner: P1G1. Velocidade de crescimento de 5,1 cm/ano. A altura alvo para a família foi calculada, obtendo-se escore Z + 1. Com relação ao quadro clínico descrito acima, assinale a alternativa que apresenta o diagnóstico CORRETO:",
+  "alternativas": {
+   "A": "Atraso puberal.",
+   "B": "Baixa estatura familiar.",
+   "C": "Atraso constitucional do crescimento.",
+   "D": "Deficiência do hormônio do crescimento."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 48,
+  "enunciado": "O acompanhamento do desenvolvimento infantil constitui um dos princípios fundamentais de atenção à saúde da criança. Assinale a alternativa em que todas as situações listadas apresentam risco para o curso adequado do desenvolvimento infantil.",
+  "alternativas": {
+   "A": "Desmame precoce, equidade social, prematuridade.",
+   "B": "Pais adolescentes, doenças crônicas, desmame precoce.",
+   "C": "Famílias disfuncionais, aspiração de mecônio, afetos positivos.",
+   "D": "Convulsões, acesso a serviços de saúde, exposição à violência verbal."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 49,
+  "enunciado": "As vacinas são ferramentas com capacidade comprovada para eliminar ou controlar doenças infecciosas. A maioria das vacinas protege cerca de 90 -100% das pessoas vacinadas. Os agentes imunizantes podem ser tanto agentes infecciosos vivos atenuados, como agen tes não vivos: microrganismos inativados, toxinas inativas, fragmentos de microrganismos. Em relação à administração e à ocorrência de eventos adversos relacionados às vacinas, assinale a alternativa CORRETA:",
+  "alternativas": {
+   "A": "A presença de células mortas e inteiras da Bordetella pertussis em vacinas não interfere com a frequência ou gravidade das manifestações adversas após sua aplicação.",
+   "B": "As vacinas como BCG, sarampo, caxumba e varicela podem ser utilizadas em pessoas com comprometimento imunológico desde que estejam estáveis clinicamente.",
+   "C": "As vacinas de febre amarela e tríplice viral podem ser aplicadas simultaneamente em um mesmo dia ou com qualquer intervalo entre suas doses, independente da faixa etária.",
+   "D": "As principais contraindicações para vacinas como a de hepatite B e Haemophilus influenzae são reações graves associadas a algum de seus componentes ou a uma dose anterior."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 50,
+  "enunciado": "Paciente do sexo masculino, 6 anos de idade, é levado pela mãe para consulta em pronto - socorro. Informa que há 2 semanas o paciente apresentou quadro de amigdalite aguda diagnosticada pelo médico do centro de saúde, com prescrição de amoxicilina por 10 dias. Fez uso correto da medicação e paciente apresentou melhora clínica. Porém, há 3 dias o paciente está apresentando quadro de edema periorbitário e como a mãe está suspeitando de alergia à amoxicilina resolveu levar a criança para avaliação médica. Durante a consulta, quando questionada, a mãe ainda relatou episódios esporádicos de hematúria nos últimos 2 dias. Ao exame físico, o médico notou criança em bom estado geral, com presença de edema periorbitário, além de discreto edema em bolsa escrotal. O exame dos aparelhos respiratório e abdominal estavam normais. Durante avaliação cardiovascular, notou-se FC:100 bpm, com pulsos cheios e simétricos, além de pressão arterial de 150x100 mmHg. Com relação ao quadro clínico descrito acima, assinale a alternativa CORRETA:",
+  "alternativas": {
+   "A": "Trata-se, provavelmente, de um quadro de síndrome nefrótica por lesões mínimas e o médico assistente deve iniciar tratamento com corticoide oral e furosemida para redução do edema imediatamente.",
+   "B": "Trata-se, provavelmente, de um quadro de glomerulonefrite pós -estreptocócica, sendo importante confirmar a infecção prévia pelo Streptococcus pyogenes com exames, como, por exemplo, o teste antiestreptolisina.",
+   "C": "Trata-se, provavelmente, de um quadro de síndrome nefrótica pós -estreptocócica, sendo importante confirmar o diagnóstico por biópsia, uma vez que o quadro pode evoluir para glomerulonefrite rapidamente progressiva.",
+   "D": "O paciente provavelmente desenvolveu um quadro de angioedema após uso de amoxicilina, o que é comum ao término do tratamento, sendo recomendado evitar o uso da medicação para se evitar quadros mais graves no futuro."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 51,
+  "enunciado": "Paciente do sexo masculino, 5 anos de idade, apresentou exantema maculopapular confluente em face, nas regiões malares, com temperatura máxima de 37,8°C, sem comprometimento do estado geral. Após 3 dias, o quadro evoluiu com exantema em tronco, membros superiores e inferiores, com posterior clareamento das áreas centrais, adquirindo aspecto rendilhado. Mantido acompanhamento clínico, observou -se resolução completa do quadro passados 10 dias de sde o início dos sintomas. Com relação ao quadro clínico descrito acima, assinale a alternativa que apresenta o diagnóstico CORRETO:",
+  "alternativas": {
+   "A": "Eritema tóxico.",
+   "B": "Exantema súbito.",
+   "C": "Eritema infeccioso.",
+   "D": "Eritema multiforme."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 52,
+  "enunciado": "O rastreamento de doenças no período imediato ou próximo ao nascimento é considerado uma prática relevante no âmbito da saúde pública. Em relação ao Programa Nacional de Triagem Neonatal, assinale a alternativa CORRETA:",
+  "alternativas": {
+   "A": "A pesquisa para deficiência de biotinidase não está incluída no Programa Nacional de Triagem Neonatal.",
+   "B": "A dosagem da 17-hidroxiprogesterona em sangue seco é o marcador para a triagem de hiperplasia adrenal congênita.",
+   "C": "A pesquisa para hemoglobinopatias não inclui grandes grupos ligados às hemoglobinas C, D e interações S/beta-tal.",
+   "D": "A triagem para fibrose cística por meio da dosagem da tripsina imunorreativa apresenta menos de 1% de casos falso-negativos."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 53,
+  "enunciado": "Paciente do sexo feminino, 11 anos de idade, apresenta quadro febril há 8 dias associado a odinofagia e prostração. Ao exame físico, foi observado exsudato branco acinzentado sobre às amígdalas; adenomegalia cervical dolorosa bilateral; fígado palpado a 1 cm do rebordo costal direito à linha hemiclavicular; e baço palpável a 3 cm do rebordo costal. O hemograma revelou 17.500 leucócitos com 70% linfócitos, sendo 15% de linfócitos atípicos e plaquetas normais. Com relação ao quadro clínico descrito acima, assinale a alternativa que apresenta a conduta CORRETA.",
+  "alternativas": {
+   "A": "Aplicar penicilina benzatina dose única.",
+   "B": "Administrar amoxicilina oral por 10 dias.",
+   "C": "Colher swab para pesquisa de clostridium.",
+   "D": "Indicar sintomáticos e coleta de sorologia para o vírus Epstein-Barr."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 54,
+  "enunciado": "Paciente do sexo feminino, 4 anos de idade, comparece à consulta ambulatorial de pneumologia devido à queixa de tosse produtiva crônica há aproximadamente 2 anos. Durante o atendimento, relata que desde o início do quadro, a paciente compareceu algumas vezes à consulta a pronto-socorro devido a presença de tosse e, em muitas vezes, com febre associada ao quadro. Informa que nesses atendimentos normalmente é diagnosticada com pneumonia e que os médicos afirmam ter uma mancha em pulmão sugestiva da pneumonia. A mãe apresen ta algumas radiografias durante a consulta, onde é possível identificar uma opacidade persistente em lobo médio, porém, com características de atelectasia. Ao exame, a paciente apresenta -se em bom estado geral, sem taquidispneia, mas com ausculta reduzida em hemitórax direito. Sem outras alterações dignas de nota. Com relação ao quadro clínico descrito acima, assinale a alternativa CORRETA.",
+  "alternativas": {
+   "A": "O diagnóstico mais provável é o de asma, sendo necessário iniciar terapia com corticoide inalatório em doses baixas e reavaliar a criança para mensurar a resposta ao medicamento e à adesão ao corticoide.",
+   "B": "Diante da história clínica é improvável a presença de corpo estranho na via aérea, uma vez que a paciente apresenta imagens recorrentes à direita e isso é incomum devido à anatomia da via aérea esquerda predispor mais às aspirações.",
+   "C": "Diante da história clínica é importante avaliar a possibilidade de aspiração de corpo estranho no início do quadro, uma vez que as imagens são persistentes à direita e as aspirações são muito comuns em menores de 5 anos de idade.",
+   "D": "É fundamental a realização de uma cintilografia pulmonar para avaliação da ventilação perfusão devido às pneumonias de repetição, afinal, as lesões recorrentes do parênquima podem ter alterado a funcionalidade pulmonar local."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 55,
+  "enunciado": "O pé torto congênito é uma malformação congênita que requer atenção do pediatra. Com prevalência estimada em 1 -3 para cada 1.000 nascidos vivos, é esperada a presença dessa condição nos serviços de pediatria de forma geral. Sobre o pé torto congênito, assinale a alternativa CORRETA.",
+  "alternativas": {
+   "A": "A história familiar de pé torto congênito é um dos principais fatores de risco para a presença da malformação em crianças.",
+   "B": "É muito comum a associação entre pé torto congênito com outras condições clínicas, sendo a mais comum a trissomia do 21.",
+   "C": "A ultrassonografia gestacional é incapaz de detectar a condição em 50% das vezes, o que torna o diagnóstico difícil antes do nascimento.",
+   "D": "O pé torto congênito pode se manifestar de forma unilateral ou bilateral, sendo que a forma bilateral é um fator de risco para outras malformações."
+  },
+  "gabarito": null,
+  "anulada": true
+ },
+ {
+  "n": 56,
+  "enunciado": "Recém-nascido a termo, 38 semanas e 5 dias de idade gestacional, nasceu de parto vaginal com Apgar 9/9. Mãe HIV positivo, fez pré-natal adequado, com terapia antirretroviral adequada e carga viral indetectável com 28 semanas de gestação. Com relação ao qua dro clínico descrito acima, assinale a alternativa CORRETA.",
+  "alternativas": {
+   "A": "O parto cesáreo estava indicado como fator de redução da infecção do concepto por transmissão vertical.",
+   "B": "A persistência de anticorpos lgG anti -HIV nessa criança após 6 meses de vida é indício de infecção vertical.",
+   "C": "A primeira coleta de carga viral para HIV do recém -nascido deve ser realizada logo após o nascimento.",
+   "D": "O uso de carbegolina para inibir a lactação não está indicado em situações como essa, de baixa carga viral."
+  },
+  "gabarito": null,
+  "anulada": true
+ },
+ {
+  "n": 57,
+  "enunciado": "A Síndrome Inflamatória Multissistêmica Pediátrica (SIM-P) temporalmente associada à covid- 19 ocorre, em geral, 2 a 4 semanas após a infecção aguda por SARS-CoV-2, com incidência de 3 a 5 casos a cada 10.000 indivíduos menores de 21 anos. O quadro é potenc ialmente grave, requer hospitalização e pode ter desfecho fatal. Em relação às manifestações clínicas da SIM -P, assinale a alternativa CORRETA.",
+  "alternativas": {
+   "A": "Aneurisma coronariano é a alteração cardiovascular mais comumente observada.",
+   "B": "Sintomas dermatológicos ou mucocutâneos (oral, mãos e pés) não são associados à SIM-P.",
+   "C": "Manifestações gastrointestinais agudas, como dor abdominal, diarreia e vômitos, são raras.",
+   "D": "Mais de 50% pacientes desenvolvem alterações cardíacas com repercussão hemodinâmica."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 58,
+  "enunciado": "As cardiopatias congênitas são defeitos estruturais do coração que estão presentes na vida fetal e no nascimento. Representam cerca de 30% de todas as malformações congênitas e tem incidência em torno de 9,4 casos para cada 1000 nascidos vivos. Diante desse cenário, é de extrema importância que o neonatologista e o pediatra estejam atentos a essas malformações. Sobre as cardiopatias congênitas, assinale a alternativa CORRETA.",
+  "alternativas": {
+   "A": "A tetralogia de Fallot é uma cardiopatia congênita comum. Nessa condição, a estenose mitral acaba levando à diminuição do fluxo sistêmico, o que leva comumente à cianose e à necessidade de intervenção cirúrgica precoce.",
+   "B": "A minoria das cardiopatias congênitas pode ser diagnosticada por ultrassonografia gestacional no período fetal, por isso, a presença de cianose e esforço respiratório ao nascimento devem ser atentamente avaliados pelo neonatologista.",
+   "C": "No grupo das cardiopatias congênitas críticas, estão presentes as cardiopatias com fluxo sistêmico dependente do canal arterial, em que há obstrução anatômica ao fluxo sistêmico. A coarctação de aorta crítica é um exemplo de doença desse grupo.",
+   "D": "No grupo das cardiopatias congênitas críticas, estão presentes as cardiopatias com fluxo pulmonar dependente do canal arterial, em que a cianose se manifesta de forma predominante. A doença mais prevalente desse grupo é a estenose aórtica crítica."
+  },
+  "gabarito": null,
+  "anulada": true
+ },
+ {
+  "n": 59,
+  "enunciado": "O lúpus eritematoso sistêmico é uma condição autoimune que pode acometer crianças e adolescentes, inclusive durante o período neonatal. Sobre o lúpus eritematoso sistêmico pediátrico, assinale a alternativa CORRETA.",
+  "alternativas": {
+   "A": "As manifestações cutâneas do lúpus eritematoso pediátrico são incomuns, sendo raras as manifestações de rash malar, alopécia e fotossensibilidade.",
+   "B": "O diagnóstico de lúpus eritematoso pediátrico demanda a presença obrigatória do fator antinuclear (FAN) elevado em pelo menos 1:320 vezes o valor de referência para a faixa etária.",
+   "C": "De forma distinta ao que ocorre em adultos, o lúpus pediátrico acomete de forma mais comum pacientes do sexo masculino, numa proporção que chega a 7:1 em relação aos do sexo feminino.",
+   "D": "A manifestação de derrame pleural e pericárdico em crianças com lúpus eritematoso acomete cerca de 30% dos pacientes, sendo que raramente causa insuficiência respiratória aguda e tamponamento cardíaco."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 60,
+  "enunciado": "Paciente do sexo masculino, 12 anos de idade, previamente hígido, é atendido no pronto - socorro devido a quadro de febre há 4 dias, associada a dor retro-orbitária, mialgia e dor abdominal intermitente. Ao exame físico, médico notou criança em regular estado geral, corado, hidratado no limiar, anictérico, afebril, sem edemas e sem sinais meníngeos. Apresentava ainda prova do laço positiva. Restante do exame físico dentro da normalidade. Solicitado hemograma e encaminhado à sala de espera para hidratação oral até resultado, liberado após 1 hora de espera, com os seguintes resultados: Hemograma: Hm: 4 milhões; Hb: 12,5g%; HT: 50%; VCMfl: 90; HCMpg: 80; CHCM: 35%; GL: 2500/mm3 (30%neu/ 50%linf/ 3%eos/ 7%bas/ 10%mon); plaq: 90.000 mm3. Com relação ao quadro clínico descrito acima e ao resultado do exame, assinale a alternativa CORRETA.",
+  "alternativas": {
+   "A": "Diante da plaquetopenia apresentada é necessário a internação do paciente com prescrição de transfusão de plaquetas pelo risco elevado de sangramento.",
+   "B": "Diante da suspeição clínica e da elevação do hematócrito é necessário tratar o paciente com hidratação endovenosa conforme protocolo do grupo C de dengue.",
+   "C": "O paciente tem diagnóstico clínico e laboratorial sugestivo de dengue, sem sinais de alarme e com hemograma tranquilizador, sendo possível a alta com hidratação oral.",
+   "D": "Diante da plaquetopenia e da leucopenia em paciente febril com quadro de mialgia é necessária a internação do paciente para investigação de doença hematológica."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 61,
+  "enunciado": "O uso do tabaco causa mais de 160 mil mortes por ano. Entre as alternativas abaixo, assinale a que já demonstrou evidências para a redução do consumo de tabaco.",
+  "alternativas": {
+   "A": "Proibir a venda do cigarro.",
+   "B": "Reduzir preços dos produtos do tabaco.",
+   "C": "Parcerias com a indústria para o consumo responsável.",
+   "D": "Proibir o marketing dos produtos derivados do tabaco."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 62,
+  "enunciado": "A reforma sanitária brasileira foi uma ruptura com todos os princípios que ordenavam a política de saúde até então. Nesse sentido, podemos falar de fato em reordenamento ideológico e institucional ideológico devido aos princípios fundantes da política de s aúde, que são completamente alterados, e institucional em função da criação do sistema único. Entre as alternativas abaixo, assinale a que expressa CORRETAMENTE um resultado da reforma sanitária brasileira:",
+  "alternativas": {
+   "A": "A proibição da participação do setor privado na saúde.",
+   "B": "A definição do modelo de financiamento do setor saúde.",
+   "C": "A elaboração do capítulo da saúde na Constituição Federal.",
+   "D": "A permissão da participação do capital internacional na saúde."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 63,
+  "enunciado": "A Lei n. 8.080/90, Lei Orgânica do Sistema Único de Saúde (SUS), define os princípios e diretrizes do SUS, no seu capítulo II. Entre as alternativas abaixo, assinale a que contempla CORRETAMENTE os princípios do SUS.",
+  "alternativas": {
+   "A": "Universalidade, integralidade e descentralização.",
+   "B": "Universalidade, integralidade e estadualização dos serviços.",
+   "C": "Descentralização, privatização e participação da comunidade.",
+   "D": "Participação da comunidade, regionalização e federalização dos serviços."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 64,
+  "enunciado": "Um agente comunitário de saúde (ACS) foi designado para uma nova área de atuação em uma comunidade rural. O gerente da atual Unidade Básica de Saúde pede para que o ACS faça a territorialização da microárea em que vai atuar. Então, ele começa a mapear o território e observa que muitos residentes enfrentam dificuldades no acesso aos serviços básicos de saúde devi do à distância, morros íngremes e à falta de transporte. Com relação ao quadro apresentado acima, assinale a alternativa CORRETA para que o ACS cumpra a demanda estipulada pelo gerente.",
+  "alternativas": {
+   "A": "Focar na identificação do espaço geográfico delimitado por divisões administrativas e sistematizar o trabalho na Atenção Primária à Saúde.",
+   "B": "Trabalhar na educação em saúde e em campanhas de prevenção, deixando para os gestores de saúde a resolução dos problemas de acesso e transporte.",
+   "C": "Analisar o último relatório epidemiológico das doenças mais comuns na área produzido pelo ACS anterior, há dois anos, para gerar relatórios para os gestores de saúde.",
+   "D": "Realizar um levantamento das condições de vida dos residentes, incluindo transporte e infraestrutura, para desenvolver estratégias que melhorem o acesso aos serviços de saúde e envolvam a comunidade na busca por soluções."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 65,
+  "enunciado": "Paciente do sexo feminino, 37 anos de idade, soropositiva para HIV desde os 16 anos de idade, procurou a sua Unidade Básica de Saúde (UBS) para solicitar consulta com a médica que a acompanha desde que se mudou para o território, há 8 anos. Relatou que no último final de semana procurou uma Unidade de Pronto Atendimento (UPA), devido a cólicas renais. O médico que fez o seu atendimento na UPA prescreveu uso de medicamentos. A paciente, que tem excelente vínculo com a sua Equipe de Saúde da Família, queria a opinião da sua médica sobre o uso das medicações, já que juntas responsabilizaram -se por um plano contínuo e consistente de cuidados com sua saúde. Com relação ao quadro clínico descrito acima, assinale a alternativa CORRETA que corresponde ao princípio ou atributo da Atenção Primária à Saúde retratado.",
+  "alternativas": {
+   "A": "Territorialização.",
+   "B": "Longitudinalidade.",
+   "C": "População adscrita.",
+   "D": "Competência cultural."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 66,
+  "enunciado": "A Atenção Primária à Saúde é o primeiro nível de atenção em saúde e se caracteriza por um conjunto de ações de saúde, no âmbito individual e coletivo, que abrange a promoção e a proteção da saúde, a prevenção de agravos, o diagnóstico, o tratamento, a reabilitação a redução de danos e a manutenção da saúde com o objetivo de desenvolver uma atenção integral que impacte positivamente na situação de saúde das coletividades. Assinale a alternativa CORRETA em que há um dos atributos referentes à atenção primária.",
+  "alternativas": {
+   "A": "Economicidade do atendimento.",
+   "B": "Foco na queixa e pronta resposta.",
+   "C": "Atenção individualizada e especializada.",
+   "D": "Longitudinalidade do acompanhamento."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 67,
+  "enunciado": "Redes de Atenção à Saúde, pela Portaria 4.279 do Ministério da Saúde de 2010, são arranjos organizativos de ações e serviços de saúde de diferentes densidades tecnológicas, que integradas por meio de sistemas de apoio técnico, logístico e de gestão, buscam garantir a integralidade do cuidado. Assinale a alternativa em que os fundamentos das redes de atenção estão CORRETOS.",
+  "alternativas": {
+   "A": "Região de saúde, níveis de atenção e economia de escala.",
+   "B": "Região de saúde, contenção de custos e níveis de atenção.",
+   "C": "Economia de escala, falta de recursos humanos e contenção de custos.",
+   "D": "Falta de recursos humanos, estadualização dos serviços e especialização do atendimento."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 68,
+  "enunciado": "Avaliar o paciente em uma consulta é procedimento importante já que permite exercitar a escuta criteriosa para um correto diagnóstico. O Método Clínico Centrado na Pessoa (MCCP) é um recurso auxiliar fundamental para a compreensão dos motivos que levam uma pessoa a se consultar. Para Freeman (2018): \"O MCCP é a tentativa do médico de realizar uma tarefa dupla: entender a pessoa e entender a doença da pessoa. É desse entendimento que se deriva o processo de tratamento tanto para a pessoa quanto para a doença.\" Ao abordarem este método, Stewart et al. (2017) utilizam quatro componentes que interagem entre si. Assinale a alternativa que apresenta um dos componentes do método clínico centrado na pessoa.",
+  "alternativas": {
+   "A": "Distanciar o médico do indivíduo doente, para permitir um melhor diagnóstico e tratamento.",
+   "B": "Isolar o indivíduo doente da família e do contexto, para facilitar a abordagem e o manejo do paciente.",
+   "C": "Elaborar um plano conjunto de manejo dos problemas, para encontrar um terreno comum, estabelecendo compromissos.",
+   "D": "Tratar a doença e o adoecimento como um só fenômeno, para que questões externas à doença não interfiram na conduta."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 69,
+  "enunciado": "No Sistema Único de Saúde (SUS), a Lei nº 8.142, de 28 de dezembro de 1990 dispõe sobre a participação da comunidade na gestão do Sistema Único de Saúde (SUS) e sobre as transferências intergovernamentais de recursos financeiros na área da saúde e dá outra s providências. Considerando esse princípio, assinale a alternativa que representa formas efetivas de participação social no SUS.",
+  "alternativas": {
+   "A": "Por meio de consultas individuais com os gestores do SUS para apresentação de sugestões e críticas das ações de saúde no território.",
+   "B": "Por meio de consultas formais com a comunidade anualmente, onde são apresentados relatórios e planos sem espaço para discussão ou feedback.",
+   "C": "Por meio de reclamações enviadas aos órgãos de controle do SUS, onde os cidadãos podem expressar suas opiniões sobre as competências exigidas.",
+   "D": "Por meio de conferências e conselhos de saúde com a participação de prestadores, gestores, trabalhadores e usuários, para avaliar e propor diretrizes para a formulação da política de saúde."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 70,
+  "enunciado": "Paciente do sexo feminino, 21 anos de idade, procura a Unidade Básica de Saúde (UBS) com sintomas como palpitações cardíacas, sudorese excessiva, falta de ar, insônia e dores de cabeça recorrentes. Durante a consulta, a paciente relata estar em um relacion amento abusivo com seu ex-companheiro, do qual se separou há três meses. Durante o relacionamento, ela vivenciou diferentes formas de violência moral e psicológica, até que, há 2 dias, por estar em um bar com amigos, ele a agrediu fisicamente. A paciente e stá hesitante em denunciar e não quer deixar nenhum registro do abuso devido às ameaças que tem recebido. Afirma que esta foi a primeira e última vez que a agressão evoluiu para força física e que sabe como conduzir a situação sozinha. O exame físico não m ostrou alterações físicas relevantes, mas a paciente apresenta -se agitada, com sudorese excessiva e taquicardia. Sua pressão arterial está ligeiramente elevada e ela relata desconforto abdominal difuso. Com relação ao quadro clínico descrito acima, assinale a alternativa CORRETA.",
+  "alternativas": {
+   "A": "O médico deverá respeitar a decisão da paciente e não encaminhar ou notificar a violência, agendando um retorno breve para acompanhar o caso e prestar suporte necessário.",
+   "B": "O médico deverá notificar o caso de violência no Sistema de Informação de Agravos de Notificação (Sinan), mesmo sem o consentimento da paciente e assegurar que ela receba o suporte necessário.",
+   "C": "O médico deverá encaminhar a paciente para uma avaliação especializada em violência doméstica e solicitar que essa equipe faça a notificação às autoridades e registro no Sistema de Informação de Agravos de Notificação (Sinan).",
+   "D": "O médico deve orientar a paciente sobre as opções legais e recursos disponíveis, permitindo que ela assuma a responsabilidade pela notificação e pelo registro no Sistema de Informação de Agravos de Notificação (Sinan), garantindo que ela tenha o suporte necessário."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 71,
+  "enunciado": "Nas consultas com as pessoas é importante conhecer o nível de intervenção familiar que é da competência do profissional de APS (Atenção Primária à Saúde) e reconhecer as situações que deverão ser referenciadas e conhecer e compreender as diversas estratégi as de abordagem familiar. Entre as alternativas abaixo, na perspectiva da abordagem familiar, assinale a que correlaciona CORRETAMENTE a situação de saúde com a intervenção necessária.",
+  "alternativas": {
+   "A": "Situação de saúde - tabagismo, sobrepeso, cuidados de saúde. Intervenção - terapia familiar.",
+   "B": "Situação de saúde - problemas relacionais. Intervenção - contato familiar, se necessário, por questões médico-legais.",
+   "C": "Situação de saúde - patologias individuais. Intervenção - terapia de apoio, entrevista motivacional, grupos de prevenção e promoção à saúde.",
+   "D": "Situação de saúde - famílias com vários problemas, doença terminal, álcool e drogas. Intervenção - terapia familiar, intervenção psicossocial, grupal ou familiar."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 72,
+  "enunciado": "Considere o gestor de saúde de um município que participa do programa Previne Brasil. O programa utiliza um sistema de pagamento por desempenho (NOTA TÉCNICA N° 12/2022 - SAPS/MS), para incentivar as equipes de saúde a alcançarem metas específicas de saúde preventiva e promoção da saúde e reconhecer os resultados alcançados. Periodicamente, o gestor precisa avaliar a eficácia dos resultados das ações de saúde realizadas em seu município. Considerando os indicadores do Previne Brasil, assinale a alternativa CORRETA para avaliar o desempenho do município desse gestor.",
+  "alternativas": {
+   "A": "Avaliar a relação entre os pagamentos recebidos e a construção de novas unidades de saúde no município.",
+   "B": "Analisar o impacto do aumento da cobertura de exames preventivos citopatológicos na Atenção Primária à Saúde.",
+   "C": "Verificar a variação nos índices de mortalidade infantil em relação ao número de consultas realizadas pelas equipes de saúde.",
+   "D": "Comparar o número de visitas domiciliares com a quantidade de novos equipamentos adquiridos para as unidades de saúde."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 73,
+  "enunciado": "Um médico de família atende um paciente do sexo masculino, 5 anos de idade, que apresentou sete episódios de resfriado no último ano. Sua mãe está preocupada de que tenha algo muito errado, pois observa que essa frequência não era comum antes. Durante a consulta, ela relata que a criança está com o cartão de vacinas em dia, tem boa alimentação e frequenta a creche do bairro desde os 4 anos de idade e, por isso, não entende o motivo dos adoecimentos, principalmente dos episódios de inflamação na garganta. Ela questiona quais exames ou tratamentos são necessários para investigar a causa desses resfriados frequentes. Com relação ao quadro clínico descrito acima, assinale a alternativa CORRETA para conduzir o caso do paciente:",
+  "alternativas": {
+   "A": "Focar na gestão dos sintomas e reforçar orientações sobre cuidados gerais com a saúde, como higiene adequada.",
+   "B": "Iniciar um tratamento com antibióticos de largo espectro para tratar a infecção atual e prevenir infecções futuras.",
+   "C": "Encaminhar para avaliação de intervenção cirúrgica para remoção das amígdalas e adenoides, na tentativa de reduzir a frequência dos resfriados.",
+   "D": "Realizar exames laboratoriais de rotina, incluindo uma tomografia computadorizada e testes imunológicos, para investigar possíveis causas subjacentes dos resfriados recorrentes."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 74,
+  "enunciado": "De acordo com definição da Organização Mundial de Saúde (OMS), os Determinantes Sociais da Saúde (DSS) estão relacionados às condições em que uma pessoa vive e trabalha. Também podem ser considerados os fatores sociais, econômicos, culturais, étnicos/raciais, psicológicos e comportamentais que influenciam a oco rrência de problemas de saúde e fatores de risco à população, tais como moradia, alimentação, escolaridade, renda e emprego. Diversos modelos procuram esquematizar a trama de relações entre os diversos fatores estudados através desses diversos enfoques. Os modelos permitem identificar pontos para intervenções de políticas, no sentido de minimizar os diferenciais de DSS originados pela posição social dos indivíduos e grupos. Assinale a alternativa que expressa políticas que poderão ter impacto sobre os DSS.",
+  "alternativas": {
+   "A": "Política externa.",
+   "B": "Política de defesa.",
+   "C": "Política de emprego e renda.",
+   "D": "Política de proteção de dados."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 75,
+  "enunciado": "O financiamento da saúde é definido pela Constituição Federal como tripartite, ou seja, o setor saúde será financiado pela União, Estados e Municípios. Nesse momento está em vigor a Emenda Constitucional n° 86 de 2015 que define a participação de cada um dos entes federados nesse financiamento. Assinale a alternativa que, pela legislação em vigor, estabelece CORRETAMENTE a participação do respectivo ente federado.",
+  "alternativas": {
+   "A": "Os Estados participarão com, no mínimo, 15% da sua arrecadação própria.",
+   "B": "Os Municípios participarão com, no mínimo, 12% da sua arrecadação própria.",
+   "C": "A União participará com, no mínimo, o valor aplicado no ano anterior, corrigido pela inflação.",
+   "D": "O Distrito Federal participará com 12% da sua arrecadação estadual e 15% da sua arrecadação municipal."
+  },
+  "gabarito": "D",
+  "anulada": false
+ }
+]
