@@ -71,7 +71,7 @@ Views.erros = {
           </div>
           ${e.tipo === "FC" && e.assunto ? `<div style="margin-top:6px;font-size:13px"><span class="muted">Assunto que faltou:</span> <b>${UI.esc(e.assunto)}</b></div>` : ""}
           ${e.obs ? `<div class="obs">${UI.esc(e.obs)}</div>` : ""}
-        </div>`).join("") : `<div class="empty">${tot ? "Nenhum erro com esses filtros." : "Nenhum erro registrado ainda. Cada erro anotado é um ponto a menos na prova 🧡"}</div>`}
+        </div>`).join("") : `<div class="empty">${tot ? "Nenhum erro com esses filtros." : "Nenhum erro registrado ainda. Cada erro anotado é um ponto a mais na prova 🧡"}</div>`}
       </div>
     </div>`;
   },
