@@ -63,7 +63,7 @@ js/plan.js           ← motor: semanas, distribuição diária, revisões, simu
 js/ui.js             ← componentes compartilhados (modal da aula, chips, listas)
 js/views/*.js        ← uma tela por arquivo
 js/app.js            ← roteador e menu
-cronogramas-medcof/  ← PDFs originais
+cronogramas-medcof/  ← PDFs originais da MedCof (fora do Git)
 analise/
   edicoes.json         ← edições de cada prova que entram na análise
   classificacao/*.json ← cada questão → aula do cronograma (+ anuladas). Sem texto das provas
