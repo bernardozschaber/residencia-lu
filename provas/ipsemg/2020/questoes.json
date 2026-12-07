@@ -1,0 +1,1202 @@
+[
+ {
+  "n": 1,
+  "enunciado": "Sobre a sepse urinária por Pielonefrite é INCORRETO afirmar:",
+  "alternativas": {
+   "A": "A antibioticoterapia inicial deve ser de amplo espectro.",
+   "B": "Enterobacteriaceae, Acinetobacter spp e Pseudomonas aeruginosa são germes resistentes mais comuns e E.coli a mais frequente.",
+   "C": "A persistência dos sintomas infecciosos, com presença de abscesso perinefrético não requer drenagem cirúrgica.",
+   "D": "Pielonefrite enfisematosa é vista quase exclusivamente no paciente diabético."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 2,
+  "enunciado": "Paciente masculino, 31 anos, procura pronto socorro com edema de boca e lábios e dificuldade respiratória após ingerir camarão 15 minutos antes. É correto afirmar sobre o quadro, exceto:",
+  "alternativas": {
+   "A": "Trata-se de reação anafilática grave e ameaçadora a vida e pode comprometer simultaneamente um ou mais órgãos.",
+   "B": "80 a 90% das anafilaxias são monofásicas, mas casos bifásicos podem ocorrer com recorrência, algumas horas após a resolução inicial dos sintomas.",
+   "C": "A liberação de Histamina pode levar a hipotensão e taquicardia.",
+   "D": "Em casos graves o primeiro medicamento a ser usado no tratamento é o corticoide."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 3,
+  "enunciado": "Uma mulher de 50 anos de idade apresenta -se para acompanhamento no ambulatório de clínica médica. Queixa-se de dor em quadrante superior direito do abdome de início há alguns meses. Iniciou investigação ambulatorial por medo de hepatopatia, visto que o pai morreu de cirrose (não sabe a causa) e ela não queria deixar de beber. Refere consumo de 2 latas de cerveja (350 ml), apenas aos sábados. A avaliação inicial mostra uma paciente de 1,50 m de altura e 88 kg. Ela traz exames laboratoriais do último mês: RNI 1; glicemia de jejum de 180 mg/dl; bilirrubinas totais de 1 mg/dl (VR até 1.2); fosfatase alcalina de 178 (VR até 110); Aspartato Aminotransferase (AST) 130 (VR até 42) e Alanina Aminotransferase (ALT) de 150 (VR até 44). Ultrassonografia, realizada há 1 ano, demonstra aumento de ecogenicidade do fígado, com trato biliar normal. A paciente traz biópsia hepática, realizada no contexto de acompanhamento com médico especialista: esteatose macro e microvesicular, fibrose portal e lobular, leucócitos polimorfonucleares difusos, hialina de Mallory. Colorações para ferro são negativas. Em relação ao caso hipotético acima, qual o diagnóstico MAIS PROVÁVEL:",
+  "alternativas": {
+   "A": "Doença hepática alcoólica.",
+   "B": "Hepatite C.",
+   "C": "Esteato-hepatite não alcoólica (NASH).",
+   "D": "Hepatite autoimune."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 4,
+  "enunciado": "Um homem de 32 anos é atendido em um pronto -atendimento de uma cidade litorânea, enquanto passava férias na companhia de alguns amigos, em período de carnaval. A queixa principal é de que estava ficando amarelo e na anamnese surgiram dados de sintomas prodrômicos tais como náuseas, inapatetência, mal -estar inespecífico de início há 1 semana. Não estava confuso nem apresentava outras alterações do exame neurológico. Nega episódios prévios semelhantes. No exame físico inicial: paciente ictérico, sem estigmas de insuficiência hepática, sem ascite. O fígado estava doloroso e palpável a 4 cm do rebordo costal direito. Exames laboratoriais iniciais demonstraram: Bilirrubinas totais de 6.8 mg/dL (VR até 1.2) com bilirrubina direta de 6; gama -GT 30 (VR até 60); Fosfatase alcalina de 192 (VR até 110); aspartato aminotrasferase (AST) 140 (VR até 42) e alanina aminotransferase (ALT) de 160 (VR até 44). Albumina 4.3 (VR > 3.5), RNI de 1. Sorologias realizadas: HbsAg reagente – Anti-HBC IgM reagente – anti-HbsAg não reagente – Anti-HbeAg não reagente - Anti-HAV IgG reagente – Anti-HCV não reagente – Anti-HIV 1 e 2 não reagente. Nesse caso, qual a conduta inicial mais adequada?",
+  "alternativas": {
+   "A": "Imunoglobulina hiperimune.",
+   "B": "Seguimento clínico.",
+   "C": "Tratamento antiviral de início imediato.",
+   "D": "Biopsia hepática."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 5,
+  "enunciado": "Com relação a asma brônquica, assinale a alternativa CORRETA:",
+  "alternativas": {
+   "A": "Entre os corticoides inalatórios a beclometasona é mais potente que a fluticasona.",
+   "B": "Ao exame físico a fase expiratória está reduzida.",
+   "C": "A prevalência desta doença vem diminuindo nos países industrializados.",
+   "D": "A presença de eosinófilos no escarro fala a favor do diagnostico."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 6,
+  "enunciado": "Em relação ao SARAMPO, é INCORRETO afirmar:",
+  "alternativas": {
+   "A": "Sobre o período de transmissibilidade: Inicia -se 6 dias antes do exantema e dura até 4 dias após seu aparecimento. O período de maior transmissibilidade ocorre 2 dias antes e 2 dias após o início do exantema.",
+   "B": "Febre por mais de 3 dias, após o aparecimento do exantema, é um sinal de alerta e pode indicar o aparecimento de complicações, como infecções respiratórias, otites, doenças diarreicas e neurológicas. Na ocorrência dessas complicações, a hospitalização pode ser necessária, sendo que o grupo de crianças desnutridas e imunocomprometidos merece maior atenção.",
+   "C": "As complicações raras, porém, graves do sarampo, envolvem o sistema nervoso central (SNC). A encefalomielite pós -sarampo complica cerca de 1 em 1.000 casos, acometendo principalmente crianças de mais idade e adultos. O achado de desmielinização periventricular, a indução de resposta imune à proteína básica mielina e a ausência do vírus do sarampo no cérebro sugerem que a encefalomielite pós- sarampo constitui um distúrbio autoimune desencadeado pela infecção pelo vírus do sarampo.",
+   "D": "O exantema do sarampo começa na forma de máculas eritematosas atrás das orelhas e no pescoço e na linha de implantação dos cabelos. Posteriormente, progride até atingir a face, o tronco e os braços. O exantema característico do sarampo é uma consequência da resposta imune humoral, razão pela qual tem evolução habitual em indivíduos com comprometimento da imunidade celular (por exemplo, pacientes com síndrome da imunodeficiência adquirida)."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 7,
+  "enunciado": "Sobre o Diabetes Mellitus, assinale a alternativa INCORRETA:",
+  "alternativas": {
+   "A": "Insulina regular aplicada sob a via subcutânea tem início de ação em aproximadamente 05 minutos e pico de ação em 01 hora.",
+   "B": "O efeito colateral mais frequente da metformina é a intolerância gastroinstestinal.",
+   "C": "Presença de condições como anemia hemolítica, pode afetar a interpretação dos níveis de hemoglobina glicosilada.",
+   "D": "Síndrome de Cushing é associada à hiperglicemia."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 8,
+  "enunciado": "Paciente, sexo feminino, 40 anos, apresenta nódulo de tireoide. Não tem exames prévios. Assinale a alternativa INCORRETA:",
+  "alternativas": {
+   "A": "Se o quadro é acompanhado de tireotoxicose, suspeitar de adenoma tóxico (nódulo hiperfuncionante) e solicitar cintilografia.",
+   "B": "É necessário perguntar sobre histórico pessoal de irradiação cervical terapêutica e histórico familiar de neoplasia medular de tireoide.",
+   "C": "Achado ultrassonográfico de bordas irregulares e microcalcificações aumenta chance de malignidade.",
+   "D": "Incidência de doenças da tireoide é maior em mulheres, paciente já deveria ter realizado ultrassonografia de rotina, independentemente de queixas ou alterações ao exame físico."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 9,
+  "enunciado": "Qual situação apresenta desdobramento amplo da segunda bulha?",
+  "alternativas": {
+   "A": "Bloqueio de ramo esquerdo.",
+   "B": "Bloqueio divisional antero-superior.",
+   "C": "Bloqueio de ramo direito.",
+   "D": "Bloqueio divisional póstero-inferior."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 10,
+  "enunciado": "Paciente de 62 anos, sexo masculino, admitido na enfermaria para investigação diagnóstica. Relata perda de peso involuntária de cerca de 18 kg nos últimos 5 meses, sensação de saciedade precoce, hiporexia, fadiga, astenia e febre. Ao exame abdominal percebe-se esplenomegalia (baço Boyd III). Exames laboratoriais: Hb: 10,5 g/dl (VR: 11.3 a 16.3); VCM: 80 fl (VR: 77 a 92); HCM: 28 pg (VR: 27 a 32); CHCM: 32 g/dl; RDW: 22; Global de leucócitos: 590.000/mm3 (VR: 1800 a 7500); Segmentados: 34%; Bastonetes: 24%; Metamielócitos: 13%; Mielócitos: 9%; Promielócitos: 5%; Blastos: 3%; Eosinófilos: 4% Basófilos: 5% Linfócitos: 2% Monócitos: 1%; Plaquetas: 400.000/ml (VR: 130.000 a 370.000/ml). Diante do caso acima, assinale o diagnóstico mais provável:",
+  "alternativas": {
+   "A": "Leucemia mielóide crônica.",
+   "B": "Trombocitemia essencial.",
+   "C": "Abscesso esplênico.",
+   "D": "Leucemia linfocítica crônica."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 11,
+  "enunciado": "Paciente de 40 anos, sexo feminino, comparece ao pronto atendimento queixando- se de fraqueza nas pernas. Relata que ontem, ao subir escadas, notou que seu pé direito estava “caído”. Mais tarde percebeu que o pé esquerdo também estava fraco. Hoje, pela manhã, não conseguiu se levantar, pois não conseguia fletir o quadril. Nega febre, dor ou trauma recente. Relata que apresentou quadro de diarreia há 2 semanas. Exame de sensibilidade de membros inferiores sem alterações. Exame de força motora e reflexos osteotendíneos descrito abaixo: força motora de membros inferiores pela escala MRC (MID/MIE); flexão do quadril 1/1; extensão do joelho 0/0; flexão e extensão plantar 0/0; reflexos osteotendíneos de membros inferiores (MID/MIE): patelar ausente/ausente; aquileu ausente/ausente; reflexo cutâneo - plantar: ausente/ausente. Diante do quadro clínico exposto acima, assinale o diagnóstico mais provável:",
+  "alternativas": {
+   "A": "Paralisia espástica tropical.",
+   "B": "Miastenia gravis.",
+   "C": "Esclerose múltipla.",
+   "D": "Síndrome de Guillain-Barré."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 12,
+  "enunciado": "Paciente de 80 anos, sexo masculino, comparece a unidade básica de saúde com queixa de lombalgia, que piora ao movimento, iniciada há cerca de 2 meses. Informa diagnóstico recente de anemia. Não está em uso de medicações. Trouxe resultado de exames solicitados há uma semana: Hemoglobina = 10,2 g/dL (VR: 11.3 a 16.3); VCM = 85 FL (VR: 77 a 92); HCM = 30 pg (VR: 27 a 32); Global de leucócitos = 6200/ml (VR = 4.000 a 10.000/ml); Neutrófilos = 50% (VR: 45 a 75%); Linfócitos = 35 % (VR = 22 a 40%); Monócitos = 9% (VR: 3 a 10%); Eosinófilos = 5% (VR: 1 a 5%); Basófilos = 1% (VR: 0 a 2%); Plaquetas: 150.000/ml (VR: 130.000 a 370.000/ml); Reticulócitos = 0,4% (VR: 0,5 a 2,17%); Ferro sérico = 80 mcg/dl (VR: 60 a 160); Ferritina = 150 (VR: 13 a 200 ng/ml); Capacidade total de ligação do ferro (TIBIC) = 300 mcg/dl (VR: 240 a 410); Creatinina = 2,6 mg/dL ( VR: 0,6-1,2 mg/dL) e uréia = 50 mg/dL (VR: 16- 40 mg/dL). Albumina 3,6 g/dL (VR: 3,5 -4,7 g/dL); Cálcio total = 13,2 (VR: 8,5 -10,2 mg/dL). Assinale a alternativa que contém o diagnóstico mais provável:",
+  "alternativas": {
+   "A": "Hiperparatireoidismo primário.",
+   "B": "Mieloma múltiplo.",
+   "C": "Artrite reumatoide.",
+   "D": "Osteoartrose."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 13,
+  "enunciado": "Sobre a pneumonia bacteriana adquirida na comunidade, assinale a alternativa INCORRETA:",
+  "alternativas": {
+   "A": "Pacientes idosos podem apresentar sintomatologia menos florida, e confusão mental ser o único sinal aparente.",
+   "B": "Presença de confusão mental, piora da função renal e hipotensão, idade superior a 65 anos sugerem necessidade de internação.",
+   "C": "Infecção viral antecedente é fator protetor, diminui a probalidade.",
+   "D": "Streptococus pneumoniae está entre os agentes etiológicos mais frequentes."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 14,
+  "enunciado": "A.F.L.K, 63 anos, masculino, sem comorbidades prévias, iniciou com dor intensa em joelho direito, associado a eritema e importante edema. Admitido ao pronto atendimento febril (38,5ºC), PA 110x60, FC 112, ritmo cardíaco regular em 2 tempos e sem sopros, sem outras alterações ao exame físico. O diagnóstico mais importante a ser avaliado por suas implicações prognósticas e a propedêutica mais indicada são?",
+  "alternativas": {
+   "A": "Gota e dosagem de uricemia.",
+   "B": "Doença do depósito de pirofosfato de cálcio e radiografia de joelho direito.",
+   "C": "Artrite Reativa e Reação de cadeia de polimerase para clamídia.",
+   "D": "Artrite séptica e artrocentese com análise do líquido sinovial e culturas."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 15,
+  "enunciado": "Sobre as glomerulopatias, assinale a alternativa INCORRETA:",
+  "alternativas": {
+   "A": "Embora a proteinúria seja característica das doenças do espectro nefrótico, pode também estar presente nas doenças do espectro nefrítico, geralmente, entre 0,3 e 3 g/24h.",
+   "B": "Dentre as glomerulopatias que cursam classicamente com consumo de complemento, destacam-se: glomerulonefrite pós -estreptocócica, nefrite lúpica e glomerulonefrite membranoproliferativa primária.",
+   "C": "Tanto doenças glomerulares do espectro nefrótico, quanto do aspecto nefrítico, podem cursar com glomerulopatia crônica e evoluir para doença renal crônica estágio 5 com necessidade de terapia renal substitutiva.",
+   "D": "A nefropatia pelo IgA (doença de Berger) é a causa mais comum de hematúria glomerular, e seu curso é quase que invariavelmente benigno, sem comprometimento da função renal, proteinúria ou hipertensão. Mesmo nos raros casos em que há comprometimento da função renal, é excelente a resposta à terapia imunossupressora."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 16,
+  "enunciado": "Com relação ao derrame pleural, assinale a alternativa CORRETA:",
+  "alternativas": {
+   "A": "Derrame pleural da insuficiência cardíaca envolve preferencialmente o hemitórax esquerdo.",
+   "B": "Derrame pleural causado por neoplasia são geralmente exsudatos.",
+   "C": "Derrame parapneumonico de pneumonia bacteriana é pouco comum.",
+   "D": "O relacionado à tuberculose pleural geralmente é transudato bilateral,com predomínio de polimorfonucleares."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 17,
+  "enunciado": "Paciente de 22 anos com diagnóstico de epilepsia desde os 18 anos. Ficou sem utilizar suas medicações nos últimos dois dias. Trazido ao pronto atendimento por familiares que relatam que paciente apresentou em casa duas crises tônico -clônica generalizadas, com duração de cerca de 3 minutos, sem recobrar a consciência entre elas. No caminho para o pronto atendimento apresentou mais duas crises semelhantes e, nesse momento está apresentando uma crise tônico -clônica generalizada que já duram 6 minutos. Assinale a alternativa que possui a conduta mais adequada:",
+  "alternativas": {
+   "A": "Administrar fenitoína EV até 3 doses com intervalo de 5 -10 minutos. Caso não responda ao tratamento, administrar benzodiazepínico parenteral.",
+   "B": "Administrar benzodiazepínico parenteral (repetir a cada 5 -10 minutos se necessário) e, concomitantemente, fenitoína EV.",
+   "C": "Administrar benzodiazepínico parenteral (repetir a cada 5 -10 minutos se necessário) até que as crises acabem. Somente após a resolução das crises, administrar fenitoína EV.",
+   "D": "Administrar benzodiazepínico parenteral (repetir a cada 5 -10 minutos se necessário). Caso não responda ao tratamento, administrar fenitoína EV."
+  },
+  "gabarito": null,
+  "anulada": true
+ },
+ {
+  "n": 18,
+  "enunciado": "Mulher, 57 anos vai a consulta medica com queixa de fatiga, emagrecimento, períodos de taquicardia, flushing e diarreia. Ao exame físico pulmões sem alterações, pulso irregular, veias jugulares ingurgitadas com onda v proeminente, sopro holossistólico na borda esternal esquerda inferior com intensifica com a inspiração e edema periférico. Durante toda a doença permaneceu afebril. Qual o diagnóstico da paciente?",
+  "alternativas": {
+   "A": "Endocardite bacteriana.",
+   "B": "Síndrome carcinoide.",
+   "C": "Anomalia de Ebstein.",
+   "D": "Embolia pulmonar crônica."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 19,
+  "enunciado": "Paciente F.G.B., sexo masculino, 27 anos, apresenta lombalgia intensa que o acorda durante a noite, piora em repouso e melhora com exercício, além de rigidez matinal de 60 minutos. Evoluiu com hiperemia conjuntival e calcaneodinia. Ao exame físico sopro diastólico em foco aórtico. Lasègue negativo. Proteína C -reativa 27,5 (VR < 10) e VHS (hemossedimentação) 49. Qual a principal hipótese diagnóstica?",
+  "alternativas": {
+   "A": "Nefrolitíase.",
+   "B": "Hérnia discal.",
+   "C": "Doença de Whipple.",
+   "D": "Espondilite anquilosante."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 20,
+  "enunciado": "As quedas, embora não sejam um evento normal do envelhecimento, são comuns em idosos. Em geral a causa em idosos é multifatorial e sempre que possível deve- se diferenciar as quedas mecânicas de outras causas associadas a perda de consciência. Qual das afirmativas abaixo é INCORRETA:",
+  "alternativas": {
+   "A": "Os pacientes institucionalizados apresentam risco aumentado de quedas.",
+   "B": "A polifarmácia parece ser o fator de risco reversível mais importante.",
+   "C": "Os pacientes portadores de doença de Parkinson e outros distúrbios da marcha apresentam risco aumentado de quedas.",
+   "D": "A deficiência cognitiva não está associada a risco aumentado de quedas."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 21,
+  "enunciado": "Diversos protocolos em biossegurança são criados e seguidos nos estabelecimentos de saúde afim de evitar a ascensão de casos de infecções hospitalares. Este tema é tão sensível que encontra-se em uma série de informativos de Vigilância Sanitária, além de fazer parte dos critérios de Acreditação Hospitalar (sistemas de avaliação e certificação) que, em última análise, gradua a qualidade do serviço prestado. As prevenções da infecção no paciente com enfermidades cirúrgicas são tomadas em diversos momentos no pré -operatório. Considerando o período imediatamente antes da incisão cirúrgica, julgue as alternativas e marque a correta:",
+  "alternativas": {
+   "A": "Desinfecção é o momento onde aplica -se soluções degermantes para retirada de sujidades da pele e Esterilização é a aplicação de soluções alcoólicas ou aquosas sobre a superfície cutânea a fim de eliminar completamente germes e esporos.",
+   "B": "O conceito Antissepsia refere às medidas tomadas para evitar com que novos germes entrem em contato com o organismo e assepsia é o momento onde aplicam -se soluções que visam diminuir a microbiota dos instrumentais cirúrgicos",
+   "C": "A aplicação de soluções alcoólicas de iodo sobre regiões onde ocorre descontinuidade da pele íntegra, como feridas contaminadas já é tema consolidado e respaldado pela literatura. Não ocorrendo toxicidade celular e a perda da propriedade antisséptica.",
+   "D": "A aplicação de materiais plásticos impermeáveis sobre a mesa cirúrgica, o cuidado para que soluções cristaloides aplicadas na limpeza de cavidade abdominais não escorram pelo campo cirúrgico e limpeza do instrumental sujo de sangue são medidas de assepsia tomadas no pré-operatório."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 22,
+  "enunciado": "Um paciente comparece ao hospital para submeter -se a gastrectomia subtotal com linfadenectomia por videolaparoscopia devido a lesão visibilizada em endoscopia digestiva alta, cujo anatomopatológico revelou adenocarcinoma tipo intestinal de Laurén. Apresentou perda de 4 kg no último mês (Peso habitual de 80 Kg). Inapetente com vômitos esporádicos no pré-operatório. Julgue a alternativa correta:",
+  "alternativas": {
+   "A": "Segundo a avaliação subjetiva global (ASG), o paciente teve uma perda de peso discreta caracterizando paciente de baixo risco nutricional, devendo ser reavaliado semanalmente como critério para início de suplementação nutricional. Nesta situação está indicada abordagem cirúrgica imediata, caso o estadiamento cirúrgico permita.",
+   "B": "Tanto a intolerância como a obstrução digestiva alta, podem ser indicativos de suplementação nutricional e, embora a via enteral seja sempre a preferencial no caso em questão, a nutrição parenteral torna-se a opção mais plausível.",
+   "C": "Pacientes com tolerância parcial a dieta pode receber a nutrição parenteral tanto em via periférica como por acesso central. Opções como a punção central por acesso periférico aumentam as opções de acessos vasculares, sendo que um dos obstáculos está na hiposmolaridade da dieta que gera flebites e perdas dos acessos por trombose, além de infecções tanto pelo uso prolongado quanto pelo componente lipídico da dieta.",
+   "D": "A albumina é o principal marcador sérico de desnutrição aguda. Estando os valores superiores aos de referência do laboratório, autorizam a execução de qualquer procedimento cirúrgico, independente de inquéritos nutricionais como a ASG ou avaliações de pregas cutâneas e espessura do músculo adutor do polegar."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 23,
+  "enunciado": "Doenças como as hérnias de parede abdominal sempre acompanharam a humanidade. Medidas paliativas como uso de cintas e fundas, foram criadas para que o conteúdo abdominal ficasse contido na esperança que a morbidade da doença não ocorresse. As técnicas cirúrgicas para correção das hérnias passaram por conceitos “superficiais” até que todos os preceitos atuais fossem adquiridos. O reconhecimento correto da anatomia, o reparo sem tensão (seja com telas ou incisões de relaxamento), condições adequadas de cicatrização e o uso de fios cirúrgico com características adequadas são exemplos. A respeito destes preceitos, demonstre seu conhecimento e marque a incorreta:",
+  "alternativas": {
+   "A": "O trigono de Hasselbach marcam os limites de uma área de fragilidade na região inguinal onde abaulamentos mediais aos vasos epigástricos caracterizam hérnias do tipo II pela classificação de Nyhus.",
+   "B": "Orifício miopectínio é uma região visualizada internamente na cavidade abdominal, estando limitada pela borda lateral do músculo reto abdominal, pelo arco do músculo transverso, pelo músculo ilio -psoas e pelo arco do pubis (lugar do ligamento pectíneo), tratando-se de uma região onde as hérnias inguino-crurais surgem.",
+   "C": "Rives-Stoppa, Nyhus, TAPP, TEP são técnicas que assemelham -se quanto aos marcos anatômicos para a correção das hérnias inguino -crurais, variando somente nas incisões, extensão da dissecção e vias de acesso.",
+   "D": "Lichtenstein é a colocação de tela de polipropileno sobre o assoalho da região inguinal sendo fixada ao ligamento inguinal com uma sutura continua de fio inabsorvível e pontos simples proximo ao musculo reto- abdominal e obliquo interno. A técnica de McVay é a abertura da fascia transversal e fixação de um dos retalhos sobre o ligamento pectíneo, cobrindo uma área por onde insinua-se o conteúdo das hérnias femorais."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 24,
+  "enunciado": "Paciente de 45 anos, etilista, dislipidêmico, diabético, com peso de 140 kg, 1,80m dá entrada no pronto atendimento devido a dor no andar superior do abdome de forte intensidade, associado a náuseas, distensão epigástrica, inapetência. Ao exame físico encontra-se taquicardíaco, taquipneico e desidratado. Paniculo adiposo espesso prejudicando exame físico. Dor intensa a palpação de epigástrio. Marque a alternativa correta a respeito das afirmações a seguir:",
+  "alternativas": {
+   "A": "Úlcera péptica perfurada é a principal hipótese diagnóstica e devido à gravidade do quadro a conduta cirúrgica é imperativa, estando os exames complementares (séricos e de imagem) dispensados.",
+   "B": "A presença de dilatação isolada do cólon transverso que pode ser detectado em radiografia simples do abdome, pode denotar alça sentinela sugestiva de enfermidades inflamatórias no espaço retrogástrico.",
+   "C": "A elevação da amilase sérica diagnostica pancreatite aguda e exclui outras causas de abdome agudo.",
+   "D": "A ultrassonografia não possui indicação, pois é um exame que não acrescentar informações quanto ao diagnóstico etiológico da dor no contexto de obesidade e distensão abdominal."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 25,
+  "enunciado": "O conhecimento da anatomia cirúrgica facilita a identificação, dissecção e prevenção de complicações cirúrgica. A respeito dessa afirmativa, julgue a alternativa incorreta:",
+  "alternativas": {
+   "A": "A veia porta é responsável pelo influxo sanguíneo do fígado de 60 a 70%. Na sua apresentação mais comum é formada pelas veias mesentéricas superiores e inferiores. Situa-se posteriormente a via biliar e lateralmente a artéria hepática comum; estando estas 3 estruturas envolvidas numa reflexão peritonial chamada de ligamento hepatogastrico. O clampeamento destas estruturas acompanhado do cessamento do pulso arterial a montante é chamado de manobra de Pringle, sendo bastante útil no manejo de traumas hepáticos complexos e em ressecções alargadas do fígado.",
+   "B": "O estômago possui irrigação arterial oriunda do tronco celíaco de forma direta (art. gástrica esquerda) ou indireta (art. gástrica direita, gastroepiploica direita e esquerda e gástricas curtas). Pode ainda apresentar um ramo anômalo oriundo da art. esplênica. O conhecimento da drenagem venosa possui importância, principalmente em enfermidades que geram aumento na pressão no sistema portal.",
+   "C": "O reto possui irrigação oriundo do tronco mesentérico inferior, ramos diretos dos vasos ilíacos comuns e internos. A drenagem linfática possui mais de uma via, tendo importância nas neoplasias. E a inervação pélvica representada pelo plexo hipogastro deve ser preservada nas ressecções a fim de evitar complicações como a incontinência, disfunção erétil, ejaculação retrógrada.",
+   "D": "A diferenciação da localização exata entre o jejuno e o íleo não é clara por tratar -se justamente de uma mudança gradual, porém é considerado por convenção, o ponto médio entre o ângulo de Treitz e a válvula ileo -cecal. A observação de arcadas vasculares vasos retos, mucosa exuberante, parede espessa, lúmen maior e coloração mais avermelhada caracteriza o jejuno. Enquanto uma arcada com múltiplas anastomoses, coloração menos intensa, mucosa delgada e lúmen menos calibroso caracteriza o íleo."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 26,
+  "enunciado": "O uso de drenos abdominais remete ao princípio da atividade cirúrgica, onde o preceito fundamental era com que secreções não se acumulassem no interior das cavidades sendo aplicados profilaticamente afim de evitar infecções ou direcionar fistulas digestivas secundárias à anastomoses digestivas. Estudos observacionais passaram a questionar a aplicação preventiva dos drenos e com o passar dos tempos, alguns dogmas vem sendo derrubados. Referente aos drenos abdominais julgue a alternativa incorreta:",
+  "alternativas": {
+   "A": "Drenos laminares como Easy Flow (popularmente conhecido como Penrose Siliconado) apresentam capacidade de drenagem por capilaridade. O acúmulo da secreção em sistemas coletores improvisados como bolsas de colostomias podem gerar um inconveniente de levar os líquidos para dentro da cavidade.",
+   "B": "Drenos de Blake e Jackson-Pratt são considerados drenos tubulares puros e não possuem sistemas de sucção.",
+   "C": "Em procedimentos como esvaziamento axilar e tireoidectomia, a aplicação do dreno tipo Porto-Vac possui função de evacuações de linfa e de vigilância/evacuação de sangramentos pós-operatórios, respectivamente.",
+   "D": "O uso de drenos sem sistema de sucção necessita que o posicionamento seja correto e que o paciente apresente movimentação/mobilização adequados no leito e durante a deambulação."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 27,
+  "enunciado": "Paciente com dor no andar superior do abdome, iniciada há 1 dia, de caráter contínuo; evoluindo com náuseas e vômitos incoercíveis e episódio febril. Ao exame físico fora evidenciado abaulamento móvel doloroso em hipocôndrio direito e parada súbita na inspiração quando palpado borda lateral do músculo reto abdominal próximo à região subcostal direita. Julgue a alternativa CORRETA:",
+  "alternativas": {
+   "A": "O ponto de McBurney descrito acima é normalmente implicado em processos inflamatórios da vesícula biliar. Sendo investigado também durante exame ultrassonográfico. O sinal de Murphy é o achado semiotécnico buscado na palpação deste ponto.",
+   "B": "A indicação de antimicrobianos continua sendo a principal conduta terapêutica para o caso, principalmente em pacientes diabéticos ou usuários de corticosteroides. O “resfriamento do processo inflamatório” nesses casos é conduta segura e coloca o paciente em condições melhores para abordagem eletiva após 5 dias de antibioticoterapia.",
+   "C": "A identificação de duas estruturas tubulares bem definidas e dirigindo -se à vesícula biliar caracteriza a “visão crítica da segurança” e evita intercorrências como lesões iatrogênicas.",
+   "D": "A exposição adequada do trígono de Calot dá -se pela tração cranial do fundo da vesícula e caudal/lateral direita do infundíbulo. A estrutura que pode ser identificada no interior deste trígono é a artéria cística. O trígono é definido pela borda hepática, colédoco e ducto cístico."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 28,
+  "enunciado": "O paciente portador de litíase biliar pode apresentar durante sua evolução migração de cálculos para via biliar comum, sendo necessário a exploração da via biliar por via cirúrgica, endoscópica ou por radiologia intervencionista. O manejo da via biliar envolve conhecimento profundo de todas as modalidades terapêuticas que, quando disponível, podem influenciar na morbimortalidade hospitalar. Considerando um paciente portador de coledocolitíase e colelitíase. Julgue as alternativas e marque a correta:",
+  "alternativas": {
+   "A": "Paciente com via biliar estimada em 1cm de diâmetro com cálculo intra -hepático deve ser submetido a exploração transcística por via laparoscópica.",
+   "B": "Paciente com 40 anos, via biliar tortuosa de 20mm de diâmetro deve ser submetido à anastomose biliodigestiva, sendo a reconstrução preferencial entre colédoco e duodeno.",
+   "C": "O coledoscoscópio não está disponível em muitos serviços, porém aumenta a taxa de clareamento da via biliar.",
+   "D": "A exploração por via endoscópica não deve ser considerada, pois a sua morbidade é alta quando comparada à papilotomia transduodenal."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 29,
+  "enunciado": "Paciente com 60 anos, feminino procura consultório médico com achado incidental de lesão cística na cabeça do pâncreas visualizado à ultrassonografia. Relata perda de peso atribuída a reeducação alimentar e início de atividades físicas. Nega dor, alteração no hábito intestinal, sintomas colestáticos ou alterações nos hábitos alimentares. Solicitado tomografia. Considerando o caso e o exame imagem julgue a alternativa correta:",
+  "alternativas": {
+   "A": "Imagem cística em “favos de mel” e cicatriz central – Diagnóstico: neoplasia cística mucinosa – Conduta cirúrgica: duodenopancreatectomia.",
+   "B": "Imagem cística em “favos de mel” e calcificação periférica – Diagnóstico: neoplasia papilar mucinosa intraductal – Conduta cirúrgica: expectante.",
+   "C": "Imagem cística em “favos de mel” e cicatriz central – Diagnóstico: neoplasia cística serosa – Conduta cirúrgica: expectante.",
+   "D": "Imagem oligocística com calcificação periférica, necrose e nódulo mural – Neoplasia Cística Mucinosa – duodenopancreatectomia."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 30,
+  "enunciado": "Paciente apresentou durante investigação de síndrome dispéptica e vômitos pós prandiais esporádicos; abaulamento subepitelial de aproximadamente 5cm em em região pré -pilórica. Endoscopista descreve “sinal da tenda” e “sinal da almofada” no laudo descritivo. Biópsia desta área evidenciou mucosa gástrica com gastrite crônica e H. pylori negativo. Baseando -se nos dados julgue as alternativas e marque a incorreta:",
+  "alternativas": {
+   "A": "Biópsias convencionais de lesões subepiteliais podem não evidenciar enfermidades de tratamento cirúrgico como no caso acima. Após estadiamento pré -operatório, ressecções e linfadenectomia extendidas são a melhor opção diagnóstica e terapêutica. A quimioterapia não possui papel no tratamento destas lesões.",
+   "B": "Ressecção em cunha de uma lesão de apenas 5cm, com 10 figuras de mitose por campo de grande aumento, e escape de secreção durante manipulação possui prognóstico reservado se a imunohistoquímica confirmar marcador CD-117 positivo.",
+   "C": "Medicações, normalmente utilizadas no tratamento da Leucemia, modificaram sobrevida dos pacientes portadores de algumas destas lesões subepiteliais.",
+   "D": "A pesquisa imunohistoquímica de marcadores como c -Kit, PDGFRA, DOG -1, SMA e proteína S100 diferenciam os achados de lesões com padrão fusiforme como o GIST, schwanoma e leiomiossarcoma."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 31,
+  "enunciado": "Um dos primeiros desafios enfrentados pelo residente de cirurgia é o domínio de procedimentos invasivos a beira do leito. O conhecimento da anatomia de superfície é o primeiro passo, porém a dificuldade e a responsabilidade somente aumentam com o aprofundamento dos estudos. Pode-se dizer que o residente está preparado quando passa a contraindicá-los, pois a ponderação do risco/benefício, a morbidade inerente ao procedimento o risco de complicações e a necessidade de intervenções para corrigir possíveis iatrogenias são preceitos que começam a nortear as condutas. Julgue as alternativas e marque a resposta incorreta:",
+  "alternativas": {
+   "A": "O acesso venoso central está indicado na necessidade de infusão de drogas vasoativas como a noradrenalina e a adrenalina em altas concentrações, em caso de medicações hiperosmolares e nutrição parenteral total. A falência de acesso venoso periférico é indicação relativa, porém é sempre importante avaliar a modificação na prescrição para outras vias de administração como a intramuscular e subcutânea. A própria hidratação é factível, podendo-se infundir com segurança soluções cristaloides em volumes consideráveis por via subcutânea (hipodermóclise).",
+   "B": "A paracentese possui aplicação diagnóstica e terapêutica. Em pacientes com restrição ventilatória por distensão abdominal às custas de líquido ascítico, pode -se indicar a sua evacuação normalmente puncionando -se um ponto lateral a uma linha imaginária traçada da cicatriz umbilical à espinha ilíaca antero -superior esquerda. A retirada de volumes superiores a 5 litros implica em necessidade de infusão intravenosa de albumina. No procedimento diagnóstico, a dosagem de albumina sérica e do líquido ascítico é aplicada a um cálculo que permite conclusões quanto a provável etiologia do quadro.",
+   "C": "A toracocentese no estudo do líquido pleural possui indicações análogas aos derrames ascíticos. Assim como no liquido abdominal, o cálculo envolvendo o gradiente da proteína sérica e do líquido pleural apresentam importância na avaliação do provável diagnóstico etiológico. O Escore de Wells utiliza esse cálculo para definir se o líquido é transudato ou exsudato.",
+   "D": "A aplicação da ultrassonografia à beira do leito além de amplificar a chance de êxito nos procedimentos reduzem as complicações, principalmente em mãos experientes. A familiarização com os diversos aparelhos, suas funções e o reconhecimento das imagens geradas por eles é condição cada vez mais frequente na prática médica."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 32,
+  "enunciado": "Paciente masculino, 60anos, obeso, com icterícia em piora progressiva iniciada há 1 semana associada a prurido, colúria e acolia. Ao exame, palpado massa móvel e indolor em hipocôndrio direito. Ultrassonografia mostra meteorismo e vesicula biliar distendida, sem evidência de colelitiase. Dilatação de vias biliares intra e extra -hepáticas. Exames séricos evidenciaram elevação discreta de transaminases e elevação de bilirrubina total às custas de fração direta e elevação de marcadores de enzimas canaliculares. Marque a incorreta",
+  "alternativas": {
+   "A": "Paciente com dor refratária a opioides, além de denotar doença potencialmente avançada gera a necessidade de procedimentos de neurólise do plexo hipogastro.",
+   "B": "Não sendo visualizada massa em cabeça de pâncreas, a necessidade por exames endoscópicos e de colangiorressonância passam a ser necessários na avaliação diagnóstica.",
+   "C": "Manobras de liberação duodenal com ampla exposição da veia cava e a dissecção do túnel mesentérico -portal são necessárias para a adequada avaliação de ressecabilidade. Porém nódulos hepáticos com características de implantes secundários retiram a necessidade destas dissecções.",
+   "D": "O uso de antagonistas opioides (naloxone), de benzodiazepínicos, de anti -histamínicos e fitomenadiona ajudam no manejo pré -operatório do paciente enquanto aguarda -se o procedimento cirúrgico. O suporte nutricional deve ser implementado, mas devido ao quadro colestático não deve-se protelar demasiadamente o procedimento cirúrgico."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 33,
+  "enunciado": "Paciente sexo masculino, 45anos, 70 Kg, em 1º dia de pós operatório de gastrectomia total apresentando -se com náuseas e inapetência, porém sem distensão abdominal, taquicardia, dispneia ou singultos. A respeito do manejo pós -operatório e a necessidade de soroterapia julgue as alternativas e marque a correta",
+  "alternativas": {
+   "A": "Manejos restritivos de volume estão cada vez mais comuns nas prescrições, embasados em evidências robustas que demonstram aumento da morbimortalidade em pacientes que apresentem balanços hídricos positivos.",
+   "B": "Em procedimentos de grande porte como do paciente acima, são recomendados de rotina o uso de omeprazol venoso, com finalidade de evitar as lesões agudas de mucosa, causadoras frequentes de hemorragia digestiva no pós-operatório.",
+   "C": "O paciente necessita de cerca de 2100 ml de água ao dia, que podem ser oferecido como soro de manutenção por soroterapia com cloreto de sódio a 0,9%.",
+   "D": "A necessidade de sódio diário é oferecida após cálculo baseado em peso do paciente. Ao oferecer as soluções isotônicas como o cloreto de sódio a 0,9%, no esquema de soroterapia de manutenção, o mínimo é ofertado ao paciente, não gerando repercussões metabólicas e eletrolíticas."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 34,
+  "enunciado": "Paciente 60 anos, feminino, com fibromialgia em uso de anti -inflamatórios não esteroidais de forma recorrente, procura pronto atendimento devido a dor abdominal súbita iniciada há 3 horas com piora progressiva associado a distensão abdominal, inapetência e náuseas. Ao exame físico apresenta fáscies de dor, pele pegajosa, hipocorada, com abdome apresentando rigidez muscular involuntária e posição antálgica. A respeito do caso, julgue a alternativa incorreta:",
+  "alternativas": {
+   "A": "Seja a indicação de exames de “rotina de abdome agudo” ou exames sofisticados para elucidação, a formulação de hipóteses diagnósticas somente pode ser feita após adequada avaliação do quadro clínico do paciente. No caso em questão a dosagem de amilase e o exame de tomografia podem sugerir duas causas comuns de abdome agudo. Um inflamatório e outro perfurativo.",
+   "B": "A abordagem minimamente invasiva em quadros de abdome agudo perfurativo é factível, embora o atraso no diagnóstico acabe levando à instabilidade hemodinamicamente, uma contraindicação formal ao pneumoperitônio.",
+   "C": "Processos inflamatórios do pâncreas induzido por medicamentos devem ser considerado em qualquer quadro de abdome agudo, embora as principais etiologias sejam litiase biliar e autoimune.",
+   "D": "Achados radiológicos de pneumoperitonio, alça sentinela, escoliose antálgica, apagamento do psoas, níveis hidroaéreos sempre devem ser buscados em radiografia simples, embora nem sempre presentes."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 35,
+  "enunciado": "Paciente de 35 anos, feminino, com peso de 110kg e estatura de 1,70 procura serviço de cirurgia com interesse em submeter-se a procedimento bariátrico para induzir perda de peso. Sedentária. Ingesta de alimentos hipercalóricos. Relata transtorno de ansiedade sem acompanhamentos. Histórico familiar de neoplasia colorretal em familiares de 1°grau abaixo de 40 anos. Ultrassonografia evidenciou esteatose hepática moderada. Endoscopia digestiva alta apresenta pólipos adenomatosos em grande curvatura de corpo gástrico e duodeno (todos ressecados). H. pylori positivo. Hipertensa em uso de diurético e inibidores da enzima conversora da angiotensina. Realizou polissonografia que evidenciou despertares frequentes, roncos e períodos longos de apneia. Exames séricos não mostravam alterações. Espirometria sem distúrbios. O cirurgião emitiu guia para gastroplastia. Marque a correta:",
+  "alternativas": {
+   "A": "A indicação de Bypass gástrico é a melhor modalidade de gastroplastia para a paciente. Embora o paciente não tenha Índice de Massa Corpórea acima de 40, possui comorbidades que, associada à obesidade, preenchem todos os critérios para o procedimento. A conduta do cirurgião está acertada.",
+   "B": "A indicação de Sleeve (Gastrectomia Vertical) é a melhor modalidade de gastroplastia para a paciente. Embora o paciente não tenha Indice de Massa Corpórea acima de 40, possui comorbidades que, associada à obesidade, preenchem todos os critérios para o procedimento. A conduta do cirurgião está acertada.",
+   "C": "O paciente obeso com proposta de gastroplastia possui particularidades que geram a necessidade de avaliação de outros profissionais. Os mesmos acompanham no pré e pós- operatório. Por isso a conduta do cirurgião foi incorreta, pois ao invés de emitir a guia ele deveria encaminhá-los a cardiologia, pneumologia e anestesiologia, conforme recomendação da normativa do Conselho Federal de Medicina.",
+   "D": "O histórico pessoal de pólipos e familiar de neoplasia colorretal são critérios que influenciam na escolha da modalidade cirúrgica. A presença de H.pylori indica tratamento e comprovação de erradicação no pré -operatório. A paciente não preenche todos os critérios para gastroplastia."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 36,
+  "enunciado": "Uma paciente de 35 anos, com histórico de Acidente Vascular Cerebral sem sequelas motoras em uso de rivaroxabana e antiarritmico. Apresenta quadro de dor intensa em fossa ilíaca direita de início súbito e caráter contínuo iniciado há 2 horas. Apresentou 1 episódio de evacuação líquida. Exame físico com bom estado geral, hidratada, afebril, orientada e corada. Pulsos cheios e simétricos. Ritmo cardíaco irregular com frequência cardíaca de 80bpm. Pressão arterial de 120x80mmHg. Murmúrio vesicular presente e sem ruídos adventícios. Abdome distendido, hipertimpânico e indolor à palpação. Marque a incorreta:",
+  "alternativas": {
+   "A": "A morbimortalidade para casos como este continua elevada, pois está implicada em atrasos no diagnóstico. O fluxo propedêutico somente é iniciado pela suspeição. Dores na fossa ilíaca direita sempre devem levar a suspeita de apendicite, porém uma condução parcimoniosa no contexto da paciente e a demora para realização de exame específico pode implicar em ressecções intestinais estendidas.",
+   "B": "Em quadros crônicos, vasos peripancreáticos e pericólicos possuem papel fundamental na evolução da doença.",
+   "C": "O tratamento da causa de base pode piorar a evolução clínica devido à síndrome de reperfusão. Medicações como a papaverina são recomendadas para evitar o vasoespasmo reflexo.",
+   "D": "Em diagnósticos tardios, abordagens com ressecções são suficientes, facilitando o manejo. O conceito de reabordagem programada (second look) e/ou laparostomia devem ser abolidos do arsenal terapêutico do cirurgião."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 37,
+  "enunciado": "A respeito dos fios cirúrgicos e suas características julgue as alternativas e marque a incorreta:",
+  "alternativas": {
+   "A": "A poliamida, o polipropileno, o poliéster, o ácido poliglicoico, a poliglactina e a polidioxanona são polímeros sintéticos usados em fios cirúrgicos. Os três primeiros são considerados inabsorvíveis e os três últimos considerados absorvíveis.",
+   "B": "Força tênsil e segurança do nó são características que devem ser conhecidas pelo cirurgião para adequada aplicação em anastomoses digestivas.",
+   "C": "Arraste tecidual e colonização são características acentuadas em fios multifilamentares",
+   "D": "Fios de origem biológica como o categute tem menor reação tissular comparados a materiais sintéticos."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 38,
+  "enunciado": "Considerando alguns princípios em cirurgia oncológica, julgue as alternativas a seguir e marque a correta:",
+  "alternativas": {
+   "A": "A presença de margens livres é condição sempre preconizada nas ressecções. A distância para o tumor pode variar desde margens exíguas até distâncias maiores como de alguns adenocarcinomas do trato gastrointestinal.",
+   "B": "Estudos histopatológicos detalhados quanto a níveis de invasão, pesquisa de micrometástases e marcadores imunohistoquímicos, estão em desuso devido a aumento do custo e baixo impacto no manejo de doenças neoplásicas.",
+   "C": "Modalidades de quimioterapia e radioterapia realizadas antes de procedimentos de ressecção com o intuito de diminuir a incidência de margem comprometida ou diminuir a massa tumoral são conhecidas com adjuvância.",
+   "D": "Procedimentos de citorredução (debulking) não possuem indicação em tumores gastrintestinais."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 39,
+  "enunciado": "Paciente de 75anos, procura serviço devido a desconforto abdominal pós -prandial associado a regurgitações esporádicas e perda de peso não estimada nos últimos 3 meses. Durante internação, apresentou hematêmese que motivou realização de endoscopia digestiva alta de urgência. Exame evidenciou esôfago e junção esofagogástrica sem alterações, a retrovisão de aparelho, fora visualizado projeção cranial de fundo gástrico com área de estreitamento móvel aos movimentos respiratórios e erosões em mucosa próxima as áreas de estreitamento. Duodeno visualizado até 2a porção sem outros achados. Marque a incorreta:",
+  "alternativas": {
+   "A": "Radiografias contrastadas em caráter dinâmico ajudam a mensurar a distância entre os pilares e, embora controverso, definir a necessidade do uso e telas (biológicas ou dupla face).",
+   "B": "Embora seja um dos principais exames no contexto de doenças da transição esofagogástrica; o uso da pHmetria é facultativo na condução do caso descrito, pois o paciente apresenta outros estigmas que geraram indicação cirúrgica.",
+   "C": "Paciente com estes achados clínicos deverá submeter -se à hiatoplastia. A válvula anti - refluxo não deve ser confeccionada, uma vez que o mesmo não possui refluxo.",
+   "D": "O estudo manométrico está indicado em pacientes que deverão submeter -se a procedimento ou com sintomas de dismotilidade prévios. A válvula parcial é uma opção na ausência do exame, pois não há diferença no que tange ao controle dos sintomas de refluxo."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 40,
+  "enunciado": "A abordagem minimamente invasiva antes questionada, hoje é desenvolvida em diversas plataformas e modalidades. O conhecimento de anatomia e fisiologia além do treinamento contínuo em centros que usam modelos artificiais, naturais e de realidade virtual. A padronização é o passo mais interessante para a diminuição de complicações. Considere o enunciado e julgue a alternativa e marque a incorreta",
+  "alternativas": {
+   "A": "A técnica de confecção de pneumoperitônio com agulha de Veress não possui superioridade em relação às demais técnicas. Passagens no ponto de Palmer ou diretamente no local de passagem do trocater onde ficará a ótica respeitam os planos anatômicos. Isto é percebido pelos cliques ocasionados pelo sistema de mola que a agulha possui.",
+   "B": "Durante confecção do pneumoperitônio sob visão direta, quando colocado trocateres de calibres maiores, devemos atentar -se a fluxos baixos de insuflação que determinam repercussão hemodinâmica por distensão peritoneal.",
+   "C": "A hipotensão é contraindicação formal à videolaparoscopia devido a piora do estado hemodinâmico gerada pela diminuição da pré-carga e risco de parada cardíaca.",
+   "D": "Uma torre de videolaparoscopia convencional consta com monitor, insuflador, fonte de luz e fonte de vídeo. Os insufladores possuem como parâmetros a pressão, o fluxo e o volume total de gás carbônico insuflado. O aparelho de vídeo pode apresentar diversas funções, dentre elas o balanço da cor branca (calibração sempre necessária antes do início do procedimento)."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 41,
+  "enunciado": "A amenorreia é um sintoma frequente nos consultórios, sobre as patologias que concorrem com este sintoma está correto afirmar:",
+  "alternativas": {
+   "A": "A síndrome de Mayer- Rokitansky apresenta uma amenorreia com hipogonadismo hipogonadotrófico.",
+   "B": "A síndrome de Asherman ocorre por consequência de uma destruição da camada basal do endométrio.",
+   "C": "A amenorreia induzida pelo exercício se dá por hipogonadismo hipergonadotrófico adquirido.",
+   "D": "A hiperprolactinemia pode cursar com amenorreia por alterações na serotonina que afetam a secreção de estrogênio."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 42,
+  "enunciado": "Sobre o sangramento uterino anormal está correto afirmar:",
+  "alternativas": {
+   "A": "Nas adolescentes os sangramentos por ciclos anovulatórios e defeitos na coagulação são mais frequentes que nas mulheres adultas.",
+   "B": "A biópsia de endométrio é uma propedêutica invasiva, por isso só está indicada em mulheres cujo tratamento inicial não teve o resultado esperado.",
+   "C": "Os pólipos endometriais podem ser causados por uso prolongado de métodos anticoncepcionais hormonais.",
+   "D": "A adenomiose é a causa mais comum de sangramento por aumento do volume uterino."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 43,
+  "enunciado": "A doença inflamatória pélvica (DIP) é infecção do trato reprodutivo superior feminino. Sobre esta patologia está correto afirmar:",
+  "alternativas": {
+   "A": "As culturas de secreção vaginal identificam as bactérias causadoras e orienta o antibiótico a ser usado.",
+   "B": "A ultrassonografia é um método importante para o diagnóstico de DIP, mesmo em casos iniciais.",
+   "C": "As taxas de infertilidade aumentam nas pacientes já tratadas por DIP, mas as taxas de gravidez ectópica são as semelhantes às da população feminina em geral.",
+   "D": "Os casos com abcessos com diâmetro maior que 8 centímetros já indica drenagem cirúrgica ou por punção guiada além do uso de antibiótico."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 44,
+  "enunciado": "Os métodos anticoncepcionais é essencial a saúde da mulher, há um grande número de métodos hoje em dia, mas ainda assim, hoje nos Estados Unidos 50% das gravidezes são ditas indesejadas. Sobre estes métodos está correto afirmar:",
+  "alternativas": {
+   "A": "As novas pílulas só com progestagênios já apresentam índices de bloqueio da ovulação semelhantes aos anticoncepcionais combinados, devendo seguir as mesmas condutas quando há esquecimento de um comprimido.",
+   "B": "O retorno à ovulação após o uso de acetato de medroxiprogesterona 150mg intramuscular acontece em até 90 % dos casos nos primeiro 3 meses após a interrupção do uso.",
+   "C": "Os dispositivos intrauterinos são considerados métodos de primeira linha em vários países, sendo muito utilizados principalmente na China.",
+   "D": "Os anticoncepcionais orais combinados orais aumentam o risco de tromboembolismo venoso sendo o mecanismo relacionado estritamente a dose do estrogênio oral."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 45,
+  "enunciado": "Os prolapsos de órgão pélvico é um problema de saúde que afeta milhões de mulheres no mundo, e no final da década de 90 foram quantificado pela sociedade internacional de continência, (POP -Q). Sobre estes prolapsos e POP -Q está correto afirmar:",
+  "alternativas": {
+   "A": "As medidas de quantificação dos prolapsos devem ser feitas com paciente em litotomia e no repouso.",
+   "B": "Pacientes com o ponto Ba = 0 do POP -Q tem prolapso de vaginal anterior grau II independente do tamanho da vagina.",
+   "C": "Uma paciente com medida de D= -9 e C= -6 apresenta uma hipertrofia de colo.",
+   "D": "Uma lesão no nível I de sustentação da parede vaginal de acordo com os estudos de DeLancey pode levar há um alargamento do introito e deiscência perineal."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 46,
+  "enunciado": "A transição menopáusica é uma progressão endocrinológica gradual da fase de vida reprodutiva com ciclos ovulatórios até a senescência ovariana como fim dos períodos menstruais, sobre este período e a terapia hormonal está correto afirmar:",
+  "alternativas": {
+   "A": "A redução da inibina e não ado estrogênio é o primeiro evento que eleva o hormônio folículo estimulante (FSH).",
+   "B": "O sulfato de dehidroepiandrosterona (SDHEA) é produzido quase exclusivamente pela suprarrenal e se mantém constante durante todo o menacme e após a menopausa.",
+   "C": "Os fogachos são sintomas importantes nesse período, o peso e o tabagismo tem pouca influência no aparecimento desses eventos vasomotores.",
+   "D": "A perda óssea nesse período se dá por uma inibição da atividade dos osteoblastos pelo FSH aumentado."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 47,
+  "enunciado": "Mulher de 32 anos com queixa de infertilidade. Foi identificado na ultrassonografia tumor anexial cístico, hipoecogênico com debris em seu interior, medindo 3cm. Indicada a videolaparoscopia, identificou -se cisto ovariano que, após sua abertura, houve saída de líquido denso achocolatado. Qual a melhor opção cirúrgica para este caso?",
+  "alternativas": {
+   "A": "Exérese da cápsula do cisto",
+   "B": "Ooforectomia",
+   "C": "Drenagem e cauterização",
+   "D": "Cauterização"
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 48,
+  "enunciado": "Para o diagnóstico das lesões precursoras e do câncer cervical utiliza-se:",
+  "alternativas": {
+   "A": "apenas a citologia.",
+   "B": "apenas a citologia e a colposcopia.",
+   "C": "colposcopia e a histologia.",
+   "D": "a citologia, a colposcopia e a histologia."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 49,
+  "enunciado": "Para o diagnóstico de câncer de endométrio é correto afirmar:",
+  "alternativas": {
+   "A": "O exame de Papanicolaou é o mais adequado para diagnóstico precoce.",
+   "B": "90% das mulheres com carcinoma de endométrio apresentam sangramento anormal ou corrimento vaginal.",
+   "C": "A histeroscopia sempre é a primeira escolha no diagnóstico.",
+   "D": "ultrassonografia indicando endométrio maior que 8mm já fecha o diagnóstico e indica a histerectomia com linfadenectomia."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 50,
+  "enunciado": "Paciente de 45 anos, com citologia cérvico -vaginal positiva para células neoplásicas escamosas, foi submetida a colposcopia com biópsia do colo que revelou carcinoma de células escamosas invasor. O estadiamento clínico do tumor foi compatível com Estágio IB1. Em relação à conduta neste caso, é CORRETO afirmar que:",
+  "alternativas": {
+   "A": "Está indicada a traquelectomia clássica para completar o estadiamento e orientar o tratamento definitivo.",
+   "B": "Está indicada Quimio-irradiação neo-adjuvante.",
+   "C": "Está indicada a cirurgia de Wertheim-Meigs.",
+   "D": "Está indicada a Ressonância Magnética, ou Tomografia Computadorizada da pelve e do abdome. Se não houver sinais de comprometimento linfonodal, realizar histerectomia total com anexectomia bilateral."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 51,
+  "enunciado": "Em relação ao ultrassom das mamas, marque o mais adequado:",
+  "alternativas": {
+   "A": "Excelente no rastreamento do câncer de mama para mulheres acima de 50 anos.",
+   "B": "Excelente no rastreamento do câncer de mama em mulheres entre 30 e 50 anos.",
+   "C": "Excelente na diferenciação de lesões sólidas e císticas da mama.",
+   "D": "Excelente no diagnóstico de microcalcificações pleomórficas."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 52,
+  "enunciado": "Paciente com 51 anos de idade, G2P2A0, submetida à laparotomia por tumoração pélvica em ovários direito e esquerdo ao ultrassom e CA -125 elevado. No ato cirúrgico, constatou-se que a tumoração era limitada ao ovário esquerdo e que o exame anatomopatológico de congelação (transoperatório) apresentou resultado positivo para malignidade. Com base nessas informações, assinale a alternativa que indica a melhor conduta cirúrgica para o caso hipotético apresentado.",
+  "alternativas": {
+   "A": "Coleta de líquido ascítico ou lavado peritonial, histerectomia total, salpingo - oforectomia esquerda, exame cuidadoso de toda a superfície peritonial, omentectomia, biópsia de linfonodos para-aórticos e biópsias aleatórias de áreas não envolvidas, mas suspeitas.",
+   "B": "Coleta de líquido ascítico ou lavado peritonial, histerectomia total, salpingo - oforectomia bilateral, exame cuidadoso de toda a superfície peritonial, omentectomia, biópsia de linfonodos para-aórticos e biópsias aleatórias de áreas não envolvidas, mas suspeitas.",
+   "C": "Coleta de líquido ascítico ou lavado peritonial, histerectomia total, salpingo- oforectomia bilateral, exame cuidadoso de toda a superfície peritonial, biópsia de linfonodos para-aórticos e biópsias aleatórias de áreas não envolvidas, mas suspeitas.",
+   "D": "Coleta de líquido ascítico ou lavado peritonial, histerectomia total, salpingo - oforectomia esquerda, exame cuidadoso de toda a superfície peritonial, biópsia de linfonodos para-aórticos e biópsias aleatórias de áreas não envolvidas, mas suspeitas."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 53,
+  "enunciado": "Acerca da endoscopia ginecológica, assinale a opção correta:",
+  "alternativas": {
+   "A": "É contraindicação absoluta para a videolaparoscopia em pacientes com quadro de abdome agudo com instabilidade hemodinâmica.",
+   "B": "Não há indicação de videolaparoscopia na propedêutica de pólipo endometrial.",
+   "C": "É indicação absoluta para a videolaparoscopia a presença de massa anexial com suspeita de malignidade.",
+   "D": "Não há indicação de laparoscopia na propedêutica da infertilidade."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 54,
+  "enunciado": "Paciente L.T.S, 28 anos, G1P0A0, IG 8+3 dias pela data de última menstruação, compatível com 1° US de 6 semanas de gravidez vem a primeira consulta de pré -natal de risco habitual em centro de saúde. Marque a alternativa em que todos os exames são preconizados pelo ministério da saúde no pré-natal de risco habitual, de acordo com protocolo do mesmo:",
+  "alternativas": {
+   "A": "Grupo sanguíneo, cultura para estreptococus, hemograma, eletroforese de hemoglobina.",
+   "B": "VDRL, anti HIV, glicemia de jejum, hemograma.",
+   "C": "Grupo sanguíneo, sorologia para rubeola, sorologia para toxoplasmose, cultura de urina.",
+   "D": "TSH, glicemia de jejum, eletroforese de hemoglobina, anti hbs."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 55,
+  "enunciado": "Gestante de 24 semanas comparece a avaliação pré- natal preocupada com seu cartão de vacinas, uma vez que irá viajar para o Mato Grosso na próxima semana, área considerada endêmica para febre amarela. Ao checar o cartão, você percebe que a mesma foi vacinada para febre amarela em 2011 e 2018, três doses da anti tetânica, com última dose em 2016 e duas doses completas de hepatite B, no ano de 2001. Ao checar exames, percebe que ela não apresenta exame anti HBS. O que você irá sugerir a ela, nesse momento?",
+  "alternativas": {
+   "A": "Vacinar imediatamente para febre amarela, aguardar 10 dias e aplicar 01 dose de hepatite b + uma de tétano e coqueluche (DTPA) para completar esquema vacinal.",
+   "B": "Vacinar imediatamente para febre amarela, aguardar 10 dias e aplicar 03 doses de hepatite b + uma de tétano e coqueluche (DTPA) para completar esquema vacinal.",
+   "C": "Vacinar imediatamente para tétano e coqueluche (DTPA), aguardar 10 dias e aplicar a dose de febre amarela para completar esquema vacinal.",
+   "D": "Vacinar para tétano e coqueluche (DTPA) e uma dose de hepatite b para completar esquema vacinal."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 56,
+  "enunciado": "Gestante de 34+3 semanas comparece a avaliação do plantão devido a ultrassom realizado agora, mas como demorou o atendimento, ela e o marido desceram para se alimentar, há 1 hora. Ao ser chamada novamente, ela entra em consultório com o seguinte US - segue foto abaixo do ducto venoso: Apresenta-se com cefaleia holocraniana de início há 2 dias, sem piora ou melhora do quadro, mas não irradiando a nuca, porém refere epigastralgia intensa que não melhoraram com uso de sintomáticos. Nega distúrbios visuais. Ao exame: PA: 170*120 MMHG (quando realizou US, 5 horas atrás, estava 160*110 MMHG, segundo anotação no encaminhamento à maternidade) BCF 144 BPM dinâmica uterina ausente. Tonus uterino normal. Levando se em conta que a paciente apresentou aumento de pressão apenas a partir do último mês, com relação proteinúria/creatinúria de 0,48 na ocasião e corticoterapia realizada há 5 dias devido a pico pressórico. Pergunta -se: qual é o diagnóstico mais provável e a conduta a ser realizada?",
+  "alternativas": {
+   "A": "Pré-eclampsia sem sinais de gravidade, solicitar exames de sangue, aguardar para novo ultrassom com doppler em 48 horas e repetir corticoterapia com betametasona.",
+   "B": "Pré-eclâmpsia com sinais de gravidade, solicitar exames de sangue, indicar hipotensor no momento, monitorização fetal, iniciar sulfato de magnésio e indicar parto.",
+   "C": "Hipertensão arterial crônica, solicitar exames de sangue e encaminhar a gestante e o marido para consulta de pré-natal de alto risco, em próxima semana.",
+   "D": "Eclâmpsia, iniciar sulfato de magnésio, solicitar exames de sangue, repetir dose de betametasona e avaliar parto."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 57,
+  "enunciado": "No tratamento da eclampsia, em primeira crise, assinale a alternativa que indica o medicamento de primeira escolha:",
+  "alternativas": {
+   "A": "Sulfato de magnésio 50% na dose de 1-2 gramas, endovenoso, lento, seguido de 0,25- 0,5 grama por hora, intramuscular, de 4 em 4 horas, como dose de manutenção.",
+   "B": "Diazepam, na dose de 10 mg, endovenoso, lento, em dose de ataque.",
+   "C": "Sulfato de magnésio 50% na dose de 4 -6 gramas, endovenoso, lento, seguido de 1 -2 gramas por hora, endovenoso, em bomba de infusão contínua, como dose de manutenção.",
+   "D": "Hidantoína, na dose de 250 mg, endovenosa, lenta, a cada 30 minutos."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 58,
+  "enunciado": "São manobras utilizadas para correção da distócia de ombro, exceto:",
+  "alternativas": {
+   "A": "Manobra MC ROBERTS + manobra de KRISTELLER.",
+   "B": "Manobra de RUBIN I + manobra de GASKIN.",
+   "C": "Manobra de WOODS + manobra de RUBIN II.",
+   "D": "Manobra de MC ROBERTS + manobra de ZAVANELLI."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 59,
+  "enunciado": "Paciente comparece ao serviço de urgência da maternidade acompanhada do marido com o exame de BCHG positivo. É a primeira gravidez e deseja saber com quanto tempo de gravidez se encontra e a data provável do parto. Refere início de última menstruação em 09/09/19 com término em 14/09/19. Considerando a data de 01/12/19, qual a idade gestacional atual e qual a data provável do parto, respectivamente:",
+  "alternativas": {
+   "A": "11+4 dias e DPP 17/06/20",
+   "B": "11+5 dias e DPP 16/06/20",
+   "C": "11+6 dias e DPP 15/06/20",
+   "D": "11+2 dias e DPP 19/06/20"
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 60,
+  "enunciado": "Considerando a alta incidência de trombofilia na população e a baixa prevalência de tromboembolismo venoso (TEV), o American College of Obstetricians e Gynecologists recomenda rastreamento para trombofilias:",
+  "alternativas": {
+   "A": "História pessoal de TEV associado com fraturas, cirurgia, ou imobilização recorrente.",
+   "B": "Parente de primeiro grau com tromboembolismo venoso antes dos 50 anos na ausência de outros fatores de risco.",
+   "C": "Mulheres que tiverem perda fetal recorrente ou descolamento de placenta.",
+   "D": "Mulheres com história de restrição de crescimento fetal ou pré eclâmpsia."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 61,
+  "enunciado": "Sobre a anemia ferropriva, assinale a alternativa INCORRETA.",
+  "alternativas": {
+   "A": "Cerca de 30% do ferro presente no organismo encontra -se sobre a forma de armazenamento ou não funcional, ocorrendo como ferritina e hemossiderina.",
+   "B": "Para o diagnostico laboratorial da anemia ferropriva apresenta um coeficiente de variação eritrocitária abaixo de 14%.",
+   "C": "Não há sistema fisiológico para excreção do ferro.",
+   "D": "O risco de deficiência de ferro aumenta na adolescência, tendo em vista a necessidade associada ao crescimento púbere e, na maioria das vezes, da alimentação inadequada, que não é suficiente para suprir a demanda aumentada de ferro."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 62,
+  "enunciado": "Relacione as alterações laboratoriais com o diagnóstico diferencial de anemias microcíticas: COLUNA I - Alterações dos exames 1. Ferritina diminuída; 2. Ferro sérico variável; 3. Saturação de transferrina normal; 4. Aumento do número de sideroblastos; COLUNA II - Causas das anemias ( ) Deficiência de ferro; ( ) Anemia sideroblástica; ( ) Envenenamento por chumbo; ( ) Talassemia menor; Assinale a alternativa que apresenta a sequência CORRETA.",
+  "alternativas": {
+   "A": "1 4 2 3.",
+   "B": "2 1 4 3.",
+   "C": "1 2 3 4.",
+   "D": "2 1 4 3"
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 63,
+  "enunciado": "Relacione as alterações laboratoriais nos distúrbios de coagulação com o diagnóstico mais provável: COLUNA I - Alterações dos exames: 1. Plaquetopenia; 2. Tempo de tromboplastina parcial ativado prolongado; 3. Tempo de protrombina prolongado; 4. Dímero D aumentado. COLUNA II - Diagnóstico: ( ) Hemofilia; ( ) Deficiência de vitamina K; ( ) Leucemia; ( ) Coagulação intravascular disseminada. Assinale a alternativa que apresenta a sequência CORRETA.",
+  "alternativas": {
+   "A": "1 3 2 4.",
+   "B": "2 1 4 3.",
+   "C": "2 3 1 4.",
+   "D": "2 1 4 3."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 64,
+  "enunciado": "Analise as seguintes afirmativas sobre a doença falciforme e assinale com V as verdadeiras e com F as falsas. ( ) Podem apresentar dor severa nas extremidades, no abdome e nas costas, sendo que a primeira manifestação dolorosa na maioria das crianças e a dactilite. ( ) As crises aplásticas são frequentes e se manifestam por anemia com aumento esplênico. ( ) Trata -se de uma anemia hemolítica hereditária autossômica recessiva. ( ) As hemorragias constituem a principal causa de morte nestes pacientes, principalmente nos primeiros cinco anos de vida. Assinale a alternativa que apresenta a sequência CORRETA.",
+  "alternativas": {
+   "A": "F V F V.",
+   "B": "F V V F.",
+   "C": "V F F V.",
+   "D": "V F V F."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 65,
+  "enunciado": "Sobre a asma brônquica, assinale a alternativa INCORRETA.",
+  "alternativas": {
+   "A": "A espirometria é o método para a avaliação do grau de obstrução ao fluxo aéreo e a resposta ao uso de broncodilatador de curta duração.",
+   "B": "Os corticoides inalados permanecem como os mais efetivos anti -inflamatórios para o tratamento da asma, demonstrando melhora da função pulmonar, redução da hiper - responsividade brônquica, redução dos sintomas e da gravidade das crises.",
+   "C": "As crises de asma são episódicas e estão associadas à obstrução das vias aéreas, porém o processo inflamatório é persistente mesmo fora do período das exacerbações.",
+   "D": "Os antileucotrienos são medicamentos antagonistas dos receptores cisteínicos dos leucotrienos e que promovem melhora da função pulmonar e apresentam efeitos broncodilatador. São úteis principalmente em menores de 6 meses de idade."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 66,
+  "enunciado": "Sobre a dengue, assinale a alternativa INCORRETA.",
+  "alternativas": {
+   "A": "O choque ocorre quando um volume crítico de plasma é perdido através do extravasamento, o que geralmente ocorre entre os dias quatro ou cinco de doença.",
+   "B": "Na criança o início da doença é mais arrastado e o agravamento é mais demorado do que no adulto, por apresentar uma reação imunológica mais frustra.",
+   "C": "São considerados sinais de alarme na dengue a dor abdominal intensa e contínua, vômitos persistentes, letargia, entre outros.",
+   "D": "O espectro clínico consiste em três fases, a febril, a crítica e a de recuperação."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 67,
+  "enunciado": "Relacione as principais síndromes clínicas no diagnóstico diferencial da dengue com as suas possíveis causas: COLUNA I - Síndromes Clínicas 1. Síndrome exantemática febril; 2. Síndrome do choque; 3. Síndrome hemorrágica febril; 4. Síndrome dolorosa abdominal COLUNA II - Diagnóstico ( ) Doença de Henoch -Schonlein; ( ) Hantavirose; ( ) Febre purpúrica brasileira; ( ) Pneumonia; Assinale a alternativa que apresenta a sequência CORRETA.",
+  "alternativas": {
+   "A": "2 1 4 3.",
+   "B": "1 3 2 4.",
+   "C": "1 2 3 4.",
+   "D": "2 1 4 3."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 68,
+  "enunciado": "Sobre a síndrome respiratória aguda grave – SRAG, assinale a alternativa INCORRETA.",
+  "alternativas": {
+   "A": "Na criança, para se caracterizar SRAG, além de febre alta, tosse e dispneia com hipotensão, devem estar presentes batimentos de asa de nariz, cianos, tiragem intercostal, desidratação e inapetência.",
+   "B": "O Oseltamivir deve ser utilizado em pacientes com Síndrome Respiratória Aguda Grave cujo início dos sintomas tenha ocorrido no período de 96 horas.",
+   "C": "Casos de Síndrome Respiratória Aguda Grave com internação hospitalar e óbitos devem ser notificados individual e imediatamente no Sinan on- line usando a Ficha de Investigação Individual.",
+   "D": "Para menores de 18 anos de idade é contraindicado o uso de salicilatos em casos suspeitos ou confirmados de infecção por vírus influenza, por causa do risco de desenvolvimento da Síndrome de Reye."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 69,
+  "enunciado": "Sobre a infecção do trato urinário – ITU em crianças e adolescentes, assinale a alternativa INCORRETA.",
+  "alternativas": {
+   "A": "A urina é um meio de fácil proliferação de micro -organismos, entretanto todo o trato urinário se mostra estéril por exceção do terço terminal da uretra.",
+   "B": "Ao exame físico, se for observada uma bexiga palpável após a micção, deve -se suspeitar de processo obstrutivo anatômico ou funcional.",
+   "C": "O exame que determina a piúria é bem sensível, e desta forma está presente em quase todos os casos de ITU.",
+   "D": "Os cilindros piocitários quando presentes sugerem processo pielonefrítico com acometimento infeccioso do parênquima renal."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 70,
+  "enunciado": "Sobre a antibioticoprofilaxia para infecção do trato urinário – ITU em crianças e adolescentes, assinale a alternativa INCORRETA.",
+  "alternativas": {
+   "A": "Durante a investigação morfofuncional do trato urinário após o primeiro episódio de ITU.",
+   "B": "Na avaliação de anomalias obstrutivas do trato urinário até a realização de correção cirúrgica.",
+   "C": "Nas crianças com recidivas frequentes de ITU, mesmo com estudo morfofuncional do trato urinário dentro da normalidade.",
+   "D": "Em todos os casos de refluxo vesicoureteral, pois estes predispõem a contaminação da urina."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 71,
+  "enunciado": "Relacione os exames de avaliação morfofuncional do trato urinário com as suas características; COLUNA I – Exames complementares; 1. Uretrocitografia miccional; 2. Cintilografia renal estática; 3. Cintilografia renal dinâmica; 4. Ultrassonografia dinâmica; COLUNA II – Características; ( ) Determinação da capacidade vesical; ( ) Diferenciação de processos obstrutivos funcionais dos anatômicos; ( ) Avaliação de válvula de uretra posterior; ( ) Detecção precoce de lesões corticais agudas; Assinale a alternativa que apresenta a sequência CORRETA.",
+  "alternativas": {
+   "A": "2 1 4 3.",
+   "B": "4 1 2 3.",
+   "C": "3 2 1 4.",
+   "D": "4 3 1 2."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 72,
+  "enunciado": "Sobre as glomerulonefrites na infância, assinale a alternativa INCORRETA.",
+  "alternativas": {
+   "A": "As principais causas de glomerulonefrite aguda de natureza infecciosa bacteriana é devido a bactérias como pneumococo, estafilococos, meningococos, salmonelas, leptospiras, treponemas, micoplasma.",
+   "B": "Representam um grupo de doenças caracterizadas por hematúria glomerular, presença ou não de cilindros hemáticos, hipertensão arterial sistêmica, edema e oligúria, sendo que todos esses sinais e sintomas devem estar presentes para o diagnóstico.",
+   "C": "Em regiões com melhores condições de vida e nos climas frios, as estreptococcias de vias aéreas superiores são mais frequentes como precipitantes da glomerulonefrite difusa aguda pósestreptocócica que a as piodermites.",
+   "D": "Na apresentação clássica da glomerulonefrite difusa aguda, o primeiro sinal observado é o edema bipalpebral, matutino, de aparecimento súbito que pode atingir perna e pés, mas raramente atinge proporções de uma anasarca."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 73,
+  "enunciado": "Relacione as lesões renais agudas com as suas causas. COLUNA I – Lesão renal aguda; 1. Necrose tubular aguda; 2. Glomerulopatia; 3. Hipovolemia; 4. Pós renal; COLUNA II – Causa; ( ) Síndrome hemolítico urêmica; ( ) Diabetes insipidus; ( ) Uso de antibióticos; ( ) Válvula de uretra posterior; Assinale a alternativa que apresenta a sequência CORRETA.",
+  "alternativas": {
+   "A": "2 3 1 4.",
+   "B": "4 1 2 3.",
+   "C": "3 2 1 4.",
+   "D": "2 1 4 3."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 74,
+  "enunciado": "Analise as seguintes afirmativas sobre a insuficiência renal crônica na infância e assinale com V as Verdadeiras e com F as Falsas. ( ) A acidose metabólica pode comprometer o crescimento e o estado nutricional da criança e assim requer a correção por meio da utilização de bicarbonato. ( ) Em pacientes portadores de anemia que apresentem reservas normais de ferro, pode -se fazer uso da eritropoetina humana recombinante com intuito de manter os níveis habituais de hemoglobina para a idade. ( ) A hipertensão arterial sistêmica é frequentemente assintomática, e impacta determinantemente na progressão da doença. ( ) A elevação dos lipídeos é frequentemente observada em pacientes portadores de doença renal crônica e o tratamento se baseia em mudanças dietéticas, entretanto pode ser necessário o uso de estatina. Assinale a alternativa que apresenta a sequência CORRETA:",
+  "alternativas": {
+   "A": "V – V – V – F.",
+   "B": "F – V – V – V.",
+   "C": "V – V – V – V.",
+   "D": "V – F – V – V."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 75,
+  "enunciado": "Sobre a síndrome nefrótica na infância, assinale a alternativa INCORRETA.",
+  "alternativas": {
+   "A": "Os níveis séricos de colesterol estão acima de 200 mg/dL, e usualmente, atingem valores muito elevados, às vezes acima de 1000 mg/dL, entretanto os níveis de triglicérides normalmente estão normais ou baixos.",
+   "B": "A proteinúria é o fenômeno primário desencadeante da síndrome nefrótica, podendo atingir níveis elevado como mais de 10 g em 24 horas.",
+   "C": "Glicosúria sem hiperglicemia, quando presente denota a disfunção tubular observada em lesões mais graves, como na glomerulonefrite.",
+   "D": "O diagnóstico definitivo do tipo de síndrome nefrótica é realizado pelo estudo do tecido renal a partir da biópsia."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 76,
+  "enunciado": "Sobre a hematúria na infância, assinale a alternativa INCORRETA.",
+  "alternativas": {
+   "A": "A nefropatia por imunodepósitos de IgA é uma doença que cursa com hematúria, quase sempre associada a outras alterações urinárias como albuminúria, sendo mais frequente no sexo feminino.",
+   "B": "Tanto a hematúria macroscópica quanto a microscópica podem se apresentar de forma permanente, recorrente ou isolada.",
+   "C": "A micro-hematúria assintomática é a apresentação clínica mais frequente e geralmente é identificada a partir de investigação clínica de rotina ocasional ou rastreamento populacional.",
+   "D": "A presença concomitante de cilindros hemáticos e dismorfismo eritrocitário podem ser usadas como diagnóstico muito provável de hematúria glomerular com especificidade de 96%."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 77,
+  "enunciado": "Relacione as acidoses tubulares renais com as suas características. COLUNA I – Acidose tubular renal – ATR; 1. ATR 1; 2. ATR 2; 3. ATR 3; 4. ATR 4; COLUNA II – Característica; ( ) Distúrbio misto com componente proximal e distal. ( ) Diminuição da reabsorção distal de Na+; ( ) Defeito na reabsorção proximal tubular de bicarbonato. ( ) hipoaldosternonismo; Assinale a alternativa que apresenta a sequência CORRETA.",
+  "alternativas": {
+   "A": "4 2 1 3.",
+   "B": "4 1 2 3.",
+   "C": "3 1 2 4.",
+   "D": "2 1 4 3."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 78,
+  "enunciado": "Sobre as cardiopatias na infância, assinale a alternativa INCORRETA.",
+  "alternativas": {
+   "A": "Nas cardiopatias congênitas observam -se que um fator determinante é a ausência ou presença de cianose central, sendo -as, portanto, classificadas como acianogênicas ou cianogênicas respectivamente.",
+   "B": "O diabetes materno está associado a miocardiopatia hipertrófica transitória, a coarctação da aorta e a transposição das grandes artérias.",
+   "C": "O teste de hiperóxia com PaO₂ com valor superior a 150 mmHg é pouco provável que a cianose seja de causa cardíaca e é praticamente excluída se a PaO₂ for maior de 250 mm Hg.",
+   "D": "O medicamento utilizado para manter a permeabilidade do canal arterial é a prostaglandina, por ter uma meia vida longa pode ser utilizada em bolus quando não for possível a infusão contínua."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 79,
+  "enunciado": "Sobre a doença reumática, assinale a alternativa INCORRETA.",
+  "alternativas": {
+   "A": "A coreia da doença reumática é mais prevalente no sexo feminino.",
+   "B": "O diagnóstico é eminentemente clínico, e por apresentar características clínicas, torna - se necessária a sistematização pelos critérios de Jones para realizar o diagnóstico.",
+   "C": "A forma mais característica da artrite reumática é a poliartrite, não simétrica e migratória que predomina nas grandes articulações.",
+   "D": "A artrite reumática consiste habitualmente de uma poliartrite não simétrica e migratória que predomina nas grandes articulações."
+  },
+  "gabarito": null,
+  "anulada": true
+ },
+ {
+  "n": 80,
+  "enunciado": "Relacione as cardiopatias congênitas com suas características: COLUNA I – Cardiopatias congênitas; 1. Comunicação interatrial; 2. Comunicação interventricular; 3. Defeito do septo atrioventricular; 4. Persistência do canal arterial; COLUNA II – Características; ( ) Pressão arterial divergente; ( ) Lesão mais frequente nos portadores da trissomia do 21; ( ) sopro sistólico em foco pulmonar; ( ) sopro sistólico regurgitativo; Assinale a alternativa que apresenta a sequência CORRETA.",
+  "alternativas": {
+   "A": "2 1 4 3.",
+   "B": "4 3 1 2.",
+   "C": "1 2 3 4.",
+   "D": "3 1 4 2."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 81,
+  "enunciado": "A abordagem diagnóstica compreende não apenas testes diagnósticos realizados em laboratórios, mas também nos achados da história clínica e exame físico. Saber o quanto estes achados são realmente capazes de detectar corretamente as pessoas com problemas de saúde ou, por outro lado, excluir corretamente as pessoas que não tenham determinado problema de saúde, são desafios cotidianos à prática da atenção primária á saúde. Sobre as propriedades dos testes diagnósticos assinale a alternativa correta:",
+  "alternativas": {
+   "A": "Testes diagnósticos com alta sensibilidade e especificidade confirmam a hipótese diagnóstica independente da prevalência da doença.",
+   "B": "O valor preditivo negativo de um teste diagnóstico é a proporção de testes realmente negativos entre todos os testes negativos.",
+   "C": "Sensibilidade é a capacidade do teste diagnóstico de rastrear a doença em grandes grupos populacionais.",
+   "D": "Especificidade a capacidade do teste diagnóstico de efetuar diagnósticos corretos da presença de doença quando a mesma está presente."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 82,
+  "enunciado": "Maria José, mulher de 49 anos que trabalha como professora, procurou a Unidade Básica de Saúde para consulta porque há 2 dias tem apresentado cefaleia. Ao chegar à recepção recebeu a informação que ela não seria atendida, pois não apresentava doença crônica e o atendimento à demanda espontânea deveria ser realizada na UPA. Qual princípio do SUS não foi observado nesse atendimento? O que diz esse princípio?",
+  "alternativas": {
+   "A": "O princípio da Integralidade, que considera as pessoas como um todo, atendendo a todas as suas necessidades, seja de promoção, prevenção, tratamento ou reabilitação.",
+   "B": "O princípio da Equidade, que prevê que o acesso às ações e serviços deve ser garantido a todas as pessoas, independentemente de sexo, raça, ocupação, ou outras características.",
+   "C": "O princípio da Universalidade, que prevê que o atendimento deve ser garantido a todas as pessoas, em todas as suas necessidades, seja de promoção, prevenção, tratamento ou reabilitação.",
+   "D": "O princípio da Integralidade, que propõe diminuir desigualdades, tratando todas as pessoas de forma igual."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 83,
+  "enunciado": "Marcela é uma estudante de medicina e acompanhou seu avô de 81 anos a uma consulta de rotina. O avô de Marcela é hipertenso, diabético, dislipidêmico e tabagista. Há 3 anos apresentou AVE isquêmico e possui sequela motora em membro superior e inferior esquerdos. Ao final do atendimento, Marcela ficou impressionada com a quantidade de informação que foi passada a eles pelo médico e tentou correlacionar as ações propostas aos níveis de prevenção que aprendeu na aula de Saúde Coletiva. Assinale a alternativa que contém a correta correlação entre a atividade proposta e o nível de prevenção:",
+  "alternativas": {
+   "A": "Uso de antiagregante plaquetário - prevenção secundária.",
+   "B": "Fazer rastreio de câncer de pulmão - prevenção primária.",
+   "C": "Não fazer rastreio de câncer da próstata - prevenção quaternária.",
+   "D": "Orientar alimentação saudável - prevenção terciária."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 84,
+  "enunciado": "A coleta de dados constitui etapa importante da vigilância epidemiológica, e a notificação dos agravos é uma das principais fontes destes dados. Em relação à notificação de agravos à vigilância epidemiológica, assinale a alternativa CORRETA:",
+  "alternativas": {
+   "A": "Para se notificar uma doença com segurança é fundamental aguardar a confirmação diagnóstica.",
+   "B": "A vigilância epidemiológica se restringe a agravos de natureza infecciosa.",
+   "C": "A notificação de doenças pode ser realizada também pelo profissional enfermeiro, não sendo de responsabilidade exclusiva do médico.",
+   "D": "A notificação de agravos que constam da lista do SINAN (Sistema Nacional de Agravos Notificáveis) é voluntária."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 85,
+  "enunciado": "Nas alternativas abaixo estão listados alguns marcos da história do Sistema de Saúde no Brasil. Marque a opção correta:",
+  "alternativas": {
+   "A": "O Programa de Saúde da Família (PSF) nasceu em 1994 e, após 10 anos de existência, já cobria mais da metade da população brasileira.",
+   "B": "A Politica Nacional da Atenção Básica publicada em 2017 abriu a possibilidade de se ter apenas um Agente Comunitário de Saúde por Equipe de Saúde de Família.",
+   "C": "Embora os fundamentos legais do SUS estejam explicitados na constituição de 1988, nosso Sistema de Saúde somente foi regulamentado por uma lei sancionada em 1989.",
+   "D": "Publicado em novembro de 2019, a nova política de Financiamento da Atenção Primária prevê o fortalecimento do PAB fixo como a estratégia de repasse de dinheiro aos municípios."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 86,
+  "enunciado": "Você está em uma Unidade Básica de Saúde quando chega o Sr. José, apresentando agitação leve, tremores moderados e náuseas sem vômitos. Está orientado, relatando que passou a noite acordado. Nega outras queixas. O Sr. José tem história de uso diário de álcool há 5 anos, após falecimento de sua esposa, ingerindo em média 1000ml de aguardente por dia. Relata que está há 36h sem usar álcool. A filha do Sr. José está lhe acompanhando e solicita um remédio para que ele pare de beber. O exame físico do paciente é normal, com exceção dos tremores. Assinale a alternativa que apresenta a conduta inicial mais adequada:",
+  "alternativas": {
+   "A": "Prescrever hidratação venosa com administração de glicose e agendar consulta com psiquiatra.",
+   "B": "Encaminhar para avaliação psiquiátrica de urgência.",
+   "C": "Prescrever dissulfiram sem informar para o paciente, orientando a sua filha administrar o medicamento misturado à comida.",
+   "D": "Prescrever diazepam por via oral. Orientar o paciente e sua família sobre a síndrome de abstinência."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 87,
+  "enunciado": "A dor lombar é uma das queixas mais frequentes da prática do médico generalista. Sobre este tema, assinale a alternativa correta:",
+  "alternativas": {
+   "A": "A radiografia da coluna lombar não está indicada na avaliação inicial da pessoa com suspeita de lombalgia mecânica.",
+   "B": "As lombalgias decorrentes de causas sistêmicas são mais frequentes que as decorrentes de causas mecânicas.",
+   "C": "O uso de corticosteroides injetáveis é indicado nas lombalgias em que não há sinais de compressão de raiz nervosa.",
+   "D": "Nas lombalgias mecânicas, o espasmo da musculatura paravertebral é pouco frequente."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 88,
+  "enunciado": "Os acidentes ofídicos representam sério problema de saúde pública nos países tropicais pela frequência com que ocorrem e pela morbimortalidade que ocasionam. Existem no mundo aproximadamente 3000 espécies de serpentes, das quais de 10 a 14% são consideradas peçonhentas. Assinale a alternativa que contem uma característica de cobra peçonhenta:",
+  "alternativas": {
+   "A": "Cauda afinando lentamente.",
+   "B": "Presença da fosseta loreal.",
+   "C": "Cabeça arredondada.",
+   "D": "Pupilas arredondadas."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 89,
+  "enunciado": "Joana tem 58 anos, é hipertensa, dislipidêmica, diabética do tipo 2 e encontra -se acima do peso. Está há dois anos sem consultar ou fazer qualquer exame, apenas compra sua medicação na farmácia perto de casa. Faz uso de metformina e anlodipina. A pedido da sua filha procurou o médico generalista do centro de saúde perto da sua casa. Após a consulta, o médico pactuou com a paciente um plano de cuidados com várias ações a serem desenvolvidas. Entre as alternativas a seguir, assinale aquela que deveria fazer parte do plano de cuidados da dona Joana:",
+  "alternativas": {
+   "A": "Rastreamento de nefropatia diabética por meio da pesquisa de proteinúria em fita de urinálise.",
+   "B": "Rastreamento de retinopatia diabética por meio da tabela de Snellen.",
+   "C": "Manutenção do anti-hipertensivo utilizado e acréscimo de um diurético.",
+   "D": "Orientar o cuidado com os pés e fazer avaliação da sensibilidade com monofilamento de 10 g."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 90,
+  "enunciado": "Joana tem 58 anos, é hipertensa, dislipidêmica, diabética do tipo 2 e encontra -se acima do peso. Está há dois anos sem consultar ou fazer qualquer exame, apenas compra sua medicação na farmácia perto de casa. Faz uso de metformina e anlodipina. A pedido da sua filha procurou o médico generalista do Centro de Saúde perto da sua casa. Após a consulta, o médico pactuou com a paciente um plano de cuidados com várias ações a serem desenvolvidas. Seis meses depois, Dona Joana retorna a consulta informando o surgimento de parestesias em ambas as mãos. Joana descreve a sensação como “agulhadas” nas mãos. Foi feito o diagnóstico de neuropatia diabética e repactuado o plano de cuidados. Entre as condutas listadas abaixo assinale qual seria a mais adequada:",
+  "alternativas": {
+   "A": "Prescrever anti-inflamatórios não esteróides.",
+   "B": "Orientar o controle glicêmico de forma intensa e orientar que com a normalização da glicemia haverá regressão da neuropatia.",
+   "C": "Prescrever antidepressivo tricíclico começando com doses baixas e titular a dose até melhora da parestesia.",
+   "D": "Fazer a troca da metformina por insulina porque o aparecimento da neuropatia é sinal da falência do tratamento com hipoglicemiante oral."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 91,
+  "enunciado": "A doença ocorre e é resolvida no contexto da família. Conhecer a estrutura da família, sua composição, funções, papéis e como os membros se organizam e interagem entre si e com o ambiente é vital para o planejamento do cuidado. Sobre os instrumentos de abordagem familiar abaixo citados, marque a alternativa CORRETA:",
+  "alternativas": {
+   "A": "O genograma informa sobre a estrutura familiar e sobre o ciclo de vida familiar, mas não permite analisar interações entre os membros da família.",
+   "B": "O genograma deve conter pelo menos quatro gerações, o que permite análises mais precisas dos padrões de repetição.",
+   "C": "O ciclo de vida da família é um esquema de classificação das etapas na organização familiar que independe do tempo. Sua principal utilização se dá quando temos um problema instalado.",
+   "D": "O ecomapa é um diagrama das relações entre a família e a comunidade e ajuda a avaliar os apoios e suportes disponíveis e sua utilização pela família."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 92,
+  "enunciado": "Ao atender um paciente com queixa de cefaleia, o médico generalista deve estar atento à sinais de alarme que podem sinalizar uma maior gravidade do caso. Assinale a alternativa abaixo que NÃO é um sinal de alarme no paciente com cefaleia:",
+  "alternativas": {
+   "A": "Início da dor após 50 anos de idade.",
+   "B": "Cefaleia iniciada após trauma de crânio recente.",
+   "C": "Cefaleia que não melhora com uso diário de analgésico.",
+   "D": "Cefaleia acompanhada de alteração do nível de consciência, mesmo que transitória."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 93,
+  "enunciado": "Homem, 77 anos, hipertenso e diabético, levado ao atendimento de urgência devido crise convulsiva presenciada em domicilio. Sem historia previa de crises convulsivas. Em uso regular de Losartana, Hidroclorotiazida, Metformina e Glibenclamida. Ao ser avaliado, já em período pos -ictal, estabilidade hemodinâmica e dados vitais normais, sem déficits focais. A primeira hipótese diagnostica para causa do evento:",
+  "alternativas": {
+   "A": "AVC",
+   "B": "Lesão expansiva intracraniana",
+   "C": "Hipotensão",
+   "D": "Hipoglicemia"
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 94,
+  "enunciado": "O mundo tem vivido um fenômeno de desinformação sobre as vacinas. Muitas pessoas têm sido influenciadas por informações falsas - fake news - sobre o tema, optando por não vacinar seus filhos ou a si mesmos. Tem sido de fundamental importância às ações que visam informar e esclarecer a população, além da capacitação dos profissionais de saúde. Sobre vacinas, assinale a afirmativa correta:",
+  "alternativas": {
+   "A": "A vacinação contra a febre amarela deve ser feita em moradores de áreas endêmicas ou em pessoas que se deslocarão para essas áreas.",
+   "B": "A vacina tríplice viral deve ser aplicada na gestação para prevenir a síndrome da rubéola congênita.",
+   "C": "A vacinação contra o tétano é recomendada a cada 10 anos, enquanto a soroterapia está indicada em ferimentos graves, independente da situação vacinal.",
+   "D": "A vacina BCG está contraindicada em crianças que possuam menos de 2500g ou menos de 6 meses de idade."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 95,
+  "enunciado": "Um dos instrumentos utilizados como screening de quadros demenciais é o Mini Exame do estado Mental (MEEM). Sobre esse instrumento é correto afirmar:",
+  "alternativas": {
+   "A": "Por se tratar de instrumento validado, o MEEM dispensa avaliações sequenciais.",
+   "B": "O MEEM é pouco utilizado em estudos e ensaios clínicos sobre demência.",
+   "C": "O MEEM tem sua pontuação por escolaridade validada para a população brasileira.",
+   "D": "O MEEM é um teste diagnóstico com boa sensibilidade."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 96,
+  "enunciado": "Homem, 49 anos, refere tosse há três semanas, acompanhada por febre baixa. Retorna hoje à consulta trazendo exame complementar que comprova o diagnóstico de tuberculose pulmonar. Em relação às precauções para controlar e prevenir a transmissão é CORRETO afirmar que:",
+  "alternativas": {
+   "A": "Os contatos domiciliares devem realizar o tratamento da infecção tuberculosa e não precisam ser afastados do paciente.",
+   "B": "As precauções de transmissão podem ser suspensas após 10 dias do início do tratamento específico.",
+   "C": "No Brasil, o risco de infecção e adoecimento por tuberculose entre profissionais da área da saúde é semelhante ao da população geral.",
+   "D": "O profissional de saúde deve usar máscara N95 e oferecer máscara cirúrgica ao paciente."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 97,
+  "enunciado": "No acompanhamento às famílias, um momento delicado para abordagem ocorre quando é necessário propor o tratamento do parceiro em casos de doenças ginecológicas. Em uma paciente com infecção genital, não é necessário o tratamento do parceiro em caso de:",
+  "alternativas": {
+   "A": "Chlamidia trachomatis.",
+   "B": "Gardnerella vaginalis.",
+   "C": "Trichomonas vaginalis.",
+   "D": "Neisseria gonorrhoeae."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 98,
+  "enunciado": "Na puérpera, é comum o abandono da amamentação devido aos problemas enfrentados nos primeiros dias pós parto. Assinale a alternativa que representa uma orientação correta a esta mulher:",
+  "alternativas": {
+   "A": "Manter a amamentação, fazendo o esvaziamento adequado das mamas e o ajuste da posição de mãe e bebê durante a mamada.",
+   "B": "No caso da mastite, iniciar antibióticos e suspender a amamentação até que a infecção esteja controlada.",
+   "C": "Manter os mamilos sempre úmidos para se prevenir lesões, dando preferência à cremes com lanolina.",
+   "D": "Se houver ingurgitamento, fazer compressa de água quente para favorecer a drenagem do leite."
+  },
+  "gabarito": "D",
+  "anulada": false
+ },
+ {
+  "n": 99,
+  "enunciado": "Mulher de 31 anos de idade comparece a primeira consulta de pré -natal. Paciente encontra-se com 26 semanas de gestação e traz resultado de exames solicitados em outro serviço de saúde. O resultado do VDRL é positivo 1:4 e FTA -Abs também encontra - se positivo. A conduta correta é:",
+  "alternativas": {
+   "A": "Repetir VDRL em 2 semanas. Se houver aumento dos títulos indicar penicilina benzatina 2.400.000 IM por 3 semanas, testar e tratar o parceiro",
+   "B": "Tratar com penicilina benzatina 2.400.000 IM por 3 semanas, testar e tratar o parceiro.",
+   "C": "Tratar com penicilina cristalina 5.000.000 EV por 3 semanas, testar e tratar o parceiro.",
+   "D": "Realizar teste rápido no momento da consulta. Se positivo, Tratar com penicilina cristalina 5.000.000 EV por 3 semanas."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 100,
+  "enunciado": "Assinale a alternativa que apresenta o melhor conceito para definir a “ocorrência coletiva de determinada doença que, no decorrer de largo período, acomete grupos humanos distribuídos em espaços delimitados, mantendo sua incidência constante, permitidas variações sazonais”:",
+  "alternativas": {
+   "A": "Epidemia.",
+   "B": "Endemia.",
+   "C": "Pandemia.",
+   "D": "Surto."
+  },
+  "gabarito": "A",
+  "anulada": false
+ }
+]

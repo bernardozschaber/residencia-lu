@@ -1,0 +1,1202 @@
+[
+ {
+  "n": 1,
+  "enunciado": "Paciente com dor intensa no hipocôndrio direito, febre e icterícia. Qual é o diagnóstico mais provável?",
+  "alternativas": {
+   "A": "Colelitíase.",
+   "B": "Colecistite aguda.",
+   "C": "Colangite.",
+   "D": "Pancreatite."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 2,
+  "enunciado": "Homem com história de dor abdominal intensa e imagem de aneurisma da aorta abdominal na tomografia. Qual é a conduta?",
+  "alternativas": {
+   "A": "Observação.",
+   "B": "Intervenção cirúrgica imediata.",
+   "C": "Administração de heparina.",
+   "D": "Administração de antibióticos."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 3,
+  "enunciado": "Paciente apresenta dor em fossa ilíaca direita com febre e anorexia. O exame físico revela dor à descompressão brusca. Qual é o diagnóstico mais provável?",
+  "alternativas": {
+   "A": "Apendicite aguda.",
+   "B": "Colecistite.",
+   "C": "Pancreatite.",
+   "D": "Diverticulite."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 4,
+  "enunciado": "Paciente com diagnóstico de úlcera duodenal complicada apresenta sangramento. Qual é o manejo inicial?",
+  "alternativas": {
+   "A": "Observação.",
+   "B": "Administração de IBP e reposição de volume.",
+   "C": "Cirurgia imediata.",
+   "D": "Antibioticoterapia."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 5,
+  "enunciado": "Homem com histórico de tabagismo apresenta massa abdominal pulsátil. O próximo exame indicado é:",
+  "alternativas": {
+   "A": "Tomografia de abdome.",
+   "B": "Ultrassonografia abdominal.",
+   "C": "Colonoscopia.",
+   "D": "Ressonância magnética."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 6,
+  "enunciado": "Paciente com história de trauma abdominal apresenta dor e instabilidade hemodinâmica. A conduta inicial é:",
+  "alternativas": {
+   "A": "Tomografia de abdome.",
+   "B": "Observação.",
+   "C": "Cirurgia exploradora.",
+   "D": "Drenagem percutânea."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 7,
+  "enunciado": "Mulher com dor em hipocôndrio direito e ultrassonografia que revela cálculos na vesícula biliar sem sinais de inflamação. Qual é o próximo passo?",
+  "alternativas": {
+   "A": "Colecistectomia eletiva.",
+   "B": "Antibióticos.",
+   "C": "Colecistectomia de urgência.",
+   "D": "Nenhuma intervenção."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 8,
+  "enunciado": "Paciente com dor intensa no quadrante inferior direito e diagnóstico de apendicite é tratado com apendicectomia. Qual é a complicação mais comum?",
+  "alternativas": {
+   "A": "Infecção de ferida cirúrgica.",
+   "B": "Peritonite.",
+   "C": "Fístula entérica.",
+   "D": "Obstrução intestinal."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 9,
+  "enunciado": "Homem de 50 anos com história de úlcera péptica apresenta dor súbita e intensa em epigástrio. Qual é o diagnóstico mais provável?",
+  "alternativas": {
+   "A": "Peritonite bacteriana.",
+   "B": "Perfuração de úlcera.",
+   "C": "Pancreatite aguda.",
+   "D": "Infarto mesentérico."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 10,
+  "enunciado": "Paciente com icterícia obstrutiva é diagnosticado com colangiocarcinoma. Qual é a abordagem mais indicada?",
+  "alternativas": {
+   "A": "Quimioterapia.",
+   "B": "Ressecção cirúrgica.",
+   "C": "Observação.",
+   "D": "Radioterapia."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 11,
+  "enunciado": "A fase de resolução da inflamação envolve a liberação de mediadores específicos para limitar o processo inflamatório e promover a cicatrização. Qual é o papel das resolvinas nesse processo?",
+  "alternativas": {
+   "A": "Estimular a produção de prostaglandinas.",
+   "B": "Promover a quimiotaxia de neutrófilos.",
+   "C": "Limitar a infiltração de leucócitos e promover a resolução da inflamação.",
+   "D": "Induzir a vasodilatação e aumentar a permeabilidade vascular."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 12,
+  "enunciado": "Na cirurgia de Whipple (pancreatoduodenectomia), quais estruturas são comumente removidas?",
+  "alternativas": {
+   "A": "Cabeça do pâncreas, duodeno, vesícula biliar e uma parte do estômago.",
+   "B": "Corpo e cauda do pâncreas, baço e duodeno.",
+   "C": "Vesícula biliar, fígado e parte do jejuno.",
+   "D": "Cabeça e cauda do pâncreas, duodeno e vesícula biliar."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 13,
+  "enunciado": "Paciente apresenta dor intensa no quadrante inferior esquerdo do abdome e febre. A tomografia revela inflamação do cólon sigmoide. Qual é o diagnóstico mais provável?",
+  "alternativas": {
+   "A": "Diverticulite.",
+   "B": "Apendicite.",
+   "C": "Colecistite.",
+   "D": "Pancreatite."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 14,
+  "enunciado": "Homem de 65 anos com queixa de disfagia progressiva é diagnosticado com carcinoma esofágico. Qual é o tipo histológico mais comum em pacientes com histórico de tabagismo e etilismo?",
+  "alternativas": {
+   "A": "Carcinoma de pequenas células.",
+   "B": "Adenocarcinoma.",
+   "C": "Carcinoma espinocelular.",
+   "D": "Linfoma de Hodgkin."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 15,
+  "enunciado": "Paciente com dor súbita e intensa no epigástrio, acompanhada de rigidez abdominal. A tomografia revela ar livre na cavidade abdominal. Qual é a causa mais provável?",
+  "alternativas": {
+   "A": "Perfuração de úlcera péptica.",
+   "B": "Pancreatite aguda.",
+   "C": "Ruptura de aneurisma abdominal.",
+   "D": "Obstrução intestinal."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 16,
+  "enunciado": "No manejo da sepse abdominal, quais são as principais diretrizes para o controle de foco e suporte hemodinâmico inicial?",
+  "alternativas": {
+   "A": "Apenas a administração de antibióticos de amplo espectro.",
+   "B": "Drenagem do foco infeccioso e controle de fluidos e vasopressores conforme necessário.",
+   "C": "Cirurgia eletiva após estabilização do paciente.",
+   "D": "Exclusivamente antibioticoterapia sem intervenção cirúrgica."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 17,
+  "enunciado": "Paciente com história de doença de Crohn apresenta dor abdominal intensa, febre e sinais de peritonite. Qual é a complicação mais provável?",
+  "alternativas": {
+   "A": "Perfuração intestinal.",
+   "B": "Apendicite.",
+   "C": "Colite pseudomembranosa.",
+   "D": "Isquemia mesentérica."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 18,
+  "enunciado": "Homem de 70 anos apresenta sangramento retal intenso e hipotensão. A colonoscopia revela um divertículo sangrante. Qual é a conduta inicial mais indicada?",
+  "alternativas": {
+   "A": "Ressecção de segmento intestinal.",
+   "B": "Colonoscopia terapêutica com hemostasia.",
+   "C": "Administração de antibióticos profiláticos.",
+   "D": "Observação clínica."
+  },
+  "gabarito": null,
+  "anulada": true
+ },
+ {
+  "n": 19,
+  "enunciado": "Paciente com colecistite aguda calculosa é submetido à colecistectomia. Qual das seguintes complicações é mais comumente associada ao procedimento?",
+  "alternativas": {
+   "A": "Lesão de ducto biliar.",
+   "B": "Fístula enterocutânea.",
+   "C": "Hemorragia retroperitoneal.",
+   "D": "Isquemia mesentérica."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 20,
+  "enunciado": "Homem com histórico de etilismo crônico apresenta hematêmese e hipotensão. A endoscopia revela varizes esofágicas. Qual é a primeira medida terapêutica?",
+  "alternativas": {
+   "A": "Ligadura elástica das varizes.",
+   "B": "Administração de IBP intravenoso.",
+   "C": "Radioterapia.",
+   "D": "Ressecção esofágica."
+  },
+  "gabarito": null,
+  "anulada": true
+ },
+ {
+  "n": 21,
+  "enunciado": "Na insuficiência cardíaca com fração de ejeção reduzida, qual é o papel dos Inibidores da Enzima Conversora de Angiotensina (IECA) no remodelamento cardíaco?",
+  "alternativas": {
+   "A": "IECA promovem vasoconstrição, aumentando a pressão arterial.",
+   "B": "IECA reduzem o volume de ejeção do ventrículo.",
+   "C": "IECA diminuem a sobrecarga de pressão e o remodelamento ventricular, melhorando a função cardíaca.",
+   "D": "IECA aumentam a resistência vascular periférica, reduzindo o retorno venoso."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 22,
+  "enunciado": "Em pacientes com diabetes mellitus tipo 2, qual é o mecanismo de ação dos inibidores da SGLT2 e sua principal vantagem terapêutica?",
+  "alternativas": {
+   "A": "Aumentam a secreção de insulina, melhorando a glicose pós-prandial.",
+   "B": "Diminuem a reabsorção de glicose nos túbulos renais, promovendo perda de glicose na urina.",
+   "C": "Inibem a produção hepática de glicose, diminuindo a glicemia de jejum.",
+   "D": "Aumentam a sensibilidade à insulina no músculo esquelético."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 23,
+  "enunciado": "Homem de 65 anos apresenta dor torácica intensa irradiando para o braço esquerdo, sudorese e náuseas. O ECG mostra elevação do segmento ST. Qual é o diagnóstico mais provável?",
+  "alternativas": {
+   "A": "Angina estável.",
+   "B": "Infarto agudo do miocárdio.",
+   "C": "Pericardite aguda.",
+   "D": "Dissecção aórtica."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 24,
+  "enunciado": "Paciente com insuficiência renal crônica apresenta anemia normocítica e normocrômica. Qual é a causa mais comum dessa anemia?",
+  "alternativas": {
+   "A": "Deficiência de ferro.",
+   "B": "Deficiência de vitamina B12.",
+   "C": "Deficiência de eritropoetina.",
+   "D": "Hemólise."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 25,
+  "enunciado": "Uma mulher de 50 anos apresenta dor em joelho e quadril, rigidez matinal que dura cerca de 30 minutos nódulos em pequenas articulações das mãos. Qual é o diagnóstico mais provável?",
+  "alternativas": {
+   "A": "Artrite reumatoide.",
+   "B": "Osteoartrite.",
+   "C": "Gota.",
+   "D": "Lúpus eritematoso sistêmico."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 26,
+  "enunciado": "No tratamento de pneumonia adquirida na comunidade em adultos hospitalizados, quais são os fatores de risco que indicam a necessidade de cobertura para Pseudomonas aeruginosa?",
+  "alternativas": {
+   "A": "Presença de comorbidades como diabetes e hipertensão.",
+   "B": "História recente de uso de antibióticos e hospitalizações.",
+   "C": "Idade acima de 50 anos.",
+   "D": "Síndrome gripal associada."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 27,
+  "enunciado": "Um homem de 70 anos com histórico de hipertensão e diabetes é diagnosticado com insuficiência cardíaca congestiva. Qual das seguintes classes de medicamentos é fundamental para melhorar o prognóstico desses pacientes?",
+  "alternativas": {
+   "A": "Diuréticos de alça.",
+   "B": "Betabloqueadores.",
+   "C": "Anticoagulantes.",
+   "D": "Anti-inflamatórios não esteroidais."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 28,
+  "enunciado": "Paciente com Doença Pulmonar Obstrutiva Crônica (DPOC) apresenta dispneia e sibilância ao esforço. Qual é o tratamento de escolha para manejo sintomático?",
+  "alternativas": {
+   "A": "Oxigenoterapia contínua.",
+   "B": "Corticoides orais de manutenção.",
+   "C": "Broncodilatadores de longa ação.",
+   "D": "Antibióticos profiláticos."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 29,
+  "enunciado": "Uma mulher de 60 anos, tabagista, apresenta tosse persistente e perda de peso. A tomografia computadorizada de tórax revela lesão de 3 cm no lobo superior direito. Qual é o próximo passo para o diagnóstico?",
+  "alternativas": {
+   "A": "Radiografia de tórax.",
+   "B": "Broncoscopia com biópsia.",
+   "C": "Lavado broncoalveolar.",
+   "D": "Observação e controle de sintomas."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 30,
+  "enunciado": "Homem de 50 anos apresenta febre, tosse produtiva e dor torácica. A radiografia de tórax mostra consolidação no lobo inferior esquerdo. Qual é o tratamento empírico inicial mais indicado?",
+  "alternativas": {
+   "A": "Antibióticos de amplo espectro.",
+   "B": "Broncodilatadores.",
+   "C": "Corticoides inalatórios.",
+   "D": "Observação clínica."
+  },
+  "gabarito": null,
+  "anulada": true
+ },
+ {
+  "n": 31,
+  "enunciado": "No contexto da Insuficiência Renal Crônica (IRC), como a hiperparatireoidismo secundário se desenvolve e quais são as consequências ósseas associadas?",
+  "alternativas": {
+   "A": "Aumento da absorção de cálcio e desenvolvimento de osteopetrose.",
+   "B": "Acúmulo de fosfato e deficiência de vitamina D, levando a osteíte fibrosa cística.",
+   "C": "Excesso de cálcio no sangue, resultando em calcificação vascular.",
+   "D": "Produção aumentada de eritropoetina, promovendo anemia."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 32,
+  "enunciado": "Paciente de 55 anos com diagnóstico de fibrilação atrial crônica é indicado para uso de anticoagulante oral. Qual exame de acompanhamento é necessário para ajustar a dose?",
+  "alternativas": {
+   "A": "Hemograma completo.",
+   "B": "Tempo de protrombina (TP/INR).",
+   "C": "Eletrocardiograma (ECG).",
+   "D": "Creatinina sérica."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 33,
+  "enunciado": "Uma mulher de 45 anos com histórico de alcoolismo apresenta confusão mental e ataxia. Qual é a deficiência de vitamina mais provável?",
+  "alternativas": {
+   "A": "Vitamina B1 (tiamina).",
+   "B": "Vitamina B12.",
+   "C": "Ácido fólico.",
+   "D": "Vitamina D."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 34,
+  "enunciado": "Homem de 70 anos, tabagista apresenta perda de peso e dor torácica. A tomografia revela massa no mediastino. Qual é a etiologia mais provável?",
+  "alternativas": {
+   "A": "Tuberculose.",
+   "B": "Neoplasia pulmonar.",
+   "C": "Sarcoidose.",
+   "D": "Pneumonia."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 35,
+  "enunciado": "Um paciente com DPOC avançada apresenta dispneia aos mínimos esforços. Qual é o tratamento indicado para prolongar a sobrevida em pacientes com hipoxemia crônica?",
+  "alternativas": {
+   "A": "Broncodilatadores de longa ação.",
+   "B": "Oxigenoterapia domiciliar de longa duração.",
+   "C": "Corticoides inalatórios.",
+   "D": "Antibióticos profiláticos."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 36,
+  "enunciado": "Na hepatite C crônica, qual é o papel do tratamento antiviral direto em comparação aos tratamentos convencionais, e qual é seu principal benefício?",
+  "alternativas": {
+   "A": "Aumentar a carga viral do HCV para desenvolver imunidade.",
+   "B": "Curar a infecção em altas taxas e reduzir a progressão para cirrose e carcinoma hepatocelular.",
+   "C": "Reduzir temporariamente os sintomas sem alterar a replicação viral.",
+   "D": "Substituir o interferon peguilado sem necessidade de acompanhamento."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 37,
+  "enunciado": "Paciente com diagnóstico de lúpus eritematoso sistémico apresenta febre, anemia e lesões renais. Qual exame é fundamental para avaliar o comprometimento renal?",
+  "alternativas": {
+   "A": "Biópsia renal.",
+   "B": "Eletrocardiograma.",
+   "C": "Tomografia computadorizada.",
+   "D": "Espirometria."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 38,
+  "enunciado": "Um homem de 40 anos é diagnosticado com hipertensão renovascular. Qual é o exame de imagem de escolha para investigar a etiologia?",
+  "alternativas": {
+   "A": "Radiografia simples de abdome.",
+   "B": "Doppler de artérias renais.",
+   "C": "Cintilografia renal.",
+   "D": "Ultrassonografia abdominal simples."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 39,
+  "enunciado": "Uma mulher de 65 anos com osteoporose é indicada para iniciar bifosfonatos. Qual é o principal efeito adverso associado a longo prazo com esse tratamento?",
+  "alternativas": {
+   "A": "Hipercalcemia.",
+   "B": "Fraturas atípicas de fêmur.",
+   "C": "Aumento da densidade óssea em membros superiores.",
+   "D": "Redução da massa muscular."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 40,
+  "enunciado": "Homem de 60 anos com história de alcoolismo crônico apresenta confusão mental e tremores. Qual é a principal suspeita diagnóstica?",
+  "alternativas": {
+   "A": "Doença de Alzheimer.",
+   "B": "Encefalopatia hepática.",
+   "C": "Síndrome de Korsakoff.",
+   "D": "Transtorno de ansiedade."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 41,
+  "enunciado": "No manejo da pré-eclâmpsia, qual é o mecanismo de ação do sulfato de magnésio e seu papel na prevenção de complicações?",
+  "alternativas": {
+   "A": "Vasodilatação periférica para reduzir a pressão arterial.",
+   "B": "Aumento da diurese para reduzir o edema.",
+   "C": "Bloqueio da atividade neuromuscular para prevenir convulsões.",
+   "D": "Redução da produção de angiotensina II."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 42,
+  "enunciado": "Qual é o papel do ácido fólico no pré -natal, e quais são os benefícios de sua suplementação antes da concepção?",
+  "alternativas": {
+   "A": "Aumentar a produção de células vermelhas para prevenir anemia gestacional.",
+   "B": "Diminuir o risco de malformações cardíacas congênitas.",
+   "C": "Prevenir defeitos do tubo neural, como espinha bífida.",
+   "D": "Reduzir o risco de parto prematuro."
+  },
+  "gabarito": null,
+  "anulada": true
+ },
+ {
+  "n": 43,
+  "enunciado": "Uma gestante com 36 semanas apresenta prurido generalizado, principalmente em mãos e pés. O diagnóstico mais provável é:",
+  "alternativas": {
+   "A": "Colestase intra-hepática da gravidez.",
+   "B": "Pré-eclâmpsia.",
+   "C": "Infecção por estreptococo do grupo B.",
+   "D": "Hipertireoidismo."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 44,
+  "enunciado": "Paciente de 30 anos apresenta dor pélvica crônica e dismenorreia intensa. A laparoscopia revela presença de implantes endometriais no peritônio. Qual é o diagnóstico?",
+  "alternativas": {
+   "A": "Miomatose uterina.",
+   "B": "Adenomiose.",
+   "C": "Endometriose.",
+   "D": "Síndrome dos ovários policísticos."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 45,
+  "enunciado": "Uma mulher com 28 semanas de gestação apresenta pressão arterial elevada e proteinúria. Qual é o diagnóstico mais provável?",
+  "alternativas": {
+   "A": "Hipertensão gestacional.",
+   "B": "Pré-eclâmpsia.",
+   "C": "Eclâmpsia.",
+   "D": "Síndrome HELLP."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 46,
+  "enunciado": "Na hemorragia pós-parto (HPP), quais são as quatro principais causas, conhecidas como os \"4 Ts\", e como cada uma contribui para a condição?",
+  "alternativas": {
+   "A": "Tecido, Tônus, Trombina e Trauma; cada uma representa um fator que pode contribuir para a perda excessiva de sangue.",
+   "B": "Tônus, Trombina, Trauma e Transfusão; todos os fatores estão relacionados à coagulação.",
+   "C": "Trauma, Trombina, Tecido e Transfusão; indicam a necessidade de intervenção cirúrgica imediata.",
+   "D": "Tônus, Tecido, Trombo e Tireoide; cada fator está relacionado a complicações hormonais."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 47,
+  "enunciado": "Uma paciente apresenta -se com sangramento vaginal anormal e dor pélvica. A ultrassonografia revela espessamento endometrial. Qual é o diagnóstico inicial mais provável?",
+  "alternativas": {
+   "A": "Endometriose.",
+   "B": "Hiperplasia endometrial.",
+   "C": "Miomatose uterina.",
+   "D": "Adenomiose."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 48,
+  "enunciado": "Mulher de 32 anos com diagnóstico de síndrome dos ovários policísticos apresenta hirsutismo e ciclos menstruais irregulares. Qual é a primeira linha de tratamento recomendada?",
+  "alternativas": {
+   "A": "Anticoncepcionais orais combinados.",
+   "B": "Terapia com corticosteroides.",
+   "C": "Histerectomia.",
+   "D": "Antibióticos de amplo espectro."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 49,
+  "enunciado": "Uma paciente apresenta candidíase vaginal recorrente. Qual é o tratamento de manutenção recomendado para reduzir as recorrências?",
+  "alternativas": {
+   "A": "Antifúngico tópico diário.",
+   "B": "Antifúngico oral semanal.",
+   "C": "Antibiótico profilático mensal.",
+   "D": "Lavagem vaginal frequente."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 50,
+  "enunciado": "Gestante de 12 semanas apresenta sorologia p ositiva para toxoplasmose. Qual é o próximo passo mais indicado para avaliar a infecção fetal?",
+  "alternativas": {
+   "A": "Realizar amniocentese para análise do líquido amniótico.",
+   "B": "Iniciar tratamento antibiótico profilático.",
+   "C": "Suspender qualquer intervenção.",
+   "D": "Repetir a sorologia no terceiro trimestre."
+  },
+  "gabarito": null,
+  "anulada": true
+ },
+ {
+  "n": 51,
+  "enunciado": "Na síndrome HELLP, quais são as manifestações clínicas e laboratoriais típicas, e como cada uma contribui para o diagnóstico?",
+  "alternativas": {
+   "A": "Hiperbilirrubinemia, elevação da creatinina e leucocitose; indicam insuficiência hepática.",
+   "B": "Hemólise, elevação de enzimas hepáticas e plaquetopenia; cada um dos componentes reflete uma das letras do acrônimo.",
+   "C": "Hipoglicemia, elevação da proteína C reativa e leucocitose; representam inflamação e infecção.",
+   "D": "Hematúria, elevação do cálcio sérico e plaquetas elevadas; indicam alteração na coagulação."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 52,
+  "enunciado": "Uma mulher de 25 anos, grávida de 28 semanas, apresenta glicemia elevada em jejum. Qual teste adicional é indicado para confirmação de diabetes gestacional?",
+  "alternativas": {
+   "A": "Teste de tolerância à glicose oral com 75 g de glicose.",
+   "B": "Hemoglobina glicada.",
+   "C": "Exame de urina.",
+   "D": "Ultrassonografia fetal."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 53,
+  "enunciado": "Paciente com história de hipertensão arterial crônica é diagnosticada com pré-eclâmpsia. Qual é a complicação mais temida associada a essa condição?",
+  "alternativas": {
+   "A": "Diabetes gestacional.",
+   "B": "Eclampsia.",
+   "C": "Hipotireoidismo.",
+   "D": "Anemia."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 54,
+  "enunciado": "Gestante com 32 semanas de gestação apresenta líquido amniótico reduzido e restrição de crescimento fetal. Qual é o termo para essa condição?",
+  "alternativas": {
+   "A": "Oligoidrâmnio.",
+   "B": "Polidrâmnio.",
+   "C": "Anidramnia.",
+   "D": "Corioamnionite."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 55,
+  "enunciado": "Uma paciente de 29 anos com diagnóstico de endometriose apresenta dor intensa e infertilidade. Qual é o tratamento inicial recomendado?",
+  "alternativas": {
+   "A": "Terapia hormonal com anticoncepcional oral.",
+   "B": "Antibiótico profilático.",
+   "C": "Cirurgia exploradora imediata.",
+   "D": "Histerectomia."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 56,
+  "enunciado": "Qual é a principal diferença entre placenta prévia e descolamento prematuro de placenta, considerando a apresentação clínica e o manejo?",
+  "alternativas": {
+   "A": "Placenta prévia causa dor intensa, enquanto descolamento não causa dor.",
+   "B": "Descolamento prematuro está associado a sangramento doloroso, enquanto placenta prévia causa sangramento indolor.",
+   "C": "Placenta prévia requer parto imediato, enquanto descolamento é manejado de forma expectante.",
+   "D": "Descolamento prematuro é indolor e sem risco para o feto."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 57,
+  "enunciado": "Uma mulher de 33 anos apresenta carcinoma de colo uterino em estágio inicial. Qual é o tratamento de escolha para preservar a fertilidade?",
+  "alternativas": {
+   "A": "Histerectomia radical.",
+   "B": "Conização do colo uterino.",
+   "C": "Radioterapia pélvica.",
+   "D": "Quimioterapia exclusiva."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 58,
+  "enunciado": "Gestante de 30 semanas com sangramento vaginal e dor uterina é diagnosticada com descolamento prematuro de placenta. Qual é o próximo passo no manejo?",
+  "alternativas": {
+   "A": "Aguardar o início do trabalho de parto espontâneo.",
+   "B": "Administração de corticoides e considerar parto imediato.",
+   "C": "Iniciar antibióticos profiláticos.",
+   "D": "Realizar cesárea de urgência sem considerar idade gestacional."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 59,
+  "enunciado": "Paciente de 24 anos apresenta corrimento vaginal e prurido. O exame microscópico revela tricomoníase. Qual é o tratamento indicado?",
+  "alternativas": {
+   "A": "Antifúngico oral.",
+   "B": "Metronidazol.",
+   "C": "Antibiótico tópico.",
+   "D": "Antivirais."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 60,
+  "enunciado": "Uma mulher de 50 anos apresenta fogachos e sintomas de menopausa. Qual é o tratamento não hormonal recomendado para aliviar os sintomas?",
+  "alternativas": {
+   "A": "Estrogênios tópicos.",
+   "B": "Inibidores Seletivos de Recaptação de Serotonina (ISRS).",
+   "C": "Progesterona oral.",
+   "D": "Terapia com testosterona."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 61,
+  "enunciado": "Na avaliação de um programa de vacinação em massa, qual é o papel dos indicadores de cobertura vacinal e como eles influenciam a política de saúde pública?",
+  "alternativas": {
+   "A": "Medem a eficiência administrativa sem influenciar a política de saúde pública.",
+   "B": "Indicam a proporção da população imunizada, auxiliando na identificação de áreas com baixa cobertura para intervenções.",
+   "C": "Avaliam a satisfação da população com o sistema de saúde.",
+   "D": "Monitoram exclusivamente os custos operacionais."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 62,
+  "enunciado": "Qual é a diferença entre as ações de prevenção primária, secundária e terciária no controle de doenças crônicas?",
+  "alternativas": {
+   "A": "Prevenção primária visa o tratamento de casos avançados; secundária, o diagnóstico precoce; e terciária, a promoção de saúde.",
+   "B": "Prevenção primária evita a ocorrência da doença; secundária detecta precocemente; e terciária reduz complicações.",
+   "C": "Prevenção primária foca em tratamento hospitalar; secundária em reabilitação; e terciária em diagnóstico laboratorial.",
+   "D": "Todas as fases visam exclusivamente a promoção de saúde sem diagnóstico."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 63,
+  "enunciado": "Uma paciente com histórico de tabagismo é diagnosticada com câncer de pulmão. Em qual nível de prevenção a cessação do tabagismo está incluída?",
+  "alternativas": {
+   "A": "Prevenção primária.",
+   "B": "Prevenção secundária.",
+   "C": "Prevenção terciária.",
+   "D": "Prevenção quaternária."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 64,
+  "enunciado": "Em relação aos estudos epidemiológicos, qual é a principal vantagem de um estudo de coorte?",
+  "alternativas": {
+   "A": "Permite determinar a prevalência de doenças.",
+   "B": "Avalia a relação causal entre fatores de risco e o desenvolvimento de doenças.",
+   "C": "É o mais econômico entre os estudos epidemiológicos.",
+   "D": "Avalia o efeito de tratamento em ensaios clínicos."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 65,
+  "enunciado": "O uso excessivo de exames de rastreamento em pacientes sem sintomas, que pode levar a danos e tratamentos desnecessários, refere-se a qual conceito?",
+  "alternativas": {
+   "A": "Prevenção secundária.",
+   "B": "Prevenção quaternária.",
+   "C": "Prevenção terciária.",
+   "D": "Promoção da saúde."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 66,
+  "enunciado": "Em saúde pública, qual é a importância dos indicadores de morbidade e mortalidade para o planejamento de ações e políticas de saúde?",
+  "alternativas": {
+   "A": "Servem apenas para avaliação econômica de programas.",
+   "B": "Permitem identificar as principais causas de adoecimento e morte, orientando ações de prevenção e controle.",
+   "C": "Avaliam exclusivamente a qualidade dos serviços hospitalares.",
+   "D": "Indicadores de morbidade são dispensáveis para planejamento."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 67,
+  "enunciado": "No contexto das doenças crônicas não transmissíveis, qual é o principal objetivo das ações de promoção de saúde?",
+  "alternativas": {
+   "A": "Reduzir a incidência de doenças infecciosas.",
+   "B": "Aumentar a prevalência de condições crônicas para controle populacional.",
+   "C": "Melhorar o estilo de vida e reduzir os fatores de risco para doenças crônicas.",
+   "D": "Promover o uso de medicamentos de forma generalizada."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 68,
+  "enunciado": "Qual é a característica principal de um ensaio clínico randomizado?",
+  "alternativas": {
+   "A": "Avaliar dados de prevalência.",
+   "B": "Selecionar participantes baseados em exposição e desfecho.",
+   "C": "Dividir aleatoriamente os participantes em grupos para avaliar a eficácia de uma intervenção.",
+   "D": "Registrar apenas dados de pacientes hospitalizados."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 69,
+  "enunciado": "Na vigilância epidemiológica, qual é o principal objetivo do sistema de notificação compulsória de doenças?",
+  "alternativas": {
+   "A": "Coletar dados exclusivamente para estudos acadêmicos.",
+   "B": "Identificar e controlar rapidamente surtos e epidemias de doenças de interesse público.",
+   "C": "Registrar apenas casos graves que necessitem de internação.",
+   "D": "Avaliar o atendimento hospitalar."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 70,
+  "enunciado": "O conceito de \"determinantes sociais da saúde\" inclui fatores como:",
+  "alternativas": {
+   "A": "Condições econômicas, ambientais e sociais que influenciam a saúde das pessoas.",
+   "B": "Exclusivamente hábitos individuais, como dieta e atividade física.",
+   "C": "Apenas a genética da população.",
+   "D": "Fatores biológicos isolados."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 71,
+  "enunciado": "Em epidemiologia, qual é a diferença entre Risco Relativo (RR) e Odds Ratio (OR), e em quais estudos cada um é mais comumente utilizado?",
+  "alternativas": {
+   "A": "O RR é usado para estudos de coorte, enquanto o OR é utilizado em estudos de caso controle.",
+   "B": "Ambos são aplicáveis apenas em estudos transversais.",
+   "C": "O OR é utilizado para medir a prevalência de doenças, enquanto o RR mede a incidência.",
+   "D": "Ambos são aplicáveis exclusivamente em estudos de intervenção."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 72,
+  "enunciado": "Qual é a principal finalidade de um programa de rastreamento de câncer de colo do útero?",
+  "alternativas": {
+   "A": "Detectar câncer em estágio avançado.",
+   "B": "Reduzir a incidência e a mortalidade por meio da detecção precoce de lesões precursoras.",
+   "C": "Tratar lesões infecciosas sem relação com câncer.",
+   "D": "Avaliar a resposta a tratamentos oncológicos."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 73,
+  "enunciado": "Em uma população exposta a um fator de risco específico, o que significa um risco atribuível elevado?",
+  "alternativas": {
+   "A": "Que o fator de risco tem pouca influência na população.",
+   "B": "Que uma grande proporção dos casos de doença pode ser evitada pela remoção do fator de risco.",
+   "C": "Que a doença é exclusivamente causada por esse fator.",
+   "D": "Que o fator de risco não está associado à doença."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 74,
+  "enunciado": "Na formulação de uma política de saúde, qual é o papel das análises de custo efetividade?",
+  "alternativas": {
+   "A": "Determinar quais tratamentos são mais lucrativos.",
+   "B": "Avaliar o impacto econômico e a eficácia de intervenções para otimizar recursos.",
+   "C": "Medir a satisfação do paciente com o tratamento recebido.",
+   "D": "Promover o uso indiscriminado de novas tecnologias."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 75,
+  "enunciado": "Em um programa de controle de doenças infecciosas, qual é o objetivo principal da quarentena?",
+  "alternativas": {
+   "A": "Promover a imunização ativa da população exposta.",
+   "B": "Isolar e monitorar indivíduos que foram expostos ao patógeno para evitar a propagação da infecção.",
+   "C": "Diagnosticar pacientes já sintomáticos.",
+   "D": "Aumentar a taxa de mortalidade da doença."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 76,
+  "enunciado": "Quais são as principais características de um sistema de vigilância epidemiológica eficiente e como ele contribui para o controle de surtos?",
+  "alternativas": {
+   "A": "Um sistema de vigilância eficiente depende exclusivamente de coleta passiva de dados, sem ações preventivas.",
+   "B": "Deve incluir coleta de dados em tempo real, resposta rápida a surtos e análise contínua de informações para prevenção e controle.",
+   "C": "Foca apenas na notificação de doenças infecciosas em hospitais, sem abrangência na comunidade.",
+   "D": "É composto exclusivamente por ações de intervenção durante surtos."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 77,
+  "enunciado": "No contexto da promoção de saúde, qual é o papel das ações intersetoriais?",
+  "alternativas": {
+   "A": "Isolar as ações de saúde em setores específicos, como hospitais.",
+   "B": "Coordenar ações entre diversos setores (saúde, educação, trabalho) para abordar os determinantes sociais da saúde.",
+   "C": "Concentrar os recursos exclusivamente em tratamento médico.",
+   "D": "Evitar a participação de setores fora do sistema de saúde."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 78,
+  "enunciado": "Um estudo revela que 90% dos casos de uma doença estão concentrados em uma área geográfica específica. Qual é o termo epidemiológico utilizado para descrever essa situação?",
+  "alternativas": {
+   "A": "Endemia.",
+   "B": "Epidemia.",
+   "C": "Pandemia.",
+   "D": "Surto."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 79,
+  "enunciado": "Em qual situação é recomendada a vacinação de bloqueio?",
+  "alternativas": {
+   "A": "Em resposta a um surto de uma doença evitável por vacina, para impedir a propagação.",
+   "B": "Em campanhas de vacinação de rotina em todo o país.",
+   "C": "Exclusivamente em crianças menores de 5 anos.",
+   "D": "Para controle de doenças não transmissíveis."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 80,
+  "enunciado": "Qual é o objetivo principal das ações de prevenção quaternária?",
+  "alternativas": {
+   "A": "Promover a medicalização excessiva para prevenção de doenças.",
+   "B": "Evitar intervenções desnecessárias e proteger o paciente de danos relacionados ao excesso de exames e tratamentos.",
+   "C": "Focar apenas em intervenções farmacológicas preventivas.",
+   "D": "Introduzir novos medicamentos sem estudos adicionais."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 81,
+  "enunciado": "Na avaliação da desnutrição infantil, quais são os principais indicadores antropométricos utilizados, e como cada um contribui para o diagnóstico?",
+  "alternativas": {
+   "A": "Peso e altura apenas, sem comparação com referências de crescimento.",
+   "B": "Peso para a idade, altura para a idade e índice de massa corporal, que indicam desnutrição aguda, crônica e obesidade.",
+   "C": "Altura para a idade exclusivamente, desconsiderando o peso.",
+   "D": "Medidas de perímetro cefálico e envergadura dos braços."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 82,
+  "enunciado": "Quais são os critérios clínicos para diagnóstico de sepse neonatal, e qual é a importância de sua identificação precoce?",
+  "alternativas": {
+   "A": "Febre, taquicardia e irritabilidade, com baixa importância clínica.",
+   "B": "Hipotermia, letargia e apneia, indicando necessidade de tratamento imediato devido ao risco de complicações graves.",
+   "C": "Tosse, febre e dor de garganta, indicando infecção leve.",
+   "D": "Úlceras na boca e diarreia, que sugerem doenças virais."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 83,
+  "enunciado": "Uma criança apresenta febre alta e súbita, lesões na boca e erupção vesicular nas mãos e nos pés. Qual é o diagnóstico mais provável?",
+  "alternativas": {
+   "A": "Varicela.",
+   "B": "Doença mão-pé-boca.",
+   "C": "Escarlatina.",
+   "D": "Mononucleose infecciosa."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 84,
+  "enunciado": "Criança de 3 anos com história de diarreia crônica e distensão abdominal é diagnosticada com má absorção. Qual exame é indicado para diagnóstico de doença celíaca?",
+  "alternativas": {
+   "A": "Radiografia de abdome.",
+   "B": "Teste de intolerância à lactose.",
+   "C": "Dosagem de anticorpos anti-transglutaminase.",
+   "D": "Ultrassonografia abdominal."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 85,
+  "enunciado": "Um recém-nascido com gemência e dificuldade respiratória é diagnosticado com síndrome do desconforto respiratório neonatal. Qual é o tratamento inicial mais indicado?",
+  "alternativas": {
+   "A": "Administração de surfactante exógeno.",
+   "B": "Uso de antibióticos profiláticos.",
+   "C": "Ventilação não invasiva apenas.",
+   "D": "Nutrição parenteral imediata."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 86,
+  "enunciado": "No manejo da asma em crianças, quais são os principais fatores de risco para exacerbações graves e como o tratamento profilático pode prevenir crises?",
+  "alternativas": {
+   "A": "Fatores de risco incluem apenas infecções virais; o tratamento profilático não é recomendado.",
+   "B": "História de asma grave, exposição a alérgenos e infecções respiratórias; o tratamento profilático com corticoides inalatórios reduz exacerbações.",
+   "C": "Apenas fatores ambientais; o uso de broncodilatadores de ação curta previne crises.",
+   "D": "Exposição ao tabagismo passivo apenas; o tratamento profilático com corticoides sistêmicos é essencial."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 87,
+  "enunciado": "Uma criança de 2 anos apresenta febre alta e convulsão febril. Qual é a conduta inicial mais apropriada?",
+  "alternativas": {
+   "A": "Administrar antitérmico e monitorar.",
+   "B": "Iniciar anticonvulsivante de longo prazo.",
+   "C": "Indicar punção lombar imediata.",
+   "D": "Realizar tomografia de crânio de emergência."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 88,
+  "enunciado": "Qual é a vacina indicada ao nascimento para prevenção de tuberculose em áreas de alta prevalência?",
+  "alternativas": {
+   "A": "Vacina BCG.",
+   "B": "Vacina DTP.",
+   "C": "Vacina pneumocócica.",
+   "D": "Vacina tríplice viral."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 89,
+  "enunciado": "Um lactente apresenta sintomas de diarreia e sinais de desidratação leve. Qual é a recomendação inicial de reidratação?",
+  "alternativas": {
+   "A": "Reidratação venosa com solução salina.",
+   "B": "Reidratação oral com Soro de Reidratação Oral (SRO).",
+   "C": "Administração de antibióticos profiláticos.",
+   "D": "Reidratação com suco de frutas."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 90,
+  "enunciado": "Criança de 5 anos com febre e dor de garganta é diagnosticada com faringite estreptocócica. Qual é o antibiótico de primeira linha indicado?",
+  "alternativas": {
+   "A": "Amoxicilina.",
+   "B": "Azitromicina.",
+   "C": "Cefalexina.",
+   "D": "Claritromicina."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 91,
+  "enunciado": "Quais são os principais sinais de alerta para suspeita de autismo em uma criança de 2 anos, e qual é a importância da intervenção precoce?",
+  "alternativas": {
+   "A": "Dificuldade apenas em caminhar, sem impacto no desenvolvimento social; intervenção precoce não é essencial.",
+   "B": "Atraso na fala, dificuldade em interação social e movimentos repetitivos; a intervenção precoce melhora o desenvolvimento social e comportamental.",
+   "C": "Febre persistente e falta de apetite; a intervenção precoce previne doenças infecciosas.",
+   "D": "Atraso no controle esfincteriano; intervenção precoce evita a regressão do desenvolvimento motor."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 92,
+  "enunciado": "Criança de 3 meses apresenta palidez, icterícia e hepato-esplenomegalia. Qual é o diagnóstico mais provável?",
+  "alternativas": {
+   "A": "Infecção viral leve.",
+   "B": "Anemia hemolítica congênita.",
+   "C": "Deficiência de vitamina D.",
+   "D": "Hipotireoidismo congênito."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 93,
+  "enunciado": "Uma criança com suspeita de infecção por mononucleose apresenta fadiga intensa e linfadenopatia generalizada. Qual é o agente etiológico mais provável?",
+  "alternativas": {
+   "A": "Citomegalovírus.",
+   "B": "Epstein-Barr vírus.",
+   "C": "Streptococcus pyogenes.",
+   "D": "Varicela-zoster vírus."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 94,
+  "enunciado": "Qual é a idade recomendada para a primeira dose da vacina tríplice viral (sarampo, caxumba e rubéola)?",
+  "alternativas": {
+   "A": "Ao nascimento.",
+   "B": "6 meses.",
+   "C": "12 meses.",
+   "D": "24 meses."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 95,
+  "enunciado": "Uma criança de 5 anos apresenta febre, dor abdominal e artralgia. O exame revela púrpura palpável nos membros inferiores. Qual é o diagnóstico mais provável?",
+  "alternativas": {
+   "A": "Púrpura trombocitopênica idiopática.",
+   "B": "Púrpura de Henoch-Schönlein.",
+   "C": "Artrite reumatoide juvenil.",
+   "D": "Lúpus eritematoso sistêmico."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 96,
+  "enunciado": "Em recém-nascidos com icterícia, quais são as principais diferenças entre icterícia fisiológica e patológica, e qual é o momento ideal para investigação?",
+  "alternativas": {
+   "A": "A icterícia fisiológica surge após a primeira semana de vida e é sempre grave; a patológica aparece em menos de 24 horas e exige investigação imediata.",
+   "B": "A icterícia fisiológica ocorre geralmente após 24 horas e resolve -se espontaneamente; a patológica surge nas primeiras 24 horas e requer investigação precoce.",
+   "C": "A icterícia patológica é comum e autolimitada; a fisiológica requer intervenção.",
+   "D": "Ambas são benignas e não precisam de acompanhamento."
+  },
+  "gabarito": "C",
+  "anulada": false
+ },
+ {
+  "n": 97,
+  "enunciado": "Criança de 6 meses apresenta irritabilidade, perda de apetite e febre baixa, além de gengivas avermelhadas. Qual é a causa provável desses sintomas?",
+  "alternativas": {
+   "A": "Infecção urinária.",
+   "B": "Erupção dentária.",
+   "C": "Gripe.",
+   "D": "Otite média."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 98,
+  "enunciado": "Qual é o primeiro reflexo a desaparecer durante o desenvolvimento normal de um lactente?",
+  "alternativas": {
+   "A": "Reflexo de preensão palmar.",
+   "B": "Reflexo de Moro.",
+   "C": "Reflexo de sucção.",
+   "D": "Reflexo de marcha."
+  },
+  "gabarito": "A",
+  "anulada": false
+ },
+ {
+  "n": 99,
+  "enunciado": "Uma criança apresenta febre, tosse e taquipneia. A radiografia de tórax mostra consolidação no lobo superior direito. Qual é o diagnóstico mais provável?",
+  "alternativas": {
+   "A": "Tuberculose.",
+   "B": "Bronquiolite.",
+   "C": "Pneumonia.",
+   "D": "Asma."
+  },
+  "gabarito": "B",
+  "anulada": false
+ },
+ {
+  "n": 100,
+  "enunciado": "Uma criança apresenta manchas de Koplik na mucosa oral e erupção cutânea. Qual é o agente etiológico dessa condição?",
+  "alternativas": {
+   "A": "Vírus da rubéola.",
+   "B": "Vírus do sarampo.",
+   "C": "Vírus Epstein-Barr.",
+   "D": "Streptococcus pyogenes."
+  },
+  "gabarito": "B",
+  "anulada": false
+ }
+]
