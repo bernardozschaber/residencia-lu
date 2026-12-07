@@ -13,24 +13,25 @@ Views.guia = {
       return { ar, n: da.length, c: Object.fromEntries(Plan.TAGS.map((t) => [t, da.filter((a) => a.tag === t).length])) };
     });
 
-    // Temas mais cobrados (quando houver análise de provas)
-    const contagem = {};
-    Object.entries(ANALISE_PROVAS).forEach(([pid, eds]) => Object.values(eds).forEach((e) => (e.temas || []).forEach((t) => {
-      const k = t.tema + "|" + (t.area || "");
-      contagem[k] = contagem[k] || { tema: t.tema, area: t.area, n: 0, provas: new Set() };
-      contagem[k].n += t.n || 1; contagem[k].provas.add(pid);
-    })));
-    const ranking = Object.values(contagem).filter((x) => !f.area || x.area === f.area).sort((a, b) => b.n - a.n).slice(0, 30);
+    // Temas mais cobrados (incidência geral ponderada, js/data/incidencia.js)
+    const T = INCIDENCIA.totais;
+    const ranking = Object.entries(INCIDENCIA_TEMAS)
+      .filter(([id]) => Plan.AULA_POR_ID[id] && (!f.area || Plan.AULA_POR_ID[id].area === f.area))
+      .sort((a, b) => b[1].pct - a[1].pct).slice(0, 30);
+    const esps = Object.entries(INCIDENCIA_ESPECIALIDADES)
+      .filter(([, v]) => v.questoes && (!f.area || v.area === f.area))
+      .sort((a, b) => b[1].pct - a[1].pct).slice(0, f.area ? 40 : 20);
+    const pctTema = (id) => (INCIDENCIA_TEMAS[id] ? INCIDENCIA_TEMAS[id].pct : 0);
 
     const grupos = Plan.TAGS.map((t) => {
-      const lista = aulas.filter((a) => a.tag === t);
+      const lista = aulas.filter((a) => a.tag === t).sort((a, b) => pctTema(b.id) - pctTema(a.id));
       if (!lista.length) return "";
       return `<div class="topic-group"><h4>${UI.tag(t)} <span>${Plan.TAG[t].nivel}</span> <span class="muted" style="font-weight:500">· ${lista.length} temas · ${Plan.TAG[t].dica}</span></h4>
-        <div class="topic-list">${lista.map((a) => `<span class="topic" style="--ac:var(--a-${a.area});cursor:pointer" data-open="${a.id}" title="${Plan.AREA[a.area].nome} · bloco ${a.bloco}">${UI.esc(a.titulo)}</span>`).join("")}</div></div>`;
+        <div class="topic-list">${lista.map((a) => `<span class="topic" style="--ac:var(--a-${a.area});cursor:pointer" data-open="${a.id}" title="${Plan.AREA[a.area].nome} · bloco ${a.bloco} · ${INCIDENCIA_TEMAS[a.id] ? `${INCIDENCIA_TEMAS[a.id].questoes} questões nas provas-alvo` : "não caiu nas provas-alvo"}">${UI.esc(a.titulo)}<span class="p">${UI.pctBr(pctTema(a.id))}%</span></span>`).join("")}</div></div>`;
     }).join("");
 
     return `<div class="page-head">
-      <div><h1>Guia estatístico</h1><p>O que é fundamental e o que pode ser pulado se apertar. Hoje o guia usa a classificação de prioridade da MedCof; depois da análise das provas, entra a incidência real das suas provas-alvo.</p></div>
+      <div><h1>Guia estatístico</h1><p>O que é fundamental e o que pode ser pulado se apertar. Dois rankings lado a lado: a prioridade da MedCof (Diamante, Verde…) e a incidência real nas suas provas-alvo, calculada em ${T.cadernos} provas e ${UI.fmt(T.questoesValidas)} questões. A % ao lado de cada tema é a fatia das questões sobre ele, com mais peso para as provas que você mais quer (${CATEGORIAS.filter((c) => T.edicoesPorProva[c.id]).map((c) => `${c.nome} ${PESOS_PROVAS[c.id]}`).join(", ")}; ENARE e ENAMED valem o mesmo dentro da categoria).</p></div>
     </div>
 
     <div class="grid g3" style="margin-bottom:16px">
@@ -50,9 +51,17 @@ Views.guia = {
       </div>
     </div>
 
-    ${ranking.length ? `<div class="card" style="margin-bottom:16px"><div class="card-title"><h3>Temas mais cobrados nas provas-alvo</h3><span class="muted">últimos 5 anos</span></div>
-      ${ranking.map((r) => `<div class="hbar" style="grid-template-columns:minmax(0,260px) 1fr 40px"><span>${UI.esc(r.tema)} ${r.area ? UI.area(r.area) : ""}</span>${UI.bar(r.n, ranking[0].n)}<b class="num">${r.n}</b></div>`).join("")}</div>`
-      : `<div class="note" style="margin-bottom:16px"><b>Em breve:</b> o ranking dos temas mais cobrados em PSU-MG, ENARE, ENAMED, Santa Casa MG, FELUMA, IPSEMG e SUS-SP, assim que a análise das provas entrar.</div>`}
+    <div class="grid g2" style="margin-bottom:16px">
+      <div class="card"><div class="card-title"><h3>Temas que mais caem</h3><span class="muted">top 30${f.area ? " · " + Plan.AREA[f.area].curto : ""}</span></div>
+        <table class="rank-table"><thead><tr><th></th><th>Tema</th><th>MedCof</th><th style="text-align:right">%</th><th style="text-align:right">Provas</th></tr></thead><tbody>
+        ${ranking.map(([id, t], i) => { const a = Plan.AULA_POR_ID[id]; return `<tr data-open="${id}"><td class="n muted">${i + 1}</td><td>${UI.esc(a.titulo)} ${UI.area(a.area)}</td><td>${UI.tag(a.tag)}</td><td class="n"><b>${UI.pctBr(t.pct)}%</b></td><td class="n muted">${t.edicoes}/${T.cadernos}</td></tr>`; }).join("")}
+        </tbody></table>
+      </div>
+      <div class="card"><div class="card-title"><h3>Pequenas áreas que mais caem</h3><span class="muted">especialidades</span></div>
+        ${esps.map(([n, v]) => `<div class="hbar" style="grid-template-columns:minmax(0,230px) 1fr 52px"><span>${UI.esc(n)} ${UI.area(v.area)}</span>${UI.bar(v.pct, esps[0][1].pct)}<b class="num">${UI.pctBr(v.pct)}%</b></div>`).join("")}
+        <div class="muted" style="font-size:12.5px;margin-top:8px">Grandes áreas: ${Plan.AREAS.map((a) => `${Plan.AREA[a].curto} ${UI.pctBr(INCIDENCIA.geral[a])}%`).join(" · ")}</div>
+      </div>
+    </div>
 
     <div class="card">
       <div class="row" style="margin-bottom:6px">
