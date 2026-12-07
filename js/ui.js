@@ -53,6 +53,29 @@ window.UI = (() => {
     }, { silencioso });
   }
 
+  // ---------- Incidência nas provas-alvo (js/data/incidencia.js) ----------
+  const nomeProva = (pid) => ([...PROVAS, ...CATEGORIAS].find((p) => p.id === pid) || { nome: pid }).nome;
+  const rotuloEdicao = (pid, ch) => ((ANALISE_PROVAS[pid] || {})[ch] || {}).rotulo || String(ch);
+  const pctBr = (x) => (Math.round(x * 10) / 10).toFixed(1).replace(".", ",");
+  // Chip com a % geral do tema; vazio se o tema nunca caiu.
+  function inc(id) {
+    const t = INCIDENCIA_TEMAS[id];
+    if (!t) return `<span class="chip" title="Não caiu nas provas analisadas">0%</span>`;
+    return `<span class="chip inc" title="${t.questoes} questões em ${t.edicoes} de ${INCIDENCIA.totais.cadernos} provas analisadas">${pctBr(t.pct)}%</span>`;
+  }
+  function blocoIncidencia(id) {
+    const t = INCIDENCIA_TEMAS[id];
+    if (!t) return `<div class="note">Este tema <b>não caiu</b> em nenhuma das ${INCIDENCIA.totais.cadernos} provas analisadas.</div>`;
+    const provas = Object.entries(t.porProva).sort((a, b) => b[1] - a[1])
+      .map(([pid, v]) => `<span class="chip">${esc(nomeProva(pid))} ${pctBr(v)}% · ${t.recorrencia[pid]}/${INCIDENCIA.totais.edicoesPorProva[pid]}</span>`).join(" ");
+    const lista = t.lista.map(([pid, ch, n, s]) => `<li><b>${esc(nomeProva(pid))} ${esc(rotuloEdicao(pid, ch))}</b>, Q${n}: ${esc(s)}</li>`).join("");
+    return `<div class="card soft" style="padding:14px">
+      <div class="row" style="gap:8px"><b>Nas provas-alvo</b> ${inc(id)}<span class="muted" style="font-size:12.5px">das questões (média ponderada) · ${t.questoes} questões em ${t.edicoes}/${INCIDENCIA.totais.cadernos} provas</span></div>
+      <div class="row" style="gap:6px;margin-top:8px;flex-wrap:wrap">${provas}</div>
+      <details style="margin-top:8px"><summary style="cursor:pointer;font-size:13px;font-weight:600">Como caiu (${t.questoes})</summary><ul class="caiu">${lista}</ul></details>
+    </div>`;
+  }
+
   function abrirAula(id) {
     const p = Plan.get();
     const x = p.info[id];
@@ -76,7 +99,9 @@ window.UI = (() => {
         ${x ? `<dt>Planejada para</dt><dd>${D.longo(x.planejada)}</dd>` : ""}
         <dt>Prioridade</dt><dd>${esc(Plan.TAG[a.tag].nivel)} <span class="muted" style="font-weight:500">— ${esc(Plan.TAG[a.tag].dica)}</span></dd>
         ${x ? `<dt>Meta de questões</dt><dd>${x.meta} questões</dd>` : ""}
+        <dt>Especialidade</dt><dd>${esc(ESPECIALIDADE[a.id] || "")}</dd>
       </dl>
+      ${blocoIncidencia(a.id)}
       <div class="card soft" style="padding:14px">
         <div class="row"><input type="checkbox" class="check" id="m-feita" ${x && x.feita ? "checked" : ""}>
           <label for="m-feita" style="font-weight:700;cursor:pointer">Aula assistida</label>
@@ -118,7 +143,7 @@ window.UI = (() => {
       <input type="checkbox" class="check" data-aula="${id}" ${x.feita ? "checked" : ""} title="Marcar como assistida">
       <div class="body" data-open="${id}">
         <div class="t">${esc(a.titulo)}</div>
-        <div class="meta">${area(a.area)} ${tag(a.tag)} ${opts.atraso ? `<span class="chip bad">planejada ${D.br(x.planejada)}</span>` : ""}</div>
+        <div class="meta">${area(a.area)} ${tag(a.tag)} ${inc(a.id)} ${opts.atraso ? `<span class="chip bad">planejada ${D.br(x.planejada)}</span>` : ""}</div>
       </div>
       <div class="q" title="Questões feitas / acertos (meta: ${x.meta})">
         <input class="input sm" type="number" min="0" placeholder="${x.meta}" data-qf="${id}" value="${q ? q.feitas : ""}">
@@ -155,5 +180,5 @@ window.UI = (() => {
     root.querySelectorAll("[data-open-sim]").forEach((el) => el.addEventListener("click", () => (location.hash = "#/simulados")));
   }
 
-  return { esc, area, tag, rev, pct, bar, plural, fmt, toast, abrirModal, fecharModal, abrirAula, marcarAula, marcarRevisao, itemAula, itemRevisao, bindItens, questoesDaAula, salvarQuestoesAula };
+  return { esc, area, tag, rev, pct, bar, inc, pctBr, nomeProva, rotuloEdicao, plural, fmt, toast, abrirModal, fecharModal, abrirAula, marcarAula, marcarRevisao, itemAula, itemRevisao, bindItens, questoesDaAula, salvarQuestoesAula };
 })();

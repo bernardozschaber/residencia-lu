@@ -94,6 +94,15 @@ textarea.input { min-height: 90px; resize: vertical; }
 .chip.or { background: var(--or-100); color: var(--or-800); }
 .chip.ok { background: var(--ok-bg); color: var(--ok); }
 .chip.bad { background: var(--bad-bg); color: var(--bad); }
+.chip.inc { background: var(--or-100); color: var(--or-800); font-variant-numeric: tabular-nums; }
+.caiu { margin: 8px 0 0; padding-left: 18px; font-size: 12.5px; line-height: 1.55; max-height: 220px; overflow: auto; color: var(--ink-2); }
+.topic .p { font-weight: 700; color: var(--or-800); margin-left: 4px; font-variant-numeric: tabular-nums; }
+.rank-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.rank-table th { text-align: left; font-size: 11.5px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+.rank-table td { padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.rank-table td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.rank-table tr[data-open] { cursor: pointer; }
+.rank-table tr[data-open]:hover td { background: var(--or-50); }
 .area { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; color: var(--ink-2); white-space: nowrap; }
 .area::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--ac, var(--faint)); }
 .area-CM { --ac: var(--a-CM); } .area-CIR { --ac: var(--a-CIR); } .area-GO { --ac: var(--a-GO); } .area-PED { --ac: var(--a-PED); } .area-PREV { --ac: var(--a-PREV); }
