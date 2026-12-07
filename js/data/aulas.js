@@ -2,7 +2,6 @@
 // 26 blocos semanais × 5 grandes áreas = 384 aulas. tag = classificação de prioridade da MedCof.
 window.AULAS = [
   {"id": "cm-01-1", "area": "CM", "bloco": 1, "ordem": 1, "titulo": "Anemias Hipoproliferativas", "prof": "Marco Aurélio Campanha Sartori", "tag": "diamante"},
-  {"id": "cir-01-1", "area": "CIR", "bloco": 1, "ordem": 1, "titulo": "Introdução ao Extensivo e Como Acertar Questões de Prova", "prof": "Henrique Simonsen Lunardelli", "tag": "verde"},
   {"id": "cir-01-2", "area": "CIR", "bloco": 1, "ordem": 2, "titulo": "Introdução ao Trauma e Atendimento Inicial", "prof": "Henrique Simonsen Lunardelli", "tag": "diamante"},
   {"id": "cir-01-3", "area": "CIR", "bloco": 1, "ordem": 3, "titulo": "Trauma: Vias Aéreas", "prof": "Henrique Simonsen Lunardelli", "tag": "verde"},
   {"id": "cir-01-4", "area": "CIR", "bloco": 1, "ordem": 4, "titulo": "Choque e Controle do Sangramento", "prof": "Henrique Simonsen Lunardelli", "tag": "verde"},
@@ -271,11 +270,11 @@ window.AULAS = [
   {"id": "prev-17-1", "area": "PREV", "bloco": 17, "ordem": 1, "titulo": "Vigilância em Saúde", "prof": "Luana Alves Suleiman", "tag": "diamante"},
   {"id": "cm-18-1", "area": "CM", "bloco": 18, "ordem": 1, "titulo": "Coagulação, Hemostasia e Hemoterapia", "prof": "Marco Aurélio Campanha Sartori", "tag": "amarela"},
   {"id": "cm-18-2", "area": "CM", "bloco": 18, "ordem": 2, "titulo": "HIV e Doenças Oportunistas", "prof": "Jaqueline Fabiano Palazzo", "tag": "diamante"},
-  {"id": "cm-18-3", "area": "CM", "bloco": 18, "ordem": 3, "titulo": "Câncer de Colo de Útero", "prof": "Mariana Fidelis Solla", "tag": "diamante"},
   {"id": "cir-18-1", "area": "CIR", "bloco": 18, "ordem": 1, "titulo": "Síndrome de Fournier", "prof": "Pier Paolo Paradisi", "tag": "diamante"},
   {"id": "cir-18-2", "area": "CIR", "bloco": 18, "ordem": 2, "titulo": "Ortopedia", "prof": "Hugo Henrique Moreira", "tag": "vermelha"},
   {"id": "cir-18-3", "area": "CIR", "bloco": 18, "ordem": 3, "titulo": "Trombose Venosa Profunda", "prof": "Tayrine Mazotti de Moraes", "tag": "amarela"},
   {"id": "go-18-1", "area": "GO", "bloco": 18, "ordem": 1, "titulo": "Doenças da Vulva e da Vagina", "prof": "Mariana Fidelis Solla", "tag": "amarela"},
+  {"id": "go-18-2", "area": "GO", "bloco": 18, "ordem": 2, "titulo": "Câncer de Colo de Útero", "prof": "Mariana Fidelis Solla", "tag": "diamante"},
   {"id": "ped-18-1", "area": "PED", "bloco": 18, "ordem": 1, "titulo": "Sepse Neonatal", "prof": "Amira Kheireddine Saleh", "tag": "amarela"},
   {"id": "ped-18-2", "area": "PED", "bloco": 18, "ordem": 2, "titulo": "Desconforto Respiratório Neonatal", "prof": "Amira Kheireddine Saleh", "tag": "diamante"},
   {"id": "ped-18-3", "area": "PED", "bloco": 18, "ordem": 3, "titulo": "Outras Doenças Neonatais", "prof": "Amira Kheireddine Saleh", "tag": "vermelha"},

@@ -17,11 +17,23 @@ window.Store = (() => {
     metaRetaFinal: 80,              // questões/dia útil depois do fim do cronograma
   });
 
+  // Aulas que mudaram de id: o progresso salvo acompanha a aula.
+  const RENOMEADAS = { "cm-18-3": "go-18-2" }; // Câncer de Colo de Útero passou para GO
+  const migrar = (st) => {
+    for (const [de, para] of Object.entries(RENOMEADAS)) {
+      if (st.aulas[de]) { st.aulas[para] = st.aulas[de]; delete st.aulas[de]; }
+      for (const k of Object.keys(st.revisoes)) if (k.startsWith(de + ":")) { st.revisoes[para + k.slice(de.length)] = st.revisoes[k]; delete st.revisoes[k]; }
+      st.questoes.forEach((q) => { if (q.aulaId === de) { q.aulaId = para; q.area = "GO"; } });
+      st.erros.forEach((x) => { if (x.aulaId === de) { x.aulaId = para; x.area = "GO"; } });
+    }
+    return st;
+  };
+
   let state = defaults();
   let version = 0;
   try {
     const raw = localStorage.getItem(KEY);
-    if (raw) state = Object.assign(defaults(), JSON.parse(raw));
+    if (raw) state = migrar(Object.assign(defaults(), JSON.parse(raw)));
   } catch (e) { console.warn("Não foi possível ler os dados salvos", e); }
 
   const listeners = [];
@@ -42,7 +54,7 @@ window.Store = (() => {
       const obj = JSON.parse(texto);
       const dados = obj && obj.dados ? obj.dados : obj;
       if (!dados || typeof dados !== "object" || !("aulas" in dados)) throw new Error("Arquivo de backup inválido");
-      state = Object.assign(defaults(), dados);
+      state = migrar(Object.assign(defaults(), dados));
       save();
     },
     resetar() { state = defaults(); save(); },
