@@ -22,11 +22,13 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      # Publish only the site itself: exams, schedules and analysis files stay in the private repo.
+      # Publish the site and the exam booklets; answer keys, schedules and analysis files are not served.
       - name: Collect site files
         run: |
           mkdir _site
           cp -R index.html css js _site/
+          # Exam PDFs (only the booklets, no answer keys) for the mock exam page.
+          find provas -name prova.pdf -exec cp --parents {} _site/ \;
           touch _site/.nojekyll
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
