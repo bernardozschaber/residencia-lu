@@ -289,3 +289,4 @@ table.tbl { width: 100%; border-collapse: collapse; font-size: 13.5px; }
   .hello > .row { width: 100%; } .hello > .row > .card { flex: 1; }
   .item .q input { width: 44px; }
 }
+a.chip { text-decoration: none; color: inherit; } a.chip:hover { border-color: var(--or-300, #fdba74); }

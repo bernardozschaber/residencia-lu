@@ -17,6 +17,7 @@ Views.simulados = {
         <div>
           <div class="row" style="gap:8px"><span class="sim-name" style="font-weight:700">${UI.esc(x.rotulo)}</span>
             ${x.tipo === "medcof" ? `<span class="chip or">MedCof</span>` : x.tipo === "antiga" ? `<span class="chip">prova antiga</span>` : ""}
+            ${x.chave && PDF_PROVAS[x.chave] ? `<a class="btn sm" href="${PDF_PROVAS[x.chave]}" target="_blank" rel="noopener" title="Abrir a prova em PDF">PDF da prova</a>` : ""}
             ${x.adaptacao ? `<span class="chip">adaptação</span>` : ""}
             ${proximo && proximo.i === x.i ? `<span class="chip or">próximo</span>` : ""}
             <button class="btn ghost sm" data-trocar="${x.i}" title="Trocar a prova deste sábado">trocar</button>
@@ -50,7 +51,7 @@ Views.simulados = {
         <div class="card"><div class="card-title"><h3>Evolução</h3></div>${spark}</div>
         <div class="card"><div class="card-title"><h3>Reserva</h3><span class="muted">${p.reserva.length} provas</span></div>
           <div class="muted" style="font-size:13px;margin-bottom:10px">Provas de menor preferência que não couberam nos sábados até a prova. Use se sobrar tempo, ou entre uma prova e outra a partir de setembro.</div>
-          <div class="row" style="gap:6px">${p.reserva.map((k) => `<span class="chip">${UI.esc(Plan.rotuloProva(k))}</span>`).join("") || `<span class="muted">—</span>`}</div>
+          <div class="row" style="gap:6px">${p.reserva.map((k) => PDF_PROVAS[k] ? `<a class="chip" href="${PDF_PROVAS[k]}" target="_blank" rel="noopener" title="Abrir a prova em PDF">${UI.esc(Plan.rotuloProva(k))} · PDF</a>` : `<span class="chip">${UI.esc(Plan.rotuloProva(k))}</span>`).join("") || `<span class="muted">—</span>`}</div>
         </div>
         <div class="card soft"><div class="card-title"><h3>Ordem de preferência</h3></div>
           ${PROVAS.map((pr) => `<div class="row" style="margin:6px 0"><span class="rank ${pr.rank === 1 ? "r1" : ""}">${pr.rank}</span><b>${UI.esc(pr.nome)}</b></div>`).join("")}
