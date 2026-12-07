@@ -74,6 +74,7 @@ window.Plan = (() => {
 
   // ---------- Metas ----------
   function fatorArea(area) {
+    if (INCIDENCIA.meta) return (INCIDENCIA.meta[area] || 20) / 20; // peso real das categorias principais
     const provas = INCIDENCIA.provasMeta.filter((id) => INCIDENCIA.areas[id]);
     if (!provas.length) return 1;
     const media = provas.reduce((s, id) => s + (INCIDENCIA.areas[id][area] || 0), 0) / provas.length;
